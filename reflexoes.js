@@ -3023,7 +3023,7 @@ window.REFLEXOES = [
       "texto": "Naquele tempo, disse Jesus a seus discípulos: “Ficai atentos e vigiai, pois não sabeis quando chegará o momento. Será como um homem que viajou para o estrangeiro: ao deixar a sua casa, deu autoridade aos seus empregados, a cada um a sua tarefa, e mandou o porteiro vigiar. Portanto, vigiai, pois não sabeis quando o dono da casa voltará, se à tarde, se à meia-noite, se ao cantar do galo, se de manhã. Que ele não venha de repente e vos encontre dormindo. O que digo a vós, digo a todos: Vigiai!”"
     },
     "reflexao": [
-      "Hoje a Igreja começa um novo ano litúrgico com o primeiro domingo do Advento, palavra latina que quer dizer «vinda», e durante quatro semanas se prepara para celebrar o Natal do Senhor. Enquanto se prepara para lembrar a primeira vinda de Cristo, ela espera também a sua volta, e por isso o primeiro Evangelho do ano fala de um homem que sai de viagem e deixa a casa com os seus servos, dando a cada um a sua tarefa e ao porteiro a ordem de vigiar (Mc 13,34). Ao participar da longa preparação da primeira vinda do Salvador, os fiéis renovam o ardente desejo da sua segunda vinda (CIC 524).",
+      "O Evangelho começa com um homem que sai de viagem e deixa a casa com os seus servos, a cada um dando a sua tarefa e ao porteiro a ordem de vigiar (Mc 13,34). A Igreja começa o seu ano com essa cena porque o Advento, palavra latina que diz «vinda», é o tempo em que ela renova a expectativa do Messias. Ao participar da longa preparação da primeira vinda do Salvador, os fiéis renovam o ardente desejo da sua segunda vinda (CIC 524).",
       "Essa expectativa toma, na primeira leitura, a forma de súplica: «Oh! se rasgasses os céus e descesses!» (Is 63,19b). Quem a faz confessa que o povo andou longe dos caminhos do Senhor e que o seu coração se endureceu (Is 63,17), que todos se tornaram como um impuro e que ninguém despertava para se apegar a Deus (Is 64,5-6). Esse sono é o que o dono da casa teme encontrar quando voltar de repente (Mc 13,36). A leitura termina com o reconhecimento de que o povo é o barro e Deus o oleiro (Is 64,7), porque quem foi endurecido não se refaz sozinho.",
       "O pedido de Isaías foi atendido: Marcos conta que, ao sair das águas do Jordão, Jesus viu os céus se rasgando (Mc 1,10), com a mesma imagem que o profeta usou. Mas o sono de que fala o Evangelho não terminou com a vinda do Filho. No Getsêmani, Pedro, Tiago e João, que tinham ouvido o discurso no Monte das Oliveiras (Mc 13,3), são encontrados dormindo (Mc 14,37), e Jesus pergunta a Pedro: «Simão, dormes?». Três das horas do dono da casa voltam na Paixão, o entardecer com a ceia (Mc 14,17), o canto do galo com a negação de Pedro (Mc 14,72) e a manhã com a entrega a Pilatos (Mc 15,1).",
       "Se os próprios Doze dormiram, o que mantém a vigília dos cristãos é a graça. É dela que Paulo fala quando agradece a Deus pelos coríntios, que em Cristo Jesus foram enriquecidos em tudo e a quem nenhum dom falta enquanto aguardam a manifestação de nosso Senhor (1Cor 1,4-7). A palavra grega, apokálypsis, diz tirar o véu, e é com ela que Paulo nomeia a vinda gloriosa do Senhor. Quem a espera já recebeu o que basta para esperar, pois Deus, que é fiel (1Cor 1,9), o manterá firme até o fim (1Cor 1,8).",
@@ -3081,6 +3081,180 @@ window.REFLEXOES = [
     ],
     "minutos": 4,
     "imagem": "assets/2026-11-30.jpg"
+  },
+  {
+    "data": "2026-12-01",
+    "tempo": "1ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "Felizes os olhos que veem o que vós vedes",
+    "frase": "Conhecer a Deus depende de ser mostrado.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 11,1-10"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 71(72),1-2.7-8.12-13.17 (R. cf. 7)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 10,21-24"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 10,21-24",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Naquele momento, Jesus exultou no Espírito Santo e disse: “Eu te louvo, Pai, Senhor do céu e da terra, porque escondeste estas coisas aos sábios e inteligentes e as revelaste aos pequeninos. Sim, Pai, porque assim foi do teu agrado. Tudo me foi entregue por meu Pai. Ninguém sabe quem é o Filho, a não ser o Pai; e ninguém sabe quem é o Pai, a não ser o Filho e aquele a quem o Filho quiser revelá-lo”.\n\nEntão Jesus voltou-se para os discípulos e lhes disse em particular: “Felizes os olhos que veem o que vós vedes! Pois eu vos digo: muitos profetas e reis quiseram ver o que vós vedes, e não viram; quiseram ouvir o que vós ouvis, e não ouviram”."
+    },
+    "reflexao": [
+      "Jesus exulta no Espírito Santo, e a oração que ele faz dá o motivo: o Pai escondeu estas coisas aos sábios e inteligentes e as revelou aos pequeninos (Lc 10,21). O verbo grego, ēgalliasato, diz exultar, e é ao Espírito que o Evangelho atribui essa alegria.",
+      "A primeira leitura dá o fundamento dessa alegria, porque o Espírito em que Jesus exulta é o mesmo que, segundo Isaías, repousará sobre o broto que sai do tronco de Jessé, com espírito de sabedoria e de entendimento (Is 11,1-2). O Catecismo ensina que os sete dons do Espírito Santo pertencem em plenitude a Cristo, Filho de Davi, e remete a esse texto de Isaías (CIC 1831).",
+      "Resta a estranheza de que Jesus agradeça ao Pai por esconder essas coisas aos «sábios e inteligentes», quando sabedoria e entendimento são justamente os dons com que Isaías descreve o Messias. A explicação está em que esses dons são recebidos, e quem se tem por sábio e inteligente por mérito próprio não consegue recebê-los. É a tentação do início, a de conhecer o bem e o mal por conta própria (Gn 3,5), e por isso Jesus louva os «pequeninos», nēpioi, palavra grega que designa as crianças bem pequenas, que dependem de quem cuida delas.",
+      "O que o Pai revela, ele o revela pelo Filho: «ninguém sabe quem é o Filho, a não ser o Pai; e ninguém sabe quem é o Pai, a não ser o Filho e aquele a quem o Filho quiser revelá-lo» (Lc 10,22). Conhecer a Deus depende, assim, de ser mostrado. Isaías já via essa lógica no reino do Messias, em que o lobo habita com o cordeiro e «um menino pequeno os conduzirá» (Is 11,6), porque a terra se encherá do conhecimento do Senhor, como as águas enchem o mar (Is 11,9).",
+      "Os reis e os profetas que quiseram ver o que os discípulos veem (Lc 10,24) esperavam o rei que o salmo descreve, que governa o povo com justiça e os pobres com equidade (Sl 71[72],2) e liberta o pobre que clama (Sl 71[72],12). É o rei que Isaías anuncia julgando os pobres com justiça (Is 11,4). Por isso Jesus diz aos discípulos que são felizes os olhos que veem o que eles veem (Lc 10,23), porque têm diante de si aquele a quem a raiz de Jessé aponta como sinal para os povos (Is 11,10).",
+      "O que mais nos fecha a esse olhar é o hábito de achar que já sabemos, e por isso o Evangelho ouvido tantas vezes é ouvido sem pedir ao Pai que o revele.",
+      "Agora, resta perguntar: em que eu me tenho por sábio e entendido a ponto de não receber o que Deus quer me mostrar? E quando foi a última vez que agradeci ao Pai, como Jesus, antes de pedir qualquer coisa?",
+      "Hoje, posso ler este Evangelho em voz alta, devagar, e pedir ao Pai que me revele o Filho. Posso também agradecer-lhe, antes de qualquer pedido, por uma coisa que recebi sem merecer."
+    ],
+    "oracao": [
+      "Pai, Senhor do céu e da terra, louvo-Te de coração.",
+      "Faze-me pequenino diante de Ti e ensina-me a receber.",
+      "Mostra-me o teu Filho."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-01.jpg"
+  },
+  {
+    "data": "2026-12-02",
+    "tempo": "1ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "Todos comeram e ficaram satisfeitos",
+    "frase": "O pouco que se entrega a Jesus basta.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 25,6-10a"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 22(23),1-3a.3b-4.5.6 (R. 6cd)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 15,29-37"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 15,29-37",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "Naquele tempo, Jesus foi para a beira do mar da Galileia, subiu à montanha e sentou-se. Grandes multidões foram até ele, levando consigo coxos, aleijados, cegos, mudos e muitos outros doentes. Colocaram-nos aos pés de Jesus, e ele os curou. A multidão ficou admirada ao ver os mudos falando, os aleijados curados, os coxos andando e os cegos vendo; e glorificava o Deus de Israel.\n\nJesus chamou os discípulos e disse: “Tenho compaixão desta multidão, porque já faz três dias que estão comigo e não têm o que comer. Não quero mandá-los embora em jejum, para que não desmaiem pelo caminho”. Os discípulos disseram: “Onde conseguir, neste deserto, tantos pães para saciar tamanha multidão?” Jesus perguntou: “Quantos pães tendes?” Eles responderam: “Sete, e alguns peixinhos”.\n\nJesus ordenou à multidão que se sentasse no chão. Depois, pegou os sete pães e os peixes, deu graças, partiu-os e os entregava aos discípulos, e os discípulos davam à multidão. Todos comeram e ficaram satisfeitos. E dos pedaços que sobraram, recolheram ainda sete cestos cheios."
+    },
+    "reflexao": [
+      "Jesus sobe à montanha, senta-se, e a multidão lhe põe aos pés os coxos, os cegos, os mudos e os aleijados, e ele os cura (Mt 15,29-30). É nesse monte que Isaías põe o banquete: «neste monte» o Senhor dos exércitos prepara para todos os povos um banquete de carnes gordas e de vinhos finos (Is 25,6), e tira o véu que cobre todos os povos (Is 25,7).",
+      "O mesmo profeta liga esse véu à morte, que o Senhor eliminará para sempre, enxugando as lágrimas de todas as faces (Is 25,8), e Paulo cita a frase quando fala da ressurreição (1Cor 15,54). A Escritura ensina que a morte entrou no mundo pelo pecado (Rm 5,12), e a multidão do Evangelho traz essa marca nos corpos que põe aos pés de Jesus e na fome de três dias.",
+      "Depois de curar, Jesus não despede a multidão: «Tenho compaixão desta multidão, porque já faz três dias que estão comigo e não têm o que comer» (Mt 15,32). O verbo, splanchnizomai, vem da palavra grega para as entranhas, e a compaixão dele alcança a fome, que os discípulos tratam como problema sem saída: «Onde conseguir, neste deserto, tantos pães?» (Mt 15,33).",
+      "Jesus responde com uma pergunta, «Quantos pães tendes?» (Mt 15,34), e parte do que os discípulos têm: toma os sete pães e os peixes, dá graças (eucharistēsas), parte e entrega aos discípulos, que distribuem à multidão (Mt 15,36). O Catecismo explica que os verbos eucharistein e eulogein recordam as bênçãos judaicas que proclamam, sobretudo durante a refeição, as obras de Deus (CIC 1328). Ensina também que os milagres da multiplicação dos pães, em que o Senhor disse a bênção, partiu e distribuiu os pães por meio dos discípulos, prefiguram a superabundância do único pão da Eucaristia (CIC 1335). Todos comem, ficam satisfeitos, e sobram sete cestos (Mt 15,37).",
+      "O salmo diz o que a multidão recebeu: o Senhor é o pastor, e nada falta (Sl 22[23],1), ele prepara um banquete diante dos adversários (Sl 22[23],5), e, ainda que se passe pelo vale escuro, não há o que temer (Sl 22[23],4).",
+      "A leitura traz ainda a aclamação do povo: «Eis o nosso Deus, em quem esperávamos» (Is 25,9). No Evangelho, a multidão que viu os mudos falarem e os cegos verem responde do mesmo modo, porque glorifica o Deus de Israel (Mt 15,31).",
+      "Resta o que Jesus pede aos discípulos, que é dar o que têm: os sete pães e os peixes, que não bastavam para uma multidão, bastaram porque foram entregues a Jesus. O que cada um tem de tempo ou de comida é pouco diante da fome que vê, e é isso que ele pede para ser posto em suas mãos.",
+      "Agora, resta perguntar: diante de que necessidade eu disse, como os discípulos, que não havia como resolver? E o que eu tenho em casa, pouco que seja, que Jesus poderia partir e distribuir?",
+      "Hoje, posso separar uma parte da minha refeição, ou do que há em casa, e entregá-la a quem não tem o que comer. Posso também agradecer a Deus em voz alta antes de comer, como Jesus agradeceu antes de partir o pão."
+    ],
+    "oracao": [
+      "Senhor Jesus, Tu tens compaixão de quem não tem o que comer.",
+      "Parte e distribui, em minhas mãos, o pouco que eu tenho.",
+      "Prepara-nos o banquete que esperamos."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-02.jpg"
+  },
+  {
+    "data": "2026-12-03",
+    "tempo": "1ª Semana do Advento",
+    "memoria": "São Francisco Xavier, presbítero — Memória",
+    "cor": "Branco",
+    "titulo": "Quem ouve estas minhas palavras e as põe em prática",
+    "frase": "A tempestade é a mesma para as duas casas; muda o chão.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 26,1-6"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 117(118),1.8-9.19-21.25-27a (R. 26a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 7,21.24-27"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 7,21.24-27",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "Naquele tempo, disse Jesus a seus discípulos: “Nem todo aquele que me diz: ‘Senhor, Senhor’, entrará no Reino dos Céus, mas aquele que faz a vontade de meu Pai que está nos céus.\n\nPortanto, quem ouve estas minhas palavras e as põe em prática é comparado a um homem prudente que construiu sua casa sobre a rocha. Caiu a chuva, vieram as enchentes, sopraram os ventos e bateram contra aquela casa. Mas ela não caiu, porque estava construída sobre a rocha.\n\nPor outro lado, quem ouve estas minhas palavras e não as põe em prática é comparado a um homem sem juízo que construiu sua casa sobre a areia. Caiu a chuva, vieram as enchentes, sopraram os ventos e bateram contra aquela casa. E ela caiu, e foi grande a sua ruína”."
+    },
+    "reflexao": [
+      "Jesus separa quem diz «Senhor, Senhor» de quem faz a vontade do Pai (Mt 7,21), e a casa que resiste à chuva, às enchentes e aos ventos é a de quem ouve as suas palavras e as põe em prática (Mt 7,24-25). A tempestade é a mesma para as duas casas (Mt 7,25.27); muda apenas o chão em que cada uma foi posta.",
+      "A primeira leitura chama esse chão de «rocha eterna»: «Confiai no Senhor para sempre, pois o Senhor é uma rocha eterna» (Is 26,4). Sobre ela está a cidade forte, a que Deus dá a salvação por muralha e baluarte (Is 26,1), e a porta dessa cidade se abre à nação justa que se mantém fiel (Is 26,2). Paulo, falando da rocha que acompanhou Israel no deserto, diz que a rocha era Cristo (1Cor 10,4), e por isso construir sobre as palavras de Jesus é construir sobre ele. O salmo dá o mesmo conselho: é melhor refugiar-se no Senhor do que confiar nos homens e nos poderosos (Sl 117[118],8-9).",
+      "A casa na areia é a de quem confessa Jesus com a boca e deixa a vontade do Pai para depois. Mateus o chama de mōrós, tolo, em contraste com o homem prudente (Mt 7,24.26), e só a tempestade mostra a diferença, porque até ela chegar as duas casas estão de pé (Mt 7,27).",
+      "São Francisco Xavier, que a Igreja recorda hoje, é um exemplo de quem ouviu e pôs em prática, e a prática custou-lhe primeiro uma resistência. Nasceu em 1506 no castelo de Javier, em Navarra, e em Paris Inácio de Loyola, aos poucos, venceu a sua relutância. Em 15 de agosto de 1534 estava entre os sete que fizeram, em Montmartre, os votos de pobreza e castidade. A pedido do rei João III de Portugal, partiu de Roma para o Oriente em 1540 e desembarcou em Goa em maio de 1542. Chegou ao Japão em 1549, onde ficou dois anos e três meses e deixou cerca de dois mil cristãos aos cuidados de outros jesuítas. Morreu de febre em 3 de dezembro de 1552, na ilha de Sancian, hoje Shangchuan, quando tentava entrar na China, então fechada aos estrangeiros. Foi canonizado em 12 de março de 1622, na mesma cerimônia que Santo Inácio, e é padroeiro das missões católicas.",
+      "Quem se põe a caminho para anunciar Jesus a outros povos, como Xavier, vem em nome do Senhor. O refrão do salmo, «Bendito o que vem em nome do Senhor» (Sl 117[118],26), é a aclamação com que Jerusalém recebeu o próprio Jesus (Mt 21,9) e que a Igreja canta antes da consagração na Missa.",
+      "Para a maioria de nós, porém, a Palavra se pratica onde já estamos, porque Jesus manda perdoar (Mt 6,14) e dar de comer a quem tem fome (Mt 25,35).",
+      "Agora, resta perguntar: que palavra de Jesus eu ouvi muitas vezes e continuo sem pôr em prática? E em que eu tenho confiado como chão, no Senhor ou nos homens?",
+      "Hoje, posso escolher uma ordem de Jesus que venho adiando, como perdoar alguém, e cumpri-la. Posso também rezar por um missionário, ou por alguém que leva o Evangelho a outro lugar, pedindo a intercessão de São Francisco Xavier."
+    ],
+    "oracao": [
+      "Senhor Jesus, não me deixes dizer «Senhor, Senhor» sem fazer a vontade do Pai.",
+      "Por intercessão de São Francisco Xavier, dá-me a coragem de pôr em prática o que ouço.",
+      "Sê a rocha em que eu me apoio."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-03.jpg"
+  },
+  {
+    "data": "2026-12-04",
+    "tempo": "1ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "Tem piedade de nós, Filho de Davi!",
+    "frase": "A fé persevera atrás de Jesus sem ver.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 29,17-24"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 26(27),1.4.13-14 (R. 1a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 9,27-31"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 9,27-31",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "Naquele tempo, quando Jesus saía dali, dois cegos o seguiram, gritando: “Tem piedade de nós, Filho de Davi!” Quando chegou em casa, os cegos se aproximaram dele, e Jesus perguntou: “Vós credes que eu posso fazer isso?” Eles responderam: “Sim, Senhor”.\n\nEntão Jesus tocou os olhos deles, dizendo: “Faça-se segundo a vossa fé”. E os olhos deles se abriram. Jesus os advertiu severamente: “Cuidado para que ninguém o saiba!” Mas eles saíram e espalharam a fama de Jesus por toda aquela região."
+    },
+    "reflexao": [
+      "Dois cegos seguem Jesus gritando: «Tem piedade de nós, Filho de Davi!» (Mt 9,27). Chamam-no pelo título do rei prometido, e esse grito foi retomado na tradição da Oração a Jesus, como lembra o Catecismo (CIC 2616).",
+      "O que eles pedem, Isaías o anunciava para «aquele dia»: os surdos ouvirão as palavras do livro e, libertados da escuridão e das trevas, os olhos dos cegos verão (Is 29,18). Quando João Batista manda perguntar se Jesus é aquele que deve vir, a resposta começa por «os cegos veem» (Mt 11,5), e é isso que o profeta já tinha apontado como sinal.",
+      "Jesus não cura na rua: espera chegar em casa, e ali os cegos se aproximam (Mt 9,28), como quem insiste depois de ter seguido. Antes da cura vem a pergunta, «Vós credes que eu posso fazer isso?», e a resposta deles, «Sim, Senhor» (Mt 9,28), recebe a de Jesus: «Faça-se segundo a vossa fé» (Mt 9,29). O mesmo número do Catecismo ensina que Jesus atende a oração da fé, expressa em palavras ou em silêncio, mediante sinais que antecipam o poder da sua morte e ressurreição.",
+      "Há ainda outra cegueira, que a primeira leitura nomeia, a dos que erram em espírito, e Isaías promete que eles terão entendimento e que os murmuradores aceitarão a lição (Is 29,24). Os humildes, diz Isaías, se alegrarão ainda mais no Senhor, e os mais pobres exultarão no Santo de Israel (Is 29,19). Os dois curados são desses humildes: Jesus os advertiu com severidade (enebrimēthē) para que ninguém soubesse, mas eles espalharam a fama dele por toda a região (Mt 9,30-31).",
+      "O salmo põe na boca de quem espera a confiança dos cegos: «O Senhor é minha luz e salvação; de quem eu terei medo?» (Sl 26[27],1). O salmista diz esperar ver a bondade do Senhor na terra dos viventes (Sl 26[27],13), e o que ele espera é o que os cegos receberam em casa. Para os que ainda não veem, o salmo termina mandando esperar no Senhor, ser forte e ter coragem (Sl 26[27],14).",
+      "Os dois cegos não desistem quando Jesus segue adiante: vão atrás dele até a casa (Mt 9,27-28). A fé que Jesus pergunta se eles têm é essa, que persevera atrás dele sem ver, e o Advento é o tempo de seguir Jesus pedindo, como os cegos, o que ainda não vemos.",
+      "Agora, resta perguntar: em que parte da minha vida eu não vejo, e há quanto tempo não grito a Jesus por isso? E o que eu responderia, com sinceridade, se ele me perguntasse: «Credes que eu posso fazer isso?»",
+      "Hoje, posso rezar devagar, algumas vezes, «Senhor Jesus Cristo, Filho de Deus, tem piedade de mim, pecador», dizendo a Jesus em que eu não vejo. Posso também contar a alguém o que Jesus já fez por mim."
+    ],
+    "oracao": [
+      "Senhor Jesus, Filho de Davi, tem piedade de mim.",
+      "Abre os meus olhos, e faça-se em mim segundo a minha fé.",
+      "Dá-me a coragem de falar de Ti."
+    ],
+    "minutos": 3,
+    "imagem": "assets/2026-12-04.jpg"
   }
 ];
 
