@@ -16,6 +16,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="./support.js"></script>
+<script>if(/(^|\.)ideanunciai\.com\.br$/.test(location.hostname)){var cf=document.createElement('script');cf.defer=true;cf.src='https://static.cloudflareinsights.com/beacon.min.js';cf.setAttribute('data-cf-beacon','{"token": "793a6eb74e0746ccb4e1227c8ef3e1ee"}');document.head.appendChild(cf);}</script>
 </head>
 <body>
 <x-dc>
@@ -31,7 +32,7 @@
   <div style="background:#0e1830;color:#a7b0c4;font-family:'Source Sans 3',sans-serif;font-size:11px;letter-spacing:0.04em">
     <div style="max-width:1120px;margin:0 auto;padding:8px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
       <span>{{ hojeLonga }}</span>
-      <span style="display:flex;align-items:center;gap:8px"><span style="width:8px;height:8px;border-radius:50%;background:oklch(0.55 0.1 145)"></span>{{ r.tempo }}</span>
+      <span style="display:flex;align-items:center;gap:8px"><span title="{{ corNome }}" style="width:8px;height:8px;border-radius:50%;background:{{ corDot }}"></span>{{ r.tempo }}</span>
     </div>
   </div>
 
@@ -44,7 +45,6 @@
       <nav style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;letter-spacing:0.06em">
         <a href="{{ pagInicio }}" style="color:#d3d9e6;padding:7px 14px;border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Início</a>
         <a href="{{ pagReflexao }}" style="color:#fff;padding:7px 14px;border-radius:999px;white-space:nowrap;background:#23325a">Evangelho do dia</a>
-        <a href="artigos.html" style="color:#d3d9e6;padding:7px 14px;border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Artigos</a>
       </nav>
     </div>
   </header>
@@ -154,7 +154,6 @@
         <a href="{{ pagInicio }}" style="color:#a7b0c4" style-hover="color:#fff">Início</a>
         <a href="{{ pagReflexao }}" style="color:#a7b0c4" style-hover="color:#fff">Evangelho do dia</a>
         <a href="{{ pagTodas }}" style="color:#a7b0c4" style-hover="color:#fff">Todas as reflexões</a>
-        <a href="artigos.html" style="color:#a7b0c4" style-hover="color:#fff">Artigos</a>
       </div>
     </div>
     <div style="max-width:1120px;margin:0 auto;padding:12px 20px 20px;border-top:1px solid #23325a;font-size:11px">© 2026 Ide, anunciai!</div>
@@ -178,6 +177,8 @@ class Component extends DCLogic {
     const outros = todos.filter((_, k) => k !== i).slice(0, 6).map(IA.enfeitar);
     if (r.titulo) document.title = r.titulo + ' — Ide, anunciai!';
     return {
+      corDot: ({Verde:'oklch(0.55 0.1 145)',Branco:'#ffffff',Vermelho:'oklch(0.55 0.17 25)',Roxo:'oklch(0.45 0.13 305)',Rosa:'oklch(0.75 0.1 0)',Preto:'#000000'})[r.cor || 'Verde'] || 'oklch(0.55 0.1 145)',
+      corNome: 'Cor litúrgica: ' + (r.cor || 'Verde'),
       r, anterior: anterior || {}, temAnterior: !!anterior, outros, temOutros: outros.length > 0,
       pagTodas: IA.pagTodas, hojeLonga: IA.hojeLonga(), pagInicio: IA.pagInicio, pagReflexao: IA.pagReflexao,
       shareStory: async () => {
