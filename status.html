@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Status — Ide, anunciai!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="reflexoes.js"></script>
+<style>*{box-sizing:border-box}body{margin:0;background:#f6f7fa}a{color:#8a2f2a;text-decoration:none}a:hover{color:#6b221e}::selection{background:#dbe3f0}</style>
+</helmet>
+<div style="min-height:100vh;background:#f6f7fa;color:#1b2436;font-family:'Source Sans 3',sans-serif">
+  <header style="background:#14213d;color:#f3efe8">
+    <div style="max-width:960px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div style="display:flex;flex-direction:column;gap:2px">
+        <span style="font-family:'EB Garamond',Georgia,serif;font-size:21px;font-weight:500;line-height:1">Ide, anunciai!</span>
+        <span style="font-size:9px;letter-spacing:0.24em;text-transform:uppercase;color:#a7b0c4">Status do site</span>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <sc-for list="{{ periodos }}" as="p" hint-placeholder-count="3">
+          <button onClick="{{ p.escolher }}" style="font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;padding:7px 14px;border-radius:999px;cursor:pointer;border:1px solid {{ p.borda }};background:{{ p.fundo }};color:{{ p.cor }}">{{ p.rotulo }}</button>
+        </sc-for>
+      </div>
+    </div>
+  </header>
+
+  <main style="max-width:960px;margin:0 auto;padding:28px 20px 60px;display:flex;flex-direction:column;gap:20px">
+    <sc-if value="{{ semUrl }}" hint-placeholder-val="{{ false }}">
+      <div style="background:#fff;border:1px solid #e3e8f0;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px">
+        <h1 style="margin:0;font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:26px">Endereço do Worker</h1>
+        <p style="margin:0;font-size:14px;line-height:1.5;color:#3d4660">Cole o endereço do Worker da Cloudflare (termina em .workers.dev). Ele fica guardado neste aparelho.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <input value="{{ rascunho }}" onChange="{{ digitar }}" placeholder="https://estatisticas.seunome.workers.dev" style="flex:1 1 260px;min-width:0;font-family:'Source Sans 3',sans-serif;font-size:14px;padding:10px 14px;border:1px solid #c9d3e3;border-radius:999px;outline:none">
+          <button onClick="{{ salvarUrl }}" style="font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:#fff;background:#14213d;border:none;padding:10px 18px;border-radius:999px;cursor:pointer">Salvar</button>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ temErro }}" hint-placeholder-val="{{ false }}">
+      <div style="background:#fff4f2;border:1px solid #e9c2bd;color:#8a2f2a;border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.5">{{ erro }}</div>
+    </sc-if>
+
+    <sc-if value="{{ carregando }}" hint-placeholder-val="{{ false }}">
+      <p style="margin:0;font-size:14px;color:#5a6478">Carregando…</p>
+    </sc-if>
+
+    <sc-if value="{{ temDados }}" hint-placeholder-val="{{ false }}">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px">
+        <div style="background:#fff;border:1px solid #e3e8f0;border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:4px">
+          <span style="font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#5a6478">Visitas</span>
+          <span style="font-family:'EB Garamond',Georgia,serif;font-size:44px;font-weight:500;line-height:1">{{ visitas }}</span>
+        </div>
+        <div style="background:#fff;border:1px solid #e3e8f0;border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:4px">
+          <span style="font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#5a6478">Páginas vistas</span>
+          <span style="font-family:'EB Garamond',Georgia,serif;font-size:44px;font-weight:500;line-height:1">{{ views }}</span>
+        </div>
+      </div>
+
+      <sc-if value="{{ temDias }}" hint-placeholder-val="{{ false }}">
+        <section style="background:#fff;border:1px solid #e3e8f0;border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:14px">
+          <h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#14213d">Visitas por dia</h2>
+          <div style="display:flex;align-items:flex-end;gap:4px;height:140px">
+            <sc-for list="{{ porDia }}" as="d" hint-placeholder-count="7">
+              <div title="{{ d.titulo }}" style="flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;height:100%">
+                <span style="font-size:10px;color:#5a6478">{{ d.v }}</span>
+                <div style="width:100%;max-width:36px;height:{{ d.h }};min-height:2px;background:#14213d;border-radius:4px 4px 0 0"></div>
+                <span style="font-size:10px;color:#5a6478;white-space:nowrap">{{ d.rotulo }}</span>
+              </div>
+            </sc-for>
+          </div>
+        </section>
+      </sc-if>
+
+      <section style="background:#fff;border:1px solid #e3e8f0;border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:12px">
+        <h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#14213d">Páginas mais vistas</h2>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <sc-for list="{{ paginas }}" as="p" hint-placeholder-count="6">
+            <div style="display:flex;flex-direction:column;gap:4px">
+              <div style="display:flex;justify-content:space-between;gap:12px;font-size:14px">
+                <span style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ p.nome }}</span>
+                <span style="font-weight:600;flex:none">{{ p.n }}</span>
+              </div>
+              <div style="height:4px;background:#eef1f6;border-radius:4px"><div style="height:4px;width:{{ p.pct }};background:#8a2f2a;border-radius:4px"></div></div>
+            </div>
+          </sc-for>
+        </div>
+      </section>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px">
+        <sc-for list="{{ grupos }}" as="g" hint-placeholder-count="3">
+          <section style="background:#fff;border:1px solid #e3e8f0;border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:10px">
+            <h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#14213d">{{ g.titulo }}</h2>
+            <sc-for list="{{ g.itens }}" as="i" hint-placeholder-count="4">
+              <div style="display:flex;justify-content:space-between;gap:12px;font-size:14px;border-bottom:1px solid #f0f2f6;padding-bottom:6px">
+                <span style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ i.nome }}</span>
+                <span style="font-weight:600;flex:none">{{ i.n }}</span>
+              </div>
+            </sc-for>
+          </section>
+        </sc-for>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#5a6478">
+        <span>Atualizado {{ atualizado }} · os números se renovam a cada 5 minutos</span>
+      </div>
+    </sc-if>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { url: 'https://estatisticas.marcioarias-teologia.workers.dev', rascunho: '', dias: 7, dados: null, erro: '', carregando: false };
+  componentDidMount() { if (this.state.url) this.carregar(); }
+  carregar(dias) {
+    const d = dias || this.state.dias, url = this.state.url.replace(/\/+$/, '');
+    this.setState({ carregando: true, erro: '', dias: d });
+    fetch(url + '/?dias=' + d).then(r => r.json()).then(j => {
+      if (j.erro) this.setState({ erro: 'A Cloudflare respondeu: ' + j.erro, carregando: false, dados: null });
+      else this.setState({ dados: j, carregando: false });
+    }).catch(() => this.setState({ erro: 'Não consegui falar com o Worker. Confira o endereço e se o CF_TOKEN foi salvo.', carregando: false }));
+  }
+  nomePagina(p) {
+    p = (p || '/').replace(/\/+$/, '') || '/';
+    if (p === '/' || p === '/index.html' || p === '/index') return 'Início';
+    const fixo = { '/todas.html': 'Todas as reflexões', '/reflexao.html': 'Reflexão (link antigo)', '/meditacoes.html': 'Meditações — semanas', '/meditacoes-apresentacao.html': 'Meditações — apresentação', '/status.html': 'Status' };
+    if (fixo[p] || fixo[p + '.html']) return fixo[p] || fixo[p + '.html'];
+    let m = p.match(/(\d{4})-(\d{2})-(\d{2})/);
+    if (m) { const r = (window.REFLEXOES || []).find(x => x.data === m[0]); return m[3] + '/' + m[2] + ' · ' + (r ? r.titulo : 'Reflexão'); }
+    m = p.match(/meditacao-s(\d+)-d(\d)/);
+    if (m) { const D = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo']; return 'Meditação · Semana ' + (+m[1]) + ' · ' + (D[+m[2] - 1] || ''); }
+    return p;
+  }
+  origem(h) {
+    h = (h || '').toLowerCase();
+    if (!h) return 'Direto / WhatsApp';
+    if (h.includes('ideanunciai')) return 'Dentro do site';
+    if (h.includes('instagram')) return 'Instagram';
+    if (h.includes('facebook')) return 'Facebook';
+    if (h.includes('whatsapp') || h === 'wa.me') return 'WhatsApp';
+    if (h.includes('google')) return 'Google';
+    return h;
+  }
+  renderVals() {
+    const s = this.state, d = s.dados, fmt = n => (n || 0).toLocaleString('pt-BR');
+    const periodos = [[1, 'Últimas 24h'], [7, '7 dias'], [30, '30 dias']].map(([n, r]) => {
+      const on = s.dias === n;
+      return { rotulo: r, borda: on ? '#f3efe8' : '#3a4a72', fundo: on ? '#f3efe8' : 'transparent', cor: on ? '#14213d' : '#d3d9e6', escolher: () => s.url && this.carregar(n) };
+    });
+    const base = {
+      periodos, semUrl: !s.url, rascunho: s.rascunho, temErro: !!s.erro, erro: s.erro, carregando: s.carregando && !d,
+      digitar: e => this.setState({ rascunho: e.target.value }),
+      salvarUrl: () => { const u = s.rascunho.trim(); if (!u) return; try { localStorage.setItem('status-worker-url', u); } catch (e) {} this.setState({ url: u }, () => this.carregar()); },
+      trocarUrl: () => this.setState({ url: '', rascunho: s.url, dados: null })
+    };
+    if (!d) return Object.assign(base, { temDados: false });
+    const t = (d.total && d.total[0]) || {};
+    const dias = (d.dia || []).map(x => ({ v: (x.sum && x.sum.visits) || 0, data: x.dimensions.date }));
+    const max = Math.max(1, ...dias.map(x => x.v));
+    const porDia = dias.map(x => { const [, m, dd] = x.data.split('-'); return { v: x.v, h: Math.round(x.v / max * 100) + '%', rotulo: dd + '/' + m, titulo: dd + '/' + m + ': ' + x.v + ' visitas' }; });
+    const pagsMap = {};
+    (d.pagina || []).forEach(x => { const n = this.nomePagina(x.dimensions.requestPath); pagsMap[n] = (pagsMap[n] || 0) + x.count; });
+    const pags = Object.entries(pagsMap).sort((a, b) => b[1] - a[1]).slice(0, 20);
+    const pmax = Math.max(1, ...pags.map(x => x[1]));
+    const somar = (lista, chave, nomear) => { const m = {}; (lista || []).forEach(x => { const n = nomear(x.dimensions[chave]); m[n] = (m[n] || 0) + x.count; }); return Object.entries(m).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([nome, n]) => ({ nome, n: fmt(n) })); };
+    const ap = { desktop: 'Computador', mobile: 'Celular', tablet: 'Tablet' };
+    return Object.assign(base, {
+      temDados: true, visitas: fmt(t.sum && t.sum.visits), views: fmt(t.count),
+      temDias: s.dias > 1 && porDia.length > 0, porDia,
+      paginas: pags.map(([nome, n]) => ({ nome, n: fmt(n), pct: Math.round(n / pmax * 100) + '%' })),
+      grupos: [
+        { titulo: 'De onde vieram', itens: somar(d.origem, 'refererHost', h => this.origem(h)) },
+        { titulo: 'Aparelho', itens: somar(d.aparelho, 'deviceType', x => ap[x] || x || 'Outro') },
+        { titulo: 'País', itens: somar(d.pais, 'countryName', x => x || 'Desconhecido') }
+      ],
+      atualizado: new Date(d.atualizado).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })
+    });
+  }
+}
+</script>
+</body>
+</html>
