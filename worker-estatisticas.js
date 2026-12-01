@@ -25,7 +25,7 @@ export default {
     } } }`;
 
     const tk = String(env.CF_TOKEN || '').replace(/[^A-Za-z0-9_\-]/g, '');
-    if (!tk) return new Response(JSON.stringify({ erro: 'CF_TOKEN não encontrado nas variáveis do Worker.' }), { headers: head });
+    if (!tk) return new Response(JSON.stringify({ erro: 'CF_TOKEN não encontrado nas variáveis do Worker.' }), { headers: { ...head, 'Cache-Control': 'no-store' } });
     let corpo;
     try {
       const r = await fetch('https://api.cloudflare.com/client/v4/graphql', {
@@ -39,7 +39,7 @@ export default {
     } catch (e) {
       corpo = { erro: String(e) };
     }
-    const resp = new Response(JSON.stringify(corpo), { headers: head });
+    const resp = new Response(JSON.stringify(corpo), { headers: corpo.erro ? { ...head, 'Cache-Control': 'no-store' } : head });
     if (!corpo.erro) ctx.waitUntil(cache.put(chave, resp.clone()));
     return resp;
   }

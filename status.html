@@ -121,7 +121,7 @@ class Component extends DCLogic {
   carregar(dias) {
     const d = dias || this.state.dias, url = this.state.url.replace(/\/+$/, '');
     this.setState({ carregando: true, erro: '', dias: d });
-    fetch(url + '/?dias=' + d).then(r => r.json()).then(j => {
+    fetch(url + '/?dias=' + d + '&t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(j => {
       if (j.erro) this.setState({ erro: 'A Cloudflare respondeu: ' + j.erro, carregando: false, dados: null });
       else this.setState({ dados: j, carregando: false });
     }).catch(() => this.setState({ erro: 'Não consegui falar com o Worker. Confira o endereço e se o CF_TOKEN foi salvo.', carregando: false }));
