@@ -3118,9 +3118,9 @@ window.REFLEXOES = [
       "Hoje, posso ler este Evangelho em voz alta, devagar, e pedir ao Pai que me revele o Filho. Posso também agradecer-lhe, antes de qualquer pedido, por uma coisa que recebi sem merecer."
     ],
     "oracao": [
-      "Pai, Senhor do céu e da terra, louvo-Te de coração.",
-      "Faze-me pequenino diante de Ti e ensina-me a receber.",
-      "Mostra-me o teu Filho."
+      "Pai, Senhor do céu e da terra, louvo-Te de coração, como Jesus Te louvou exultando no Espírito Santo. Obrigado por Te revelares aos pequeninos.",
+      "Perdoa-me quando me tive por sábio e entendido e fechei os ouvidos ao que querias me mostrar. Faze-me pequenino diante de Ti e ensina-me a acolher, com simplicidade, o que queres me revelar.",
+      "Mostra-me o teu Filho, e que os meus olhos sejam felizes por vê-Lo."
     ],
     "minutos": 4,
     "imagem": "assets/2026-12-01.jpg"
@@ -3162,9 +3162,9 @@ window.REFLEXOES = [
       "Hoje, posso separar uma parte da minha refeição, ou do que há em casa, e entregá-la a quem não tem o que comer. Posso também agradecer a Deus em voz alta antes de comer, como Jesus agradeceu antes de partir o pão."
     ],
     "oracao": [
-      "Senhor Jesus, Tu tens compaixão de quem não tem o que comer.",
-      "Parte e distribui, em minhas mãos, o pouco que eu tenho.",
-      "Prepara-nos o banquete que esperamos."
+      "Senhor Jesus, Tu tens compaixão de quem não tem o que comer e não despedes ninguém em jejum. Obrigado por me alimentares com o teu pão.",
+      "Perdoa-me quando disse que não havia o que fazer diante da necessidade do irmão. Parte e distribui, em minhas mãos, o pouco que eu tenho.",
+      "Prepara-nos o banquete que esperamos, onde enxugarás as lágrimas de todas as faces."
     ],
     "minutos": 4,
     "imagem": "assets/2026-12-02.jpg"
@@ -3206,9 +3206,9 @@ window.REFLEXOES = [
       "Hoje, posso escolher uma ordem de Jesus que venho adiando, como perdoar alguém, e cumpri-la. Posso também rezar por um missionário, ou por alguém que leva o Evangelho a outro lugar, pedindo a intercessão de São Francisco Xavier."
     ],
     "oracao": [
-      "Senhor Jesus, não me deixes dizer «Senhor, Senhor» sem fazer a vontade do Pai.",
-      "Por intercessão de São Francisco Xavier, dá-me a coragem de pôr em prática o que ouço.",
-      "Sê a rocha em que eu me apoio."
+      "Senhor Jesus, não me deixes dizer «Senhor, Senhor» sem fazer a vontade do Pai. Tu és a rocha em que eu me apoio.",
+      "Perdoa-me as vezes em que ouvi a tua Palavra e a deixei para depois. Por intercessão de São Francisco Xavier, dá-me a coragem de pôr em prática o que ouço.",
+      "Quando vierem a chuva e os ventos, que a minha casa permaneça de pé, firmada em Ti."
     ],
     "minutos": 4,
     "imagem": "assets/2026-12-03.jpg"
@@ -3249,9 +3249,9 @@ window.REFLEXOES = [
       "Hoje, posso rezar devagar, algumas vezes, «Senhor Jesus Cristo, Filho de Deus, tem piedade de mim, pecador», dizendo a Jesus em que eu não vejo. Posso também contar a alguém o que Jesus já fez por mim."
     ],
     "oracao": [
-      "Senhor Jesus, Filho de Davi, tem piedade de mim.",
-      "Abre os meus olhos, e faça-se em mim segundo a minha fé.",
-      "Dá-me a coragem de falar de Ti."
+      "Senhor Jesus, Filho de Davi, tem piedade de mim. Tu conheces as trevas em que eu ainda não vejo.",
+      "Perdoa-me quando desisti de Te pedir e deixei de ir atrás de Ti. Abre os meus olhos, e faça-se em mim segundo a minha fé.",
+      "Dá-me a coragem de falar de Ti e de contar a todos o que fizeste por mim."
     ],
     "minutos": 3,
     "imagem": "assets/2026-12-04.jpg"
