@@ -116,7 +116,7 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { url: 'https://estatisticas.marcioarias-teologia.workers.dev', rascunho: '', dias: 7, dados: null, erro: '', carregando: false };
+  state = { url: 'https://contador.marcioarias-teologia.workers.dev', rascunho: '', dias: 7, dados: null, erro: '', carregando: false };
   componentDidMount() { if (this.state.url) this.carregar(); }
   carregar(dias) {
     const d = dias || this.state.dias, url = this.state.url.replace(/\/+$/, '');
