@@ -1,8 +1,8 @@
 ---
 titulo: Deus preparou uma santa morada para Seu Filho
-frase: Antes de enviar o seu Filho ao mundo, o Pai preparou para Ele uma Mãe preservada de todo pecado desde o primeiro instante da sua vida.
+frase: Meditação para a Solenidade da Imaculada Conceição da Virgem Maria, 8 de dezembro
 autor: Marcio Arias
-data: 2026-12-08
+data: 2026-12-02
 imagem: assets/artigos/deus-preparou-uma-santa-morada-para-seu-filho.jpg
 thumb: assets/artigos/deus-preparou-uma-santa-morada-para-seu-filho-thumb.jpg
 legenda: A Virgem Imaculada, cercada de anjos.
