@@ -3255,6 +3255,142 @@ window.REFLEXOES = [
     ],
     "minutos": 3,
     "imagem": "assets/2026-12-04.jpg"
+  },
+  {
+    "data": "2026-12-05",
+    "tempo": "1ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "De graça recebestes, de graça dai",
+    "frase": "Quem pede trabalhadores para a messe é o primeiro a ser enviado.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 30,19-21.23-26"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 146(147A),1-2.3-4.5-6 (R. Is 30,18)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 9,35–10,1.6-8"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 9,35–10,1.6-8",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "Naquele tempo, Jesus percorria todas as cidades e povoados, ensinando em suas sinagogas, pregando o Evangelho do Reino e curando todo tipo de doença e enfermidade. Vendo as multidões, teve compaixão delas, porque estavam cansadas e abatidas, como ovelhas sem pastor. Então disse a seus discípulos: “A messe é grande, mas poucos são os trabalhadores. Pedi, pois, ao dono da messe que mande trabalhadores para a sua colheita”.\n\nJesus chamou os doze discípulos e deu-lhes poder de expulsar os espíritos impuros e de curar todo tipo de doença e enfermidade. E disse-lhes: “Ide, de preferência, às ovelhas perdidas da casa de Israel. Pelo caminho, anunciai: ‘O Reino dos Céus está próximo’. Curai os doentes, ressuscitai os mortos, purificai os leprosos, expulsai os demônios. De graça recebestes, de graça dai”."
+    },
+    "reflexao": [
+      "Jesus percorria todas as cidades e povoados ensinando e pregando o Evangelho do Reino, e curava toda doença e enfermidade (Mt 9,35). Esse Mestre que ensina cumpre a promessa da primeira leitura, a de que o Senhor «não se esconderá mais» e os olhos do povo o verão (Is 30,20). A promessa vem depois de uma condição que Isaías descreve como «pão da angústia» e «água da aflição» (Is 30,20), e é nela que Jesus encontra as multidões.",
+      "Ao ver as multidões, Jesus teve compaixão delas, porque estavam cansadas e abatidas, como ovelhas sem pastor (Mt 9,36). Mateus usa dois particípios gregos, eskylmenoi e errimmenoi, que dizem maltratadas e jogadas por terra, e a imagem é a de quem perdeu o caminho e ficou sem quem o guie. É o dano que o pecado faz ao homem, que se afasta de quem o conduz e fica sozinho com o próprio cansaço.",
+      "Deus responde a esse estado com uma voz: quando o povo tiver de escolher entre a direita e a esquerda, os seus ouvidos ouvirão atrás dele uma palavra, «Este é o caminho; andai por ele» (Is 30,21). É a voz que faltava às ovelhas de Mateus, e Jesus a faz ouvir cada vez que ensina. O salmo mostra o outro lado da mesma ação: o Senhor reúne os dispersos de Israel e cura os corações feridos (Sl 146[147A],2-3). Isaías aponta o dia em que o Senhor curará a ferida do seu povo (Is 30,26).",
+      "A primeira leitura fala ainda de chuva sobre a semente e de pão abundante (Is 30,23), e é com a imagem da colheita que Jesus se volta para os discípulos: «A messe é grande, mas poucos são os trabalhadores» (Mt 9,37). O que ele manda fazer é rezar: «pedi ao dono da messe que mande trabalhadores para a sua colheita» (Mt 9,38). O verbo grego, ekbalē, quer dizer lançar para fora, e o dono da messe tira os trabalhadores de onde estão e os põe no campo.",
+      "Os discípulos a quem Jesus pede essa oração são os mesmos que ele chama em seguida. O Catecismo ensina que Jesus, desde o princípio da vida pública, escolheu doze homens para andarem com ele e participarem da sua missão, dando-lhes parte na sua autoridade (CIC 551), e a eles cabe expulsar os espíritos impuros e curar toda doença (Mt 10,1). A primeira missão é para as ovelhas perdidas da casa de Israel (Mt 10,6), as mesmas que Jesus viu sem pastor.",
+      "A ordem que fecha o texto vale para quem recebe essa autoridade: «De graça recebestes, de graça dai» (Mt 10,8). Os Doze não a conquistaram, e quem a recebeu de graça não tem o que cobrar por ela. O mesmo vale para tudo o que cada um recebeu de Deus. Rezar pelos trabalhadores da messe leva, assim, a perguntar o que Deus quer de quem reza, já que os discípulos mandados rezar foram os primeiros a ser enviados.",
+      "Agora, resta perguntar: diante de quem está cansado e abatido perto de mim, sinto a compaixão de Jesus ou apenas o incômodo? E o que eu recebi de graça de Deus e passei a tratar como coisa minha?",
+      "Hoje, posso rezar a Jesus, dono da messe, pedindo trabalhadores para a colheita da Igreja, e perguntar a ele o que me cabe nela. Posso também fazer de graça um serviço a quem me pede ajuda, sem esperar nada em troca."
+    ],
+    "oracao": [
+      "Senhor Jesus, Tu vês as multidões cansadas e abatidas e tens compaixão delas. Olha também para mim, que muitas vezes vejo quem sofre e não me aproximo.",
+      "Dono da messe, manda trabalhadores para a tua colheita. Dá-me um coração que sirva de graça, como de graça recebi de Ti.",
+      "Faze-me ouvir a tua voz que diz: «Este é o caminho». Dá-me a coragem de andar por ele, ainda que o cansaço me peça para parar."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-05.jpg"
+  },
+  {
+    "data": "2026-12-06",
+    "tempo": "2º Domingo do Advento — Ano B",
+    "cor": "Roxo",
+    "titulo": "Preparai o caminho do Senhor",
+    "frase": "A primeira palavra de Deus a quem pecou é de consolo.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 40,1-5.9-11"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 84(85),9ab-10.11-12.13-14 (R. 8)"
+      },
+      {
+        "rotulo": "Segunda leitura",
+        "ref": "2 Pedro 3,8-14"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Marcos 1,1-8"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mc 1,1-8",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Marcos",
+      "texto": "Princípio do Evangelho de Jesus Cristo, Filho de Deus. Está escrito no profeta Isaías: “Eis que envio meu mensageiro à tua frente, para preparar o teu caminho. Voz do que clama no deserto: Preparai o caminho do Senhor, endireitai suas veredas”.\n\nE assim apareceu João Batista no deserto, proclamando um batismo de conversão para o perdão dos pecados. Toda a Judeia e todos os habitantes de Jerusalém iam ao seu encontro; confessavam seus pecados e João os batizava no rio Jordão. João vestia-se de pelos de camelo, com um cinto de couro em volta dos rins, e se alimentava de gafanhotos e mel silvestre.\n\nE pregava: “Depois de mim virá alguém mais forte do que eu. Eu nem sou digno de me abaixar para desamarrar a correia de suas sandálias. Eu vos batizei com água, mas ele vos batizará com o Espírito Santo”."
+    },
+    "reflexao": [
+      "Marcos abre o seu Evangelho com a palavra archē, «princípio», a mesma com que o Gênesis começa na tradução grega, e o que ele põe nesse princípio é a voz de um homem no deserto, anunciada por Isaías (Mc 1,1-4). É o texto da primeira leitura: uma voz manda abrir no deserto o caminho do Senhor (Is 40,3).",
+      "Antes dessa ordem, Isaías ouve outra: «Consolai, consolai o meu povo» (Is 40,1), e o motivo é que o tempo de servidão terminou e a culpa foi expiada (Is 40,2). O povo está no exílio por causa do pecado, e a primeira palavra de Deus a quem pecou é de consolo, antes de qualquer exigência.",
+      "O trabalho de abrir o caminho cabe a João, que proclama no deserto um batismo de conversão para o perdão dos pecados (Mc 1,4). O Catecismo ensina que João Batista é o precursor imediato do Senhor, enviado para preparar o seu caminho (CIC 523), e que nele o Espírito Santo conclui o que dizia pelos profetas (CIC 719). O caminho que ele prepara está nas pessoas, que iam ao seu encontro de toda a Judeia e de Jerusalém e, batizadas no Jordão, confessavam os seus pecados (Mc 1,5). A confissão tira de cada um o que impede o Senhor de passar, como o vale aterrado e o monte rebaixado de Isaías (Is 40,4).",
+      "O salmo diz o que o povo ouve quando o caminho está livre: «Escutarei o que o Senhor vai falar: é a paz que ele anuncia ao seu povo» (Sl 84[85],9). A justiça caminha adiante do Senhor, como João vai à frente de Jesus, e a salvação segue os seus passos (Sl 84[85],14).",
+      "Pedro responde a quem acha que a vinda do Senhor está demorando: para o Senhor um dia é como mil anos (2Pd 3,8), e a demora é paciência, porque ele não quer que alguém pereça, mas que todos cheguem à conversão (2Pd 3,9). O tempo que falta antes do dia do Senhor é o tempo da conversão que João pregava no Jordão. Esperamos, segundo a promessa, novos céus e nova terra onde habita a justiça (2Pd 3,13), que é como a Sagrada Escritura chama, segundo o Catecismo, a renovação que transformará a humanidade e o mundo (CIC 1043). Por isso Pedro pede santidade a quem espera, para que o Senhor o encontre em paz, sem mancha e sem culpa (2Pd 3,11.14).",
+      "João sabe que o seu batismo apenas prepara a vinda de outro: depois dele virá alguém mais forte, e ele não é digno de desamarrar, inclinado, a correia das suas sandálias; esse batizará com o Espírito Santo (Mc 1,7-8). A água de João mostra o desejo de conversão, e o Espírito que Jesus dá é a graça que realiza o perdão. A primeira leitura já dizia como o mais forte virá: com poder, e como pastor que reúne os cordeiros e os leva ao colo (Is 40,10-11).",
+      "O Advento pede o que João pedia, que é confessar os pecados para que o caminho fique livre, e a Igreja oferece para isso o sacramento da Penitência, em que o próprio Senhor perdoa os pecados confessados.",
+      "Agora, resta perguntar: qual é o vale ou o monte que, em mim, impede o Senhor de chegar, e que eu ainda não confessei? E que parte do tempo que Deus me dá, em sua paciência, eu tenho gastado sem me converter?",
+      "Hoje, posso procurar o horário de confissão da minha paróquia e começar o exame de consciência, anotando o que preciso confessar. Posso também agradecer a Deus, em oração, a consolação que ele dá antes de pedir qualquer coisa."
+    ],
+    "oracao": [
+      "Senhor Deus, que consolas o teu povo, vem ao meu encontro. Fala-me ao coração, como falaste a Jerusalém, e dá-me ouvidos para escutar a tua paz.",
+      "Dá-me um coração que se converte e a coragem de confessar os meus pecados. Aplaina em mim o que Te impede de passar.",
+      "Faze-me esperar a tua vinda em paz, sem mancha e sem culpa. Ensina-me a aproveitar com seriedade a paciência com que me esperas."
+    ],
+    "minutos": 5,
+    "imagem": "assets/2026-12-06.jpg"
+  },
+  {
+    "data": "2026-12-07",
+    "tempo": "2ª Semana do Advento",
+    "memoria": "Santo Ambrósio, bispo e doutor da Igreja — Memória",
+    "cor": "Branco",
+    "titulo": "Os teus pecados estão perdoados",
+    "frase": "Jesus começa pelo perdão, que é a necessidade maior.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 35,1-10"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 84(85),9ab-10.11-12.13-14 (R. Is 35,4d)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 5,17-26"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 5,17-26",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Num daqueles dias, Jesus estava ensinando. Estavam sentados ali alguns fariseus e mestres da Lei, vindos de todos os povoados da Galileia, da Judeia e de Jerusalém. E o poder do Senhor estava com Jesus para curar.\n\nAlguns homens trouxeram um paralítico deitado numa maca, e procuravam fazê-lo entrar e colocá-lo diante de Jesus. Mas não conseguiram entrar por causa da multidão. Então subiram ao terraço, abriram uma brecha entre as telhas e o desceram, com a maca, para o meio da multidão, diante de Jesus. Vendo a fé deles, Jesus disse: “Homem, os teus pecados estão perdoados”.\n\nOs mestres da Lei e os fariseus começaram a pensar: “Quem é este que diz blasfêmias? Quem pode perdoar pecados, a não ser Deus?” Jesus percebeu os pensamentos deles e disse: “O que estais pensando em vossos corações? O que é mais fácil dizer: ‘Os teus pecados estão perdoados’, ou ‘Levanta-te e anda’? Pois para que saibais que o Filho do Homem tem na terra o poder de perdoar pecados, eu te ordeno”, disse ao paralítico, “levanta-te, pega a tua maca e vai para casa”.\n\nNo mesmo instante, o paralítico levantou-se diante deles, pegou a maca em que estava deitado e foi para casa, glorificando a Deus. Todos ficaram muito admirados e glorificavam a Deus. Cheios de temor, diziam: “Hoje vimos coisas extraordinárias!”"
+    },
+    "reflexao": [
+      "Os homens que carregam o paralítico fazem o que a primeira leitura manda: fortalecer as mãos cansadas e firmar os joelhos vacilantes (Is 35,3). A multidão fechava a entrada, e eles subiram ao terraço e desceram a maca, por uma brecha aberta entre as telhas, diante de Jesus (Lc 5,18-19).",
+      "Ao ver a fé deles, Jesus diz ao paralítico: «Homem, os teus pecados estão perdoados» (Lc 5,20). A palavra «deles» está no plural, porque Jesus responde à fé dos que carregaram o homem, e o perdão chega a quem não tinha como ir sozinho. Jesus começa pelo perdão, e não pela cura que os homens esperavam, porque a necessidade maior desse homem é a reconciliação com Deus.",
+      "Os mestres da Lei e os fariseus, que estavam sentados ali (Lc 5,17), perguntam: «Quem pode perdoar pecados, a não ser Deus?» (Lc 5,21), e a pergunta é certa. O Catecismo ensina que só Deus perdoa os pecados e que Jesus, por ser Filho de Deus, diz de si mesmo que o Filho do Homem tem na terra autoridade para perdoar pecados e exerce esse poder divino (CIC 1441). O que eles tomam por blasfêmia é o que Isaías anunciava, que o próprio Deus viria para salvar (Is 35,4).",
+      "Jesus pergunta então o que é mais fácil dizer, «Os teus pecados estão perdoados» ou «Levanta-te e anda» (Lc 5,23). A resposta é um sinal visível: ele manda o paralítico levantar-se, pegar a maca e ir para casa, para que se saiba que o Filho do Homem tem na terra poder de perdoar pecados (Lc 5,24). O homem se levanta, leva a maca em que era levado e vai para casa glorificando a Deus (Lc 5,25), e aparece nele o que Isaías prometera ao coxo, que saltaria como um cervo (Is 35,6). O povo diz que viu coisas extraordinárias, em grego paradoxa, que são as que contrariam o que se espera (Lc 5,26).",
+      "O salmo da liturgia diz que a misericórdia e a verdade se encontram e que a justiça e a paz se abraçam (Sl 84[85],11). Esse encontro acontece à vista de todos quando Jesus perdoa o pecado do homem e depois o levanta.",
+      "Santo Ambrósio, que a Igreja recorda hoje, serviu a esse perdão como bispo de Milão. Em 390, depois do massacre de Tessalônica, proibiu o imperador Teodósio de receber a comunhão até que se arrependesse, e Teodósio foi readmitido no Natal daquele ano, depois de cerca de oito meses de penitência. Ambrósio governava a província da Emília-Ligúria quando, em 374, o povo o aclamou bispo de Milão, ainda catecúmeno. Em uma semana recebeu o batismo e, apesar da relutância, a consagração episcopal, em 7 de dezembro, data em que a Igreja o celebra. Na Páscoa de 387, batizou em Milão Santo Agostinho.",
+      "Ambrósio deixou também um hino de Advento, o «Veni Redemptor gentium», «Vem, Redentor das nações», um dos quatro hinos que se reconhecem como dele com segurança e que a Liturgia das Horas traz nos dias 17 a 24 de dezembro. O hino pede a vinda do Senhor, que Isaías promete e que o Evangelho mostra no paralítico perdoado e de pé.",
+      "Agora, resta perguntar: quem eu já carreguei até Jesus, na oração ou com a minha ajuda concreta, e quem deixei do lado de fora por causa da multidão? E em que eu peço a Jesus a cura, quando ele quer antes me perdoar?",
+      "Hoje, posso rezar pelo nome de uma pessoa que não consegue ir sozinha a Jesus, por doença ou por pecado, e oferecer a ela uma ajuda concreta, uma visita ou um telefonema. Posso também agradecer a Deus, em voz alta, por quem me carregou até Jesus quando eu não conseguia ir."
+    ],
+    "oracao": [
+      "Senhor Jesus, só Tu podes perdoar os pecados. Perdoa os meus, e faze-me aceitar o perdão antes de pedir qualquer outra graça.",
+      "Vem salvar-me e levanta-me da minha paralisia. Que eu me ponha de pé e volte para casa glorificando-Te.",
+      "Dá-me fé para levar a Ti quem não consegue ir sozinho. Por intercessão de Santo Ambrósio, ensina-me a servir o teu perdão."
+    ],
+    "minutos": 5,
+    "imagem": "assets/2026-12-07.jpg"
   }
 ];
 
