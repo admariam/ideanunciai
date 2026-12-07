@@ -3391,6 +3391,185 @@ window.REFLEXOES = [
     ],
     "minutos": 5,
     "imagem": "assets/2026-12-07.jpg"
+  },
+  {
+    "data": "2026-12-08",
+    "tempo": "2ª Semana do Advento",
+    "memoria": "Imaculada Conceição da Bem-aventurada Virgem Maria — Solenidade",
+    "cor": "Branco",
+    "titulo": "Alegra-te, cheia de graça",
+    "frase": "Em Maria, a salvação chegou antes do pecado.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Gênesis 3,9-15.20"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 97(98),1.2-3ab.3cd-4 (R. 1a)"
+      },
+      {
+        "rotulo": "Segunda leitura",
+        "ref": "Efésios 1,3-6.11-12"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 1,26-38"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 1,26-38",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Naquele tempo, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, a uma virgem, prometida em casamento a um homem chamado José, da casa de Davi. A virgem se chamava Maria.\n\nO anjo entrou onde ela estava e disse: “Alegra-te, cheia de graça, o Senhor está contigo”. Maria ficou perturbada com essas palavras e começou a pensar qual seria o significado da saudação.\n\nO anjo, então, disse: “Não tenhas medo, Maria, porque encontraste graça diante de Deus. Eis que conceberás e darás à luz um filho, e lhe darás o nome de Jesus. Ele será grande e será chamado Filho do Altíssimo. O Senhor Deus lhe dará o trono de seu pai Davi, e ele reinará para sempre sobre a casa de Jacó, e o seu reino não terá fim”.\n\nMaria perguntou ao anjo: “Como acontecerá isso, se eu não conheço homem?” O anjo respondeu: “O Espírito Santo virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o santo que vai nascer de ti será chamado Filho de Deus. Também Isabel, tua parente, concebeu um filho na velhice, e já está no sexto mês aquela que era considerada estéril, porque para Deus nada é impossível”.\n\nMaria então disse: “Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra”. E o anjo retirou-se."
+    },
+    "reflexao": [
+      "Na solenidade da Imaculada Conceição, a liturgia põe lado a lado duas cenas: no jardim, Deus pergunta ao homem «Onde estás?» (Gn 3,9), e em Nazaré, Deus envia o anjo Gabriel a uma virgem chamada Maria (Lc 1,26-27).",
+      "O homem responde que ouviu os passos de Deus no jardim, teve medo, porque estava nu, e se escondeu (Gn 3,10). Interrogado, joga a culpa na mulher que Deus lhe deu por companheira, e a mulher joga na serpente (Gn 3,12-13). O pecado faz o homem fugir de quem o procura e acusar o outro.",
+      "Deus responde a essa fuga com uma promessa. Antes de qualquer sentença sobre o homem e a mulher, ele fala à serpente e anuncia uma inimizade entre ela e a mulher, e uma descendência da mulher que lhe esmagará a cabeça (Gn 3,15). João Paulo II reconhece em Maria a mulher anunciada por esse Protoevangelho, e em sua descendência o seu Filho, Jesus, vencedor de Satanás no mistério da Páscoa. O Catecismo lembra que Eva, apesar da desobediência, recebe no começo de tudo a promessa de uma descendência vencedora do Maligno e a de ser a mãe de todos os viventes (CIC 489). O nome Eva, em hebraico Ḥawwāh, soa como a palavra para «vivente», e o homem o dá à mulher logo depois da promessa (Gn 3,20).",
+      "Em Nazaré, o anjo chama Maria de «cheia de graça» (Lc 1,28). O grego, kecharitōmenē, é um particípio passivo, e o seu sujeito é Deus, que a cumulou de graça. O mesmo verbo aparece em Efésios, onde Paulo diz que o Pai nos agraciou no seu Bem-amado (Ef 1,6), e João Paulo II afirma que Maria recebe essa graça como primícia da Redenção. Paulo escreve ainda que Deus nos escolheu em Cristo, antes da fundação do mundo, para sermos santos e irrepreensíveis no amor (Ef 1,4). O Catecismo aplica esse texto a Maria: o Pai a escolheu em Cristo antes da criação do mundo, para ser santa e imaculada na sua presença, no amor (CIC 492).",
+      "Foi isso que Pio IX definiu como dogma em 8 de dezembro de 1854, na bula Ineffabilis Deus. A bem-aventurada Virgem Maria, diz a definição, foi preservada intacta de toda mancha do pecado original no primeiro instante da sua conceição, por singular graça de Deus e em previsão dos méritos de Jesus Cristo (CIC 491). Esse esplendor, diz o Catecismo, lhe vem totalmente de Cristo, porque ela foi remida de modo mais sublime, em atenção aos méritos do seu Filho (CIC 492). Maria foi salva por Cristo como todos nós, e a salvação chegou a ela antes do pecado, enquanto em nós chega depois.",
+      "Diante do anjo, Maria se perturba (Lc 1,29), como o homem se assustou no jardim, e em vez de se esconder ela pergunta: «Como acontecerá isso, se eu não conheço homem?» (Lc 1,34). Recebida a resposta, diz: «Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra» (Lc 1,38). O Catecismo ensina que ela respondeu pela obediência da fé (CIC 494), e lembra que Santo Ireneu e, com ele, não poucos Padres antigos dizem que o nó da desobediência de Eva foi desatado pela obediência de Maria.",
+      "O salmo manda cantar ao Senhor um canto novo, porque ele fez maravilhas (Sl 97[98],1), e Maria dirá, na casa de Isabel, que o Poderoso fez nela maravilhas (Lc 1,49). O Senhor recordou o seu amor e a sua fidelidade (Sl 97[98],3), e é a promessa do jardim que se cumpre em Nazaré.",
+      "A pergunta «Onde estás?» continua dirigida a cada um de nós. O Batismo, que perdoa o pecado original, nos põe na graça de Cristo, e a resposta de Maria mostra o que se pode dizer a Deus quando ele nos procura: «faça-se em mim segundo a tua palavra».",
+      "Agora, resta perguntar: onde estou eu quando Deus me procura, escondido atrás de desculpas ou de pé diante dele? E qual é a vontade de Deus que eu venho adiando cumprir?",
+      "Hoje, posso rezar a Ave-Maria devagar, parando nas palavras «cheia de graça», e agradecer a Deus a graça do meu Batismo. Posso também fazer a tarefa, ou dar o perdão, que venho adiando, dizendo a Deus: «faça-se em mim segundo a tua palavra»."
+    ],
+    "oracao": [
+      "Senhor Deus, Tu me procuras e me perguntas onde estou. Não me deixes esconder-me de Ti por medo ou por vergonha.",
+      "Pai, Tu me escolheste em Cristo para ser santo e irrepreensível no amor. Renova em mim a graça do Batismo e livra-me do pecado.",
+      "Por intercessão da Virgem Imaculada, dá-me ouvidos para a tua palavra. Que eu Te diga a cada dia o «faça-se» que ela Te disse."
+    ],
+    "minutos": 6,
+    "imagem": "assets/2026-12-08.jpg"
+  },
+  {
+    "data": "2026-12-09",
+    "tempo": "2ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "Vinde a mim, todos vós que estais cansados",
+    "frase": "O descanso que Jesus promete começa no perdão.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 40,25-31"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 102(103),1-2.3-4.8.10 (R. 1a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 11,28-30"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 11,28-30",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "Naquele tempo, disse Jesus: “Vinde a mim, todos vós que estais cansados de carregar o vosso fardo, e eu vos darei descanso. Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e encontrareis descanso. Pois o meu jugo é suave e o meu fardo é leve”."
+    },
+    "reflexao": [
+      "Jesus chama: «Vinde a mim, todos vós que estais cansados de carregar o vosso fardo, e eu vos darei descanso» (Mt 11,28). O convite responde ao que Isaías diz na primeira leitura, que até os jovens se cansam e se fatigam e que os moços tropeçam e caem (Is 40,30).",
+      "O profeta indica de onde vem esse cansaço. Jacó se queixa de que o seu caminho está escondido do Senhor e de que o seu direito passa despercebido ao seu Deus (Is 40,27). Quem fala assim não crê que Deus o vê e acaba por carregar sozinho o que lhe cabe.",
+      "Isaías responde mandando levantar os olhos para o alto, onde o Senhor faz sair em ordem as estrelas e chama cada uma pelo nome (Is 40,26). Quem chama cada estrela pelo nome não deixa escondido o caminho de Jacó, e o profeta lembra que o Senhor é Deus eterno, criador dos confins da terra, que não se cansa nem se fatiga (Is 40,28).",
+      "O Deus que não se cansa dá força ao cansado e multiplica o vigor de quem não tem força (Is 40,29). O salmo manda a alma bendizer o Senhor e não esquecer nenhum dos seus benefícios (Sl 102[103],1-2), e o primeiro que enumera é o perdão de todas as culpas, seguido da cura de todas as doenças (Sl 102[103],3). O descanso que Jesus promete começa, assim, no perdão, pois o Senhor não nos trata como exigem as nossas faltas (Sl 102[103],10).",
+      "Em troca, Jesus pede: «Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração» (Mt 11,29). Na Escritura o jugo costuma ser sinal de servidão, como o que Roboão ameaçou tornar mais duro para o povo (1Rs 12,4.11), e o jugo de Jesus vem unido ao verbo «aprender», que é o do discípulo. O Catecismo cita essas palavras para ensinar que o Verbo se fez carne para ser o nosso modelo de santidade (CIC 459).",
+      "Por isso o Advento é tempo de esperar o Senhor que vem manso e humilde de coração, e a Isaías cabe a última palavra: «os que esperam no Senhor renovam as suas forças» (Is 40,31). Esperar assim pede que o cansado deixe de pensar que o seu caminho está escondido e leve a Jesus, que o Natal mostrará numa criança, o fardo que carrega.",
+      "Agora, resta perguntar: que fardo eu carrego sozinho, como se o meu caminho estivesse escondido do Senhor? E o que Jesus quer me ensinar com a sua mansidão e a sua humildade, que eu ainda não aprendi?",
+      "Hoje, posso reservar dez minutos de silêncio diante de Jesus e dizer a ele, com o nome certo, o fardo que mais me cansa. Posso também rezar devagar o Salmo 102 e agradecer a Deus um perdão que recebi."
+    ],
+    "oracao": [
+      "Senhor Jesus, Tu me chamas quando estou cansado. Ensina-me a levar a Ti o fardo que me cansa, em vez de carregá-lo sozinho.",
+      "Senhor, Tu não Te cansas e dás força a quem não tem força. Renova as minhas forças, porque espero em Ti.",
+      "Faze-me tomar o teu jugo e aprender de Ti, manso e humilde de coração. Dá-me o descanso que só Tu podes dar."
+    ],
+    "minutos": 3,
+    "imagem": "assets/2026-12-09.jpg"
+  },
+  {
+    "data": "2026-12-10",
+    "tempo": "2ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "Não surgiu ninguém maior do que João Batista",
+    "frase": "A grandeza do pequeno vem de quem o segura.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 41,13-20"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 144(145),1.9.10-11.12-13ab (R. 8)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 11,11-15"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 11,11-15",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "Naquele tempo, disse Jesus às multidões: “Em verdade vos digo, entre os nascidos de mulher, não surgiu ninguém maior do que João Batista; no entanto, o menor no Reino dos Céus é maior do que ele. Desde os dias de João Batista até agora, o Reino dos Céus sofre violência, e os violentos o arrebatam. Com efeito, todos os Profetas e a Lei profetizaram até João. E, se quiserdes entender, ele é o Elias que há de vir. Quem tem ouvidos, ouça”."
+    },
+    "reflexao": [
+      "Jesus afirma que, entre os nascidos de mulher, não surgiu ninguém maior do que João Batista, e que o menor no Reino dos Céus é maior do que ele (Mt 11,11). A frase fica mais clara quando se vê o que cada um recebe: o Catecismo diz que João supera todos os profetas e é o último deles (CIC 523), e quem entra no Reino recebe o que João apenas anunciava.",
+      "Isaías mostra como Deus engrandece o pequeno. O Senhor segura pela mão direita o povo que ele mesmo chama de verme de Jacó e de povozinho de Israel, e lhe diz: «Não temas, eu te ajudo» (Is 41,13-14). O redentor que ele promete, o Santo de Israel, tem em hebraico o nome de gō'ēl, o parente mais próximo, a quem cabe resgatar o que um irmão pobre perdeu (Lv 25,25).",
+      "Ao pequeno que segura, o Senhor dá força: faz dele uma debulhadora nova e afiada, que tritura os montes (Is 41,15). Aos pobres e indigentes que procuram água, e não há, promete responder, abrindo rios sobre as colinas nuas e fontes no meio dos vales (Is 41,17-18). A grandeza do pequeno vem de quem o segura.",
+      "O salmo diz quem é o Senhor que age assim: bondoso e compassivo, paciente e cheio de amor (Sl 144[145],8), e rei de um reino que dura todos os séculos (Sl 144[145],13). É desse Reino que Jesus fala quando diz que ele sofre violência e que os violentos o arrebatam (Mt 11,12). O verbo grego admite duas leituras, «sofre violência» e «é tomado à força», e a Catena Aurea recolhe dos Padres a de que muitos, despertados pela pregação de João, correm a alcançá-lo com zelo. São os que iam ao Jordão e confessavam os seus pecados (Mc 1,5).",
+      "Jesus diz ainda que todos os Profetas e a Lei profetizaram até João e que ele é o Elias que há de vir (Mt 11,13-14). Malaquias anunciara que Deus enviaria o profeta Elias antes do grande e terrível dia do Senhor (Ml 3,23). O Catecismo ensina que João é esse «Elias que devia vir», que o fogo do Espírito habita nele e o faz correr à frente do Senhor que chega (CIC 718).",
+      "A condição posta por Jesus, «se quiserdes entender», e o apelo final, «Quem tem ouvidos, ouça» (Mt 11,14-15), pedem a vontade de quem escuta. O Advento pede essa vontade: quem se sabe pequeno, como o verme de Jacó, aceita a mão que o segura e corre ao Reino, em vez de temer ou de se julgar grande por si mesmo.",
+      "Agora, resta perguntar: de que eu tenho medo, esquecendo que o Senhor me segura pela mão direita? E de que modo eu procuro entrar no Reino, com o zelo de quem foi ao Jordão ou com a indiferença de quem deixa para depois?",
+      "Hoje, posso dizer a Jesus: «Segura a minha mão», e entregar a ele o medo que mais me ocupa. Posso também escolher uma atitude de zelo pelo Reino, como ir à Missa em dia de semana ou visitar um doente."
+    ],
+    "oracao": [
+      "Senhor, Tu seguras a minha mão direita e dizes: «Não temas, eu te ajudo». Livra-me do medo que me paralisa e do orgulho de me julgar grande sem Ti.",
+      "Redentor meu, Santo de Israel, Tu resgatas o que está perdido. Dá água a quem tem sede e faze brotar fontes onde tudo está seco.",
+      "Dá-me ouvidos para a voz que prepara o teu caminho. Dá-me zelo pelo teu Reino, Senhor bondoso e compassivo."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-10.jpg"
+  },
+  {
+    "data": "2026-12-11",
+    "tempo": "2ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "A sabedoria é justificada por suas obras",
+    "frase": "A recusa está no coração de quem ouve.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 48,17-19"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 1,1-2.3.4 e 6 (R. cf. Jo 8,12)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 11,16-19"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 11,16-19",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "Naquele tempo, disse Jesus às multidões: “Com quem vou comparar esta geração? Ela é como as crianças que se sentam nas praças e gritam para os companheiros: ‘Tocamos flauta, e não dançastes; cantamos lamentações, e não chorastes!’\n\nPois veio João, que não come nem bebe, e dizem: ‘Ele tem um demônio!’ Veio o Filho do Homem, que come e bebe, e dizem: ‘Eis um comilão e beberrão, amigo dos cobradores de impostos e dos pecadores!’ No entanto, a sabedoria é justificada por suas obras”."
+    },
+    "reflexao": [
+      "A primeira leitura termina num lamento do Senhor: «Se tivesses atendido aos meus mandamentos, a tua paz seria como um rio e a tua justiça como as ondas do mar» (Is 48,18). Esse «se» fala de uma paz que Israel podia ter e perdeu. Jesus encontra a mesma recusa na sua geração, comparada a crianças que gritam aos companheiros nas praças: «Tocamos flauta, e não dançastes; cantamos lamentações, e não chorastes!» (Mt 11,16-17).",
+      "A geração rejeita os dois mensageiros por razões contrárias. Veio João, que não come nem bebe, e dizem: «Ele tem um demônio!». Veio o Filho do Homem, que come e bebe, e dizem: «Eis um comilão e beberrão, amigo de cobradores de impostos e de pecadores!» (Mt 11,18-19). A recusa está no coração de quem ouve, porque, seja austero ou sociável, quem chama à conversão recebe censura.",
+      "A acusação de ser amigo de pecadores descreve a seu modo o que Jesus fazia. O Catecismo diz que ele escandalizou os fariseus por comer com os publicanos e os pecadores tão familiarmente como com eles (CIC 588), e sobretudo por ter identificado a sua conduta misericordiosa para com os pecadores com a atitude do próprio Deus (CIC 589). Em Isaías é o Senhor quem ensina para o bem do povo e o guia pelo caminho em que deve andar (Is 48,17). Jesus faz o mesmo entre os pecadores, porque não veio chamar os justos, mas os pecadores, para que se arrependam (Lc 5,32).",
+      "Jesus encerra com uma frase sobre a sabedoria: «A sabedoria é justificada por suas obras» (Mt 11,19). As obras de que fala são as que Mateus acaba de mostrar: os cegos veem, os coxos andam, os mortos ressuscitam e aos pobres se anuncia o Evangelho (Mt 11,5). O que decide quem tem razão são essas obras.",
+      "O salmo mostra o caminho de quem atende: feliz o homem que não segue o conselho dos ímpios, mas se compraz na lei do Senhor e a medita dia e noite (Sl 1,1-2). Ele é como a árvore plantada junto à corrente de água, que dá fruto no tempo certo (Sl 1,3). A corrente do salmo lembra o rio de Isaías, e a paz que o profeta promete é a do homem que atende à lei do Senhor. O refrão responde ao lamento: «Quem vos seguir, Senhor, terá a luz da vida» (cf. Jo 8,12).",
+      "Quem escuta os dois mensageiros, o que prega a penitência e o que come com os pecadores, atende ao Senhor que ensina para o seu bem. O Advento pede essa escuta, que se mostra na obediência a um mandamento posto em prática.",
+      "Agora, resta perguntar: de quem eu acho defeito para não ter de ouvir o que Deus me diz por ele? E qual é o mandamento do Senhor que eu sei que devo atender e continuo adiando?",
+      "Hoje, posso cumprir um mandamento que venho adiando, como perdoar alguém ou restituir o que devo. Posso também meditar o Salmo 1 antes de dormir e pedir a Deus a graça de gostar da sua lei."
+    ],
+    "oracao": [
+      "Senhor Deus, Tu me ensinas e me guias pelo caminho em que devo andar. Perdoa as vezes em que não Te escutei.",
+      "Jesus, amigo dos pecadores, Tu comes com quem precisa de Ti. Que eu não ache defeito em quem me chama à conversão.",
+      "Dá-me a graça de atender aos teus mandamentos e de pô-los em prática hoje. Ensina-me a seguir-Te, luz da vida."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-11.jpg"
   }
 ];
 
@@ -3400,6 +3579,31 @@ window.IA = (function () {
   const parse = (iso) => { const [y, m, d] = iso.split("-").map(Number); return new Date(y, m - 1, d); };
   const hoje = () => { const t = location.pathname.endsWith(".dc.html") ? new URLSearchParams(location.search).get("hoje") : null; if (t) return t; const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
   const local = location.pathname.endsWith(".dc.html");
+  // Preview interno: o editor abre a página do link sem o "?d=...&hoje=...".
+  // No clique guardamos esse pedaço do link e, quando a página abre, ele volta para o endereço.
+  if (local) {
+    const CHAVE = "ia-preview-link";
+    const nome = (p) => { const s = p.split("/").pop(); try { return decodeURIComponent(s); } catch (_) { return s; } };
+    const guardar = (e) => {
+      const a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+      if (!a) return;
+      let u; try { u = new URL(a.getAttribute("href"), location.href); } catch (_) { return; }
+      try {
+        if (u.search) localStorage.setItem(CHAVE, JSON.stringify({ pagina: nome(u.pathname), search: u.search, t: Date.now() }));
+        else localStorage.removeItem(CHAVE);
+      } catch (_) {}
+    };
+    addEventListener("pointerdown", guardar, true);
+    addEventListener("click", guardar, true);
+    if (!location.search) {
+      try {
+        const p = JSON.parse(localStorage.getItem(CHAVE) || "null");
+        if (p && p.pagina === nome(location.pathname) && Date.now() - p.t < 120000) {
+          history.replaceState(history.state, "", location.pathname + p.search + location.hash);
+        }
+      } catch (_) {}
+    }
+  }
   const pagInicio = local ? "Inicio.dc.html" : "index.html";
   const pagReflexao = local ? "Reflexao.dc.html" : "reflexao.html";
   const pagTodas = local ? "Todas as Reflexões.dc.html" : "todas.html";
