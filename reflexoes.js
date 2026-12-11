@@ -3570,6 +3570,143 @@ window.REFLEXOES = [
     ],
     "minutos": 4,
     "imagem": "assets/2026-12-11.jpg"
+  },
+  {
+    "data": "2026-12-12",
+    "tempo": "2ª Semana do Advento",
+    "memoria": "Bem-aventurada Virgem Maria de Guadalupe, Padroeira principal da América — Festa",
+    "cor": "Branco",
+    "titulo": "Bem-aventurada aquela que acreditou",
+    "frase": "Quem crê já não é escravo, mas filho.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Gálatas 4,4-7"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 95(96),1-2a.2b-3.10 (R. 3a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 1,39-47"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 1,39-47",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Naquele tempo, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. Entrou na casa de Zacarias e saudou Isabel. Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre.\n\nIsabel ficou cheia do Espírito Santo e, em alta voz, exclamou: “Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre! Como é que a mãe do meu Senhor vem me visitar? Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. Bem-aventurada aquela que acreditou, porque será cumprido o que o Senhor lhe prometeu!”\n\nEntão Maria disse: “A minha alma engrandece o Senhor, e o meu espírito exulta de alegria em Deus, meu Salvador”."
+    },
+    "reflexao": [
+      "Na festa de Nossa Senhora de Guadalupe, a liturgia lê as palavras de Paulo: quando chegou a plenitude do tempo, Deus enviou o seu Filho, nascido de mulher (Gl 4,4). Esse é o único texto de Paulo que menciona a mãe do Filho de Deus. O Catecismo faz desse versículo o anúncio da Boa-Nova: Deus enviou o seu Filho, nascido de uma mulher e sujeito à Lei, para resgatar os que estavam sujeitos à Lei e nos tornar seus filhos adotivos (CIC 422).",
+      "Lucas mostra essa mulher a caminho: Maria parte apressadamente para a região montanhosa e entra na casa de Zacarias, já com o Filho no seio (Lc 1,39-40). O Catecismo diz que Deus quis, para formar um corpo ao seu Filho, a livre cooperação de uma criatura (CIC 488), e a viagem de Maria mostra essa cooperação em ação.",
+      "Isabel, cheia do Espírito Santo, saúda Maria: «Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre!» (Lc 1,42). Ela pergunta como lhe é dado que a mãe do seu Senhor a visite (Lc 1,43), e o Catecismo convida o cristão a se admirar com Isabel diante da Mãe de Deus (CIC 2677). A bem-aventurança que Isabel proclama é a da fé: «Bem-aventurada aquela que acreditou» (Lc 1,45).",
+      "Quem acredita recebe o que Paulo chama de adoção: «já não és escravo, mas filho» (Gl 4,7). O Filho veio resgatar os que estavam sujeitos à Lei, e quem vive como escravo não ousa chamar Deus de Pai. Por isso Deus envia aos nossos corações o Espírito do seu Filho, que clama «Abbá, Pai!» (Gl 4,6), e o Catecismo recorda esse versículo ao ensinar que o conhecimento da fé só é possível no Espírito Santo (CIC 683).",
+      "A tradição conta que, entre 9 e 12 de dezembro de 1531, Maria apareceu no monte Tepeyac, ao norte da atual Cidade do México, a Juan Diego Cuauhtlatoatzin, um índio batizado sete anos antes. O relato mais antigo, o Nican Mopohua, escrito em náuatle em meados do século XVI, mostra a conversa confiante de um homem simples com a sua mãe.",
+      "Na canonização de Juan Diego, em 31 de julho de 2002, João Paulo II disse que Guadalupe e Juan Diego têm um profundo sentido eclesial e missionário e são modelo de evangelização perfeitamente inculturada. O salmo da festa dá a esse sentido a sua palavra: cantar ao Senhor um canto novo, narrar a sua glória entre as nações e dizer entre os povos que o Senhor é rei (Sl 95[96],1-3.10).",
+      "Maria responde a Isabel com um canto de alegria: «A minha alma engrandece o Senhor, e o meu espírito exulta de alegria em Deus, meu Salvador» (Lc 1,46-47). O batizado, que recebeu o Espírito que clama «Abbá», pode fazer a viagem de Maria: ir sem demora à casa de alguém, levando o Senhor que recebeu.",
+      "Agora, resta perguntar: eu me dirijo a Deus como filho que ousa dizer «Abbá, Pai» ou como escravo que o teme? E a quem eu posso ir apressadamente, como Maria, para levar Jesus?",
+      "Hoje, posso rezar o Pai-Nosso devagar, parando na palavra «Pai», e agradecer a Deus por me fazer seu filho. Posso também visitar ou telefonar a alguém que precisa de companhia e dizer a essa pessoa uma palavra de fé."
+    ],
+    "oracao": [
+      "Pai, Tu enviaste o teu Filho, nascido de mulher, para nos fazer teus filhos. Envia ao meu coração o Espírito que clama «Abbá, Pai!».",
+      "Virgem de Guadalupe, tu foste depressa à casa de Isabel e te mostraste ao humilde Juan Diego. Leva-me a Jesus e ensina-me a ouvir a sua palavra.",
+      "Senhor Jesus, dá-me a fé de Maria. Faze de mim um mensageiro que leva a Ti quem Te procura."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-12.jpg"
+  },
+  {
+    "data": "2026-12-13",
+    "tempo": "3º Domingo do Advento — Ano B",
+    "memoria": "Hoje, omite-se a Memória de Santa Luzia, virgem e mártir",
+    "cor": "Rosa",
+    "titulo": "No meio de vós está alguém que não conheceis",
+    "frase": "A alegria depende de reconhecer quem a traz.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 61,1-2a.10-11"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Lucas 1,46-48.49-50.53-54 (R. Is 61,10b)"
+      },
+      {
+        "rotulo": "Segunda leitura",
+        "ref": "1 Tessalonicenses 5,16-24"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "João 1,6-8.19-28"
+      }
+    ],
+    "evangelho": {
+      "ref": "Jo 1,6-8.19-28",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São João",
+      "texto": "Surgiu um homem enviado por Deus: seu nome era João. Ele veio como testemunha, para dar testemunho da luz, a fim de que todos chegassem à fé por meio dele. Ele não era a luz, mas veio para dar testemunho da luz.\n\nEste foi o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para lhe perguntar: “Quem és tu?” João confessou e não negou. Confessou: “Eu não sou o Cristo”. Eles perguntaram: “Então, quem és? Elias?” João respondeu: “Não sou”. “És o Profeta?” Ele respondeu: “Não”. Perguntaram-lhe então: “Quem és, para que possamos dar uma resposta àqueles que nos enviaram? Que dizes de ti mesmo?” João declarou: “Eu sou a voz que grita no deserto: Endireitai o caminho do Senhor, como disse o profeta Isaías”.\n\nAlguns dos enviados eram fariseus. Eles lhe perguntaram: “Por que então batizas, se não és o Cristo, nem Elias, nem o Profeta?” João respondeu: “Eu batizo com água, mas no meio de vós está alguém que não conheceis: aquele que vem depois de mim, e eu não sou digno de desamarrar a correia de sua sandália”. Isto aconteceu em Betânia, do outro lado do Jordão, onde João estava batizando."
+    },
+    "reflexao": [
+      "O terceiro domingo do Advento é chamado Gaudete, palavra latina que abre a antífona de entrada: «Alegrai-vos sempre no Senhor» (Fl 4,4). A liturgia de hoje mostra de onde vem essa alegria. Isaías exulta no Senhor, que o ungiu para dar a boa-nova aos pobres, curar os corações feridos e proclamar a libertação aos cativos (Is 61,1.10), e o salmo de resposta é o Magnificat, em que Maria exulta em Deus, seu Salvador (Lc 1,47).",
+      "A alegria depende de reconhecer quem a traz, e o Evangelho mostra o que acontece quando ele passa sem ser reconhecido. João diz aos enviados de Jerusalém: «No meio de vós está alguém que não conheceis» (Jo 1,26). Esses homens conhecem a Lei e os profetas, e as suas perguntas recaem sobre o mensageiro e não sobre aquele que ele anuncia.",
+      "João nega ser o Cristo, Elias ou o Profeta (Jo 1,20-21). O evangelista diz que ele confessou e não negou. João nega ser Elias em pessoa, e Lucas já havia dito que ele iria adiante do Senhor «no espírito e poder de Elias» (Lc 1,17), o que explica por que Jesus dirá que ele é o Elias que há de vir (Mt 11,14).",
+      "O que João afirma de si é que ele é a voz que grita no deserto: «Endireitai o caminho do Senhor» (Jo 1,23). O Catecismo diz que nele o Espírito Santo conclui o falar pelos profetas e que ele é a «voz» do Consolador que vai chegar (CIC 719). Por isso a sua missão é o testemunho: veio para dar testemunho da luz, a fim de que todos cheguem à fé por meio dele (Jo 1,7).",
+      "Paulo pede aos tessalonicenses o que o Advento pede: estar sempre alegres e orar sem cessar (1Ts 5,16-17). O Catecismo conta a alegria entre os frutos do Espírito Santo, perfeições que ele forma em nós como primícias da glória eterna (CIC 1832). Por isso Paulo manda não extinguir o Espírito (1Ts 5,19) e examinar tudo, retendo o que é bom (1Ts 5,21). O Deus da paz santifica totalmente quem o espera, e quem chama é fiel e o fará (1Ts 5,23-24).",
+      "A alegria deste domingo vem de conhecer aquele que está no meio de nós, e quem o conhece pode ser voz para quem ainda não o conhece, como João foi.",
+      "Agora, resta perguntar: em que parte da minha vida eu deixo de reconhecer Jesus, que está no meio de nós? E a quem posso apontar Jesus, com a minha palavra ou com o meu exemplo, como João apontou?",
+      "Hoje, posso rezar, antes de dormir, agradecendo a Deus por duas graças recebidas durante o dia, como Paulo pede. Posso também dizer a uma pessoa de casa ou do trabalho, em uma frase simples, o que Jesus fez na minha vida."
+    ],
+    "oracao": [
+      "Senhor, Tu vens para dar a boa-nova aos pobres e curar os corações feridos. Ensina-me a Te reconhecer no meio de nós.",
+      "Faze-me alegrar sempre em Ti e orar sem cessar. Não permitas que eu extinga o teu Espírito, e dá-me um coração que examina tudo e retém o bem.",
+      "Deus da paz, santifica-me totalmente, porque Tu és fiel. Faze de mim uma voz que aponta para Jesus, a luz que vem ao mundo."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-13.jpg"
+  },
+  {
+    "data": "2026-12-14",
+    "tempo": "3ª Semana do Advento",
+    "memoria": "São João da Cruz, presbítero e doutor da Igreja — Memória",
+    "cor": "Branco",
+    "titulo": "Com que autoridade fazes isto?",
+    "frase": "A verdade se mostra a quem quer ser ensinado.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Números 24,2-7.15-17a"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 24(25),4bc-5ab.6-7bc.8-9 (R. 4b)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 21,23-27"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 21,23-27",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "Naquele tempo, Jesus entrou no templo e, enquanto ensinava, os chefes dos sacerdotes e os anciãos do povo aproximaram-se dele e perguntaram: “Com que autoridade fazes isto? E quem te deu esta autoridade?”\n\nJesus respondeu: “Eu também vos farei uma pergunta. Se me responderdes, eu vos direi com que autoridade faço isto. De onde era o batismo de João: do céu ou dos homens?”\n\nEles discutiam entre si: “Se respondermos: ‘Do céu’, ele nos dirá: ‘Então por que não acreditastes nele?’ Se respondermos: ‘Dos homens’, é de temer a multidão, porque todos consideram João um profeta”. E responderam a Jesus: “Não sabemos”.\n\nJesus então disse: “Eu também não vos digo com que autoridade faço isto”."
+    },
+    "reflexao": [
+      "Os chefes dos sacerdotes e os anciãos perguntam a Jesus com que autoridade ele ensina no templo, e Jesus responde com outra pergunta: «De onde era o batismo de João: do céu ou dos homens?» (Mt 21,23-25). Eles discutem entre si, e o que pesam é a consequência de cada resposta: se disserem «do céu», Jesus perguntará por que não creram em João, e se disserem «dos homens», temem a multidão, que tem João por profeta (Mt 21,25-26). A resposta que dão é «Não sabemos» (Mt 21,27).",
+      "Eles têm uma opinião sobre João, como a discussão mostra, e a escondem. Com medo de serem contrariados e com medo do povo, escolhem dizer o que convém, e quem se guia assim perde a capacidade de dizer a verdade. A pergunta de Jesus ligava a autoridade dele à de João, e quem reconhecesse a de João teria de reconhecer a dele.",
+      "A primeira leitura traz o contrário. Balaão, que vem de fora de Israel, tem sobre si o Espírito de Deus e diz de si mesmo que é o homem de olhos abertos, que ouve as palavras de Deus e conhece a ciência do Altíssimo (Nm 24,2.15-16). O que ele vê é uma estrela que procede de Jacó e um cetro que se levanta de Israel (Nm 24,17). O Catecismo, ao tratar dos magos, diz que eles procuram em Israel, à luz messiânica da estrela de Davi, aquele que será o rei das nações (CIC 528), e a tradição cristã leu no oráculo de Balaão o anúncio do Messias. O estrangeiro vê de longe o que os chefes do templo dizem não saber.",
+      "O salmo mostra a disposição de quem vê: «Mostrai-me, Senhor, vossos caminhos, ensinai-me as vossas veredas; guiai-me na vossa verdade e instruí-me» (Sl 24[25],4-5). O Senhor guia os humildes na justiça e ensina aos humildes o seu caminho (Sl 24[25],9). A diferença entre o salmista e os chefes está em querer ser ensinado.",
+      "São João da Cruz, que a Igreja recorda hoje, viveu essa disposição em condições duras. Nascido em Fontiveros em 1542, dedicou-se com Santa Teresa à formação dos Carmelitas Descalços. Na noite de 3 para 4 de dezembro de 1577 foi preso pelos seus superiores e levado a Toledo, onde ficou cerca de oito meses e escreveu alguns dos seus melhores poemas. Naquela prisão compôs versos do Cântico espiritual, que começa com a pergunta da alma: «Onde te escondeste, Amado?». Em 1591, privado de todos os cargos depois de um duro confronto com o padre Doria, morreu em Úbeda na noite de 13 para 14 de dezembro, aos 49 anos. Pio XI o declarou Doutor da Igreja em 1926, com o título de Doutor Místico.",
+      "O Advento pede essa pergunta sincera, que quer a verdade mesmo quando ela custa. Quem pergunta como o salmista e como o santo encontra a estrela que Balaão viu de longe.",
+      "Agora, resta perguntar: diante de uma verdade que me incomoda, eu pergunto o que é verdadeiro ou o que me convém responder? Em que ponto eu digo «não sei» para não ter de mudar?",
+      "Hoje, posso rezar o verso do salmo, «Mostrai-me, Senhor, vossos caminhos», e perguntar a Deus qual verdade eu venho evitando. Posso também responder com sinceridade, sem calcular o que convém, a pergunta que alguém me fizer."
+    ],
+    "oracao": [
+      "Senhor, mostra-me os teus caminhos e ensina-me as tuas veredas. Guia-me na tua verdade, pois Tu és o Deus que me salva.",
+      "Livra-me do medo dos homens que me faz calar a verdade. Dá-me a humildade de perguntar e de ser ensinado.",
+      "Por intercessão de São João da Cruz, ensina-me a procurar-Te também quando parece que Te escondes. Vem, Senhor Jesus."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-14.jpg"
   }
 ];
 
