@@ -9,6 +9,10 @@ legenda: Juan Diego abre a tilma diante do bispo Zumárraga, e as flores caem no
 ---
 # Não estou eu aqui, que sou tua Mãe?
 
+> «Escuta e guarda no teu coração, meu filho, o mais novo: não é nada o que te assusta e te aflige. Não se perturbe o teu rosto nem o teu coração; não temas esta doença nem qualquer outra doença ou angústia. Não estou eu aqui, que sou tua Mãe? Não estás debaixo da minha sombra e da minha proteção? Não sou eu a fonte da tua alegria? Não estás no regaço do meu manto, no cruzar dos meus braços? Precisas de mais alguma coisa?»
+>
+> <span class="fonte">Nossa Senhora a Juan Diego, <em>Nican Mopohua</em></span>
+
 Na madrugada de 12 de dezembro de 1531, um índio de cinquenta e sete anos mudou de caminho para não encontrar a Virgem Maria. Juan Diego tinha pressa, porque o tio estava morrendo em casa e ele ia a Tlatelolco chamar um sacerdote que o confessasse; por isso decidiu contornar o morro do Tepeyac pelo outro lado, longe do lugar onde ela lhe aparecera nos dias anteriores, com medo de que o recado que ela lhe dera para o bispo o atrasasse. Nossa Senhora desceu ao encontro dele justamente pelo caminho que ele escolheu para escapar e, depois de ouvir o motivo da pressa, fez-lhe a pergunta que os católicos do México guardam até hoje como o coração de toda a história de Guadalupe: «Não estou eu aqui, que sou tua Mãe?»
 
 O que se conta dessas aparições, desde a situação do México recém-conquistado até os sinais que ficaram estampados na tilma de Juan Diego e os nomes que aparecem no relato, ajuda a entender por que essa pergunta foi feita àquele homem e naquela hora. Por isso convém percorrer a história desde o começo, sabendo que ela caminha para esse encontro no desvio do morro.
