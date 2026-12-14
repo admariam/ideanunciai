@@ -3707,6 +3707,175 @@ window.REFLEXOES = [
     ],
     "minutos": 4,
     "imagem": "assets/2026-12-14.jpg"
+  },
+  {
+    "data": "2026-12-15",
+    "tempo": "3ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "Qual dos dois fez a vontade do pai?",
+    "frase": "Quem se julga em ordem não encontra o que mudar.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Sofonias 3,1-2.9-13"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 33(34),2-3.6-7.17-18.19 e 23 (R. 7a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 21,28-32"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 21,28-32",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "Naquele tempo, Jesus disse aos sumos sacerdotes e aos anciãos do povo: “Que vos parece? Um homem tinha dois filhos. Dirigindo-se ao primeiro, disse: ‘Filho, vai trabalhar hoje na vinha!’ O filho respondeu: ‘Não quero’. Mas depois mudou de opinião e foi. O pai dirigiu-se ao outro filho e disse a mesma coisa. Este respondeu: ‘Sim, senhor, eu vou’. Mas não foi. Qual dos dois fez a vontade do pai?”\n\nOs sumos sacerdotes e os anciãos do povo responderam: “O primeiro”.\n\nJesus então lhes disse: “Em verdade vos digo: os publicanos e as prostitutas vos precedem no Reino de Deus. Porque João veio até vós, num caminho de justiça, e vós não acreditastes nele. Ao contrário, os publicanos e as prostitutas creram nele. Vós, porém, mesmo vendo isso, nem depois vos arrependestes para crer nele”."
+    },
+    "reflexao": [
+      "Jesus termina a parábola com uma pergunta, «Qual dos dois fez a vontade do pai?», e quem responde são os chefes dos sacerdotes e os anciãos, os mesmos que lhe haviam perguntado com que autoridade ensinava (Mt 21,23.31). Eles dizem «O primeiro» sem hesitar, e com isso reconhecem que fez a vontade do pai o filho que disse «Não quero» e depois foi. O segundo filho chama o pai de senhor e fica onde estava.",
+      "A primeira leitura mostra o que acontece quando o «sim» é só de palavra. Jerusalém, diz o profeta Sofonias, não prestou ouvidos ao apelo nem aceitou a correção (Sf 3,2), e o Senhor promete então dar aos povos lábios puros, para que todos invoquem o seu nome (Sf 3,9). No meio da cidade ele deixa um povo humilde e pobre, que se abriga no nome do Senhor e em cuja boca não se acha língua enganosa (Sf 3,12-13).",
+      "O primeiro filho se assemelha a esse povo humilde, pois, depois de dizer «Não quero», muda de opinião e vai, e é esse «depois» que Jesus destaca. Mateus usa o mesmo verbo grego nas duas cenas, e as traduções o dizem ora «mudar de opinião», quando o filho volta atrás (Mt 21,29), ora «arrepender-se», quando Jesus censura os chefes (Mt 21,32). Eles viram os publicanos e as prostitutas crerem em João e nem depois se arrependeram para crer nele. Quem já se julga em ordem com o pai não encontra o que mudar, e por isso os pecadores que reconheceram o erro precedem no Reino os que se tinham por justos (Mt 21,31).",
+      "Esse arrependimento é uma graça antes de ser uma decisão, pois o Catecismo ensina que a primeira obra da graça do Espírito Santo é a conversão (CIC 1989). O salmo dá voz ao filho que voltou atrás ao dizer que o pobre clamou e o Senhor o escutou (Sl 33[34],7). O pai chama o segundo filho com as mesmas palavras que usou com o primeiro (Mt 21,30), e por isso o convite «vai trabalhar hoje na vinha» (Mt 21,28) vale também para quem já disse «sim» muitas vezes e ainda não foi.",
+      "João veio num caminho de justiça (Mt 21,32), e a preparação que o Advento pede começa por reconhecer diante de Deus os «sim» que não cumprimos. Quem reconhece que respondeu como o segundo filho encontra na Confissão o lugar de dizer ao pai que não foi e de receber o perdão e a graça de ir hoje.",
+      "Agora, resta perguntar: qual «sim» eu disse a Deus, na Missa, na oração ou em casa, e ainda não cumpri? E há algum «não» meu que eu já reconheço como erro e que o Senhor espera que eu corrija?",
+      "Hoje, posso fazer a obra que prometi a Deus ou a alguém da minha casa e venho adiando, por menor que seja. Posso também marcar a minha Confissão antes do Natal e, se devo um pedido de perdão, fazê-lo hoje."
+    ],
+    "oracao": [
+      "Pai, Tu me chamas para trabalhar hoje na tua vinha. Dá-me a coragem de ir e a constância de não deixar para depois.",
+      "Senhor, escuta este pobre que clama a Ti. Concede-me a graça de mudar de opinião e de cumprir o que Te prometi.",
+      "Purifica os meus lábios, Deus de misericórdia, para que eu Te invoque com verdade. Que a minha palavra e a minha obra digam a mesma coisa."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-15.jpg"
+  },
+  {
+    "data": "2026-12-16",
+    "tempo": "3ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "És tu aquele que há de vir?",
+    "frase": "Feliz quem não tropeça no modo como Deus salva.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 45,6b-8.18.21b-25"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 84(85),9ab-10.11-12.13-14 (R. cf. Is 45,8)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 7,19-23"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 7,19-23",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Naquele tempo, João chamou dois de seus discípulos e os enviou ao Senhor para perguntar: “És tu aquele que há de vir, ou devemos esperar outro?” Chegando onde Jesus estava, os homens disseram: “João Batista nos mandou a ti para perguntar: ‘És tu aquele que há de vir, ou devemos esperar outro?’”\n\nNaquela mesma hora, Jesus curou muitas pessoas de doenças, enfermidades e espíritos malignos, e fez muitos cegos recuperarem a vista.\n\nEntão Jesus respondeu aos mensageiros: “Ide contar a João o que vistes e ouvistes: os cegos recuperam a vista, os paralíticos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, e a Boa-Nova é anunciada aos pobres. E feliz é aquele que não se escandaliza por causa de mim!”"
+    },
+    "reflexao": [
+      "João Batista está preso (Lc 3,20) e manda dois discípulos perguntar a Jesus: «És tu aquele que há de vir, ou devemos esperar outro?» (Lc 7,19). João havia anunciado que o machado já estava posto à raiz das árvores e que aquele que vinha depois dele traria a pá na mão para separar o trigo da palha (Lc 3,9.16-17), e agora lhe contam as obras de Jesus (Lc 7,18). A pergunta nasce da distância entre o que ele anunciou e o que agora ouve, e ele a envia ao próprio Senhor, porque só dele pode vir a resposta.",
+      "Jesus não responde com um título. Naquela hora cura muitos (Lc 7,21) e manda dizer a João o que os discípulos viram e ouviram: os cegos recuperam a vista, os paralíticos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam e a Boa-Nova chega aos pobres (Lc 7,22). A lista retoma Isaías, que anunciou a abertura dos olhos dos cegos (Is 35,5) e, no capítulo que a liturgia leu no domingo, o envio do profeta para dar a boa-nova aos pobres (Is 61,1). Jesus responde a João com a Escritura, mostrando já acontecendo o que ela anunciava.",
+      "Aos discípulos que perguntam se devem esperar outro, a primeira leitura responde pela boca do Senhor, que diz não haver outro (Is 45,6.18) e chama todos os confins da terra a voltar-se para ele e ser salvos (Is 45,22). Diante desse Deus, segundo Isaías, todo joelho se dobrará (Is 45,23), e Paulo aplica a Jesus essas palavras quando escreve que, ao nome de Jesus, todo joelho se dobra (Fl 2,10-11). A resposta à pergunta de João está, assim, na própria leitura, pois o Senhor que Isaías anuncia é o que está diante dos discípulos.",
+      "Jesus termina com uma bem-aventurança, «Feliz é aquele que não se escandaliza por causa de mim!» (Lc 7,23). O verbo grego diz tropeçar, e tropeça em Jesus quem esperava um Salvador diferente do que veio, como se Deus devesse agir pelo machado e pelo fogo antes de agir pela cura. O homem marcado pelo pecado quer decidir como Deus deve salvar, e Jesus responde a João com a sua primeira vinda, em que cura e anuncia a boa notícia aos pobres. O Catecismo diz que, no Advento, os fiéis renovam o desejo da segunda vinda enquanto participam na preparação da primeira (CIC 524).",
+      "A graça de aceitar o Salvador do modo como ele vem também é pedida na primeira leitura. O profeta pede que a salvação venha do alto e que a terra se abra para recebê-la (Is 45,8), versículo que a Igreja canta no Advento com as palavras latinas Rorate caeli e que o refrão do salmo retoma. O gesto que o Evangelho pede é o de João, que leva a pergunta ao próprio Senhor em vez de guardá-la. Pede também a atenção de quem reconhece a resposta de Jesus nos sacramentos que ele continua a dar e na boa notícia que a Igreja leva aos pobres.",
+      "Agora, resta perguntar: que pergunta eu tenho guardado de Jesus, por medo da resposta? E em que ponto eu o espero agindo de um modo que ele não escolheu?",
+      "Hoje, posso fazer a Jesus, na oração, a pergunta que guardo, com as palavras de João: «És tu?». Posso também visitar um doente ou um pobre da minha comunidade e levar-lhe companhia ou ajuda."
+    ],
+    "oracao": [
+      "Senhor Jesus, és Tu quem há de vir, e não espero outro. Dá-me a coragem de Te fazer a pergunta que guardo.",
+      "Deus de Israel, Tu dizes que não há outro Deus além de Ti. Volta o meu coração para Ti, para que eu seja salvo.",
+      "Faze-me ver o que Tu fazes e ouvir o que Tu dizes. Livra-me de tropeçar em Ti quando agires de um modo que eu não esperava."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-16.jpg"
+  },
+  {
+    "data": "2026-12-17",
+    "tempo": "3ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "Jesus Cristo, filho de Davi",
+    "frase": "Deus escolheu uma história com pecadores para chegar ao Salvador.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Gênesis 49,2.8-10"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 71(72),1-2.3-4ab.7-8.17 (R. cf. 7)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 1,1-17"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 1,1-17",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "Genealogia de Jesus Cristo, filho de Davi, filho de Abraão. Abraão gerou Isaac; Isaac gerou Jacó; Jacó gerou Judá e seus irmãos; Judá gerou, de Tamar, Farés e Zara; Farés gerou Esrom; Esrom gerou Aram; Aram gerou Aminadab; Aminadab gerou Naasson; Naasson gerou Salmon; Salmon gerou, de Raab, Booz; Booz gerou, de Rute, Obed; Obed gerou Jessé; Jessé gerou o rei Davi.\n\nDavi gerou Salomão, daquela que fora mulher de Urias; Salomão gerou Roboão; Roboão gerou Abias; Abias gerou Asa; Asa gerou Josafá; Josafá gerou Jorão; Jorão gerou Ozias; Ozias gerou Joatão; Joatão gerou Acaz; Acaz gerou Ezequias; Ezequias gerou Manassés; Manassés gerou Amon; Amon gerou Josias; Josias gerou Jeconias e seus irmãos, no tempo do exílio na Babilônia.\n\nDepois do exílio na Babilônia, Jeconias gerou Salatiel; Salatiel gerou Zorobabel; Zorobabel gerou Abiúd; Abiúd gerou Eliacim; Eliacim gerou Azor; Azor gerou Sadoc; Sadoc gerou Aquim; Aquim gerou Eliúd; Eliúd gerou Eleazar; Eleazar gerou Matã; Matã gerou Jacó; Jacó gerou José, o esposo de Maria, da qual nasceu Jesus, chamado Cristo.\n\nAssim, o total das gerações é: de Abraão até Davi, catorze gerações; de Davi até o exílio na Babilônia, catorze gerações; do exílio na Babilônia até Cristo, catorze gerações."
+    },
+    "reflexao": [
+      "A liturgia dedica os dias de 17 a 24 de dezembro à preparação mais direta do Natal. A Igreja começa hoje a cantar, nas Vésperas, as antífonas do Ó, e a primeira invoca Jesus como a Sabedoria que dispõe todas as coisas com força e suavidade e lhe pede que venha ensinar-nos o caminho. O Evangelho mostra essa Sabedoria agindo na história de um povo, pois Mateus abre o seu livro com os nomes que ligam Jesus a Abraão e a Davi (Mt 1,1) e os repete de geração em geração com o mesmo verbo, «gerou».",
+      "Entre esses nomes está o de Judá (Mt 1,2-3), e é a ele que se dirige a primeira leitura. Jacó, perto de morrer, diz que o cetro não se afastará de Judá até que venha aquele a quem pertence e a quem os povos obedecerão (Gn 49,10). A genealogia mostra o caminho desse cetro, de Judá a Davi e de Davi aos reis que vieram depois, até chegar a Jesus.",
+      "O próprio Judá, porém, errou gravemente, pois foi ele quem propôs vender o irmão José (Gn 37,26-27), e os filhos que Mateus lhe atribui, Farés e Zara, nasceram de sua nora Tamar (Gn 38; Mt 1,3). Mateus acrescenta Raab, de Jericó, e Rute, a moabita, e, de Betsabeia, diz apenas que fora mulher de Urias (Mt 1,5-6), o que lembra o homem que Davi mandou matar (2Sm 11). Uma linhagem com pecados e com estrangeiros é a que Deus escolheu para chegar ao Salvador, e Jesus dirá mais tarde que veio chamar os pecadores (Mt 9,13).",
+      "Depois de repetir «gerou» de um nome ao outro, Mateus muda a frase no último nome: «Jacó gerou José, o esposo de Maria, da qual nasceu Jesus» (Mt 1,16). O verbo passa a «nasceu», e o grego usa aí a forma passiva do mesmo verbo: José entra na lista como esposo de Maria, e Jesus nasce dela.",
+      "O salmo mostra para quem vem esse filho de Davi. Ele é o rei que faz justiça ao povo e aos pobres (Sl 71[72],1-2), e nele serão abençoados todos os povos (Sl 71[72],17), a bênção prometida a Abraão (Gn 12,3), cujo nome Mateus põe na primeira linha.",
+      "Quem recebeu a fé também está numa lista de nomes, a das pessoas que a transmitiram, como os pais e os avós, com as suas virtudes e os seus pecados. A lista de hoje ensina a agradecer a Deus por eles e a rezar por eles, um a um, pelo nome.",
+      "Agora, resta perguntar: por qual dos meus antepassados eu ainda não rezei, por vergonha de um fato da história dele? E o que, na minha própria história, eu julgo que Deus não pode usar?",
+      "Hoje, posso escrever os nomes dos meus pais e avós e rezar por eles uma Ave-Maria, agradecendo a fé que me deixaram. Posso também pedir uma Missa pelos que já morreram na minha família."
+    ],
+    "oracao": [
+      "Senhor Jesus, filho de Davi e de Abraão, Tu és a Sabedoria que dispõe todas as coisas. Vem ensinar-nos o caminho.",
+      "Agradeço-Te por todos os que me transmitiram a fé. Perdoa as suas faltas e as minhas, e acolhe os que já partiram.",
+      "Faze de mim um elo fiel desta história que Tu conduzes. Que o teu nome seja bendito entre todos os povos da terra."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-17.jpg"
+  },
+  {
+    "data": "2026-12-18",
+    "tempo": "3ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "Não tenhas medo de receber Maria como tua esposa",
+    "frase": "José aceita o que Deus lhe confia sem ter entendido tudo.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Jeremias 23,5-8"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 71(72),1-2.12-13.18-19 (R. cf. 7)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 1,18-24"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 1,18-24",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo. José, seu marido, era justo e, não querendo denunciá-la, resolveu abandonar Maria em segredo.\n\nEnquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe em sonho e lhe disse: “José, Filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo. Ela dará à luz um filho, e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados”.\n\nTudo isso aconteceu para que se cumprisse o que o Senhor havia dito pelo profeta: “Eis que a virgem conceberá e dará à luz um filho, que se chamará Emanuel, que significa: Deus está conosco”.\n\nQuando acordou, José fez conforme o anjo do Senhor havia mandado, e aceitou sua esposa."
+    },
+    "reflexao": [
+      "Mateus diz que José era justo e, no mesmo versículo, que ele resolveu abandonar Maria em segredo, não querendo denunciá-la (Mt 1,19). A lei de Moisés previa pena grave para a noiva infiel (Dt 22,23-24), e a justiça de José o leva a poupá-la da denúncia, mas também a se afastar dela. O que Deus quer dele, só o anjo diz, em sonho: «José, Filho de Davi, não tenhas medo de receber Maria como tua esposa» (Mt 1,20).",
+      "Para o justo José, a primeira leitura diz de onde vem a justiça que salva, pois o Senhor promete suscitar para Davi um descendente justo, que será chamado «O Senhor é a nossa justiça» (Jr 23,5-6). O anjo se dirige a José como «Filho de Davi», e o menino que Maria dará à luz entra na casa de Davi quando José, a quem o anjo manda dar-lhe o nome, o chama de Jesus (Mt 1,20-21).",
+      "O nome que José deve dar ao menino diz o que essa justiça faz, pois Jesus quer dizer «Deus salva», e o anjo explica que ele vai salvar o seu povo dos seus pecados (Mt 1,21). Como só Deus pode perdoar os pecados, o Catecismo ensina que é o próprio Deus quem salva o seu povo, em Jesus, seu Filho eterno feito homem (CIC 430). Mateus cita Isaías para dar ao menino também o nome de Emanuel, «Deus está conosco» (Mt 1,22-23; Is 7,14), e quem salva o povo dos pecados é, desde o nascimento, o Deus presente entre nós.",
+      "A salvação que o nome de Jesus promete vai além da libertação do Egito, porque, como lembra o Catecismo, Deus não se contentou em libertar Israel da servidão e salva também o seu povo do pecado (CIC 431). Jeremias já anunciava que virão dias em que ninguém mais jurará pelo Senhor que tirou os israelitas do Egito, mas por aquele que os reconduziu das terras para onde os dispersou (Jr 23,7-8). A antífona de hoje, o Ó Adonai, invoca nas Vésperas Jesus como guia da casa de Israel, que apareceu a Moisés na sarça e lhe deu a lei no Sinai, e lhe pede que venha nos resgatar.",
+      "José responde sem dizer palavra, e ao acordar faz conforme o anjo havia mandado e aceita a sua esposa (Mt 1,24). Nenhum Evangelho registra uma palavra dita por ele. José aceita o que Deus lhe confia sem ter entendido tudo, e o Advento pede o mesmo a quem tem em casa uma pessoa difícil ou uma tarefa que preferiria evitar.",
+      "Agora, resta perguntar: o que, ou quem, eu pretendo deixar em segredo, por medo de receber o que Deus me confia? E de que modo a minha ideia de justiça me impede de aceitar o que o Senhor me manda?",
+      "Hoje, posso aceitar com paz uma tarefa ou uma pessoa que venho evitando e rezar por ela. Posso também pedir a São José que me ensine a obedecer sem medo."
+    ],
+    "oracao": [
+      "Senhor, Tu és a nossa justiça e a nossa salvação. Dá-me um coração que escute o teu anjo e Te obedeça.",
+      "Jesus, Deus que salva, guia da casa de Israel, vem resgatar-nos do pecado. Emanuel, fica conosco e faze-me aceitar a vontade do Pai.",
+      "São José, homem justo, ensina-me a receber sem medo o que Deus me confia. Ensina-me a obedecer sem demora."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-18.jpg"
   }
 ];
 
