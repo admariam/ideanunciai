@@ -3876,6 +3876,136 @@ window.REFLEXOES = [
     ],
     "minutos": 4,
     "imagem": "assets/2026-12-18.jpg"
+  },
+  {
+    "data": "2026-12-19",
+    "tempo": "3ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "Deus ouviu a tua súplica",
+    "frase": "O Advento pede que creiamos antes de ver.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Juízes 13,2-7.24-25a"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 70(71),3-4a.5-6ab.16-17 (R. cf. 8a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 1,5-25"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 1,5-25",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Nos dias de Herodes, rei da Judeia, havia um sacerdote chamado Zacarias, do grupo de Abias. Sua esposa era descendente de Aarão e chamava-se Isabel. Ambos eram justos diante de Deus e seguiam, de modo irrepreensível, todos os mandamentos e preceitos do Senhor. Mas não tinham filhos, porque Isabel era estéril, e os dois já eram de idade avançada.\n\nCerto dia, estando o seu grupo de serviço no Templo, coube a Zacarias, por sorteio, segundo o costume dos sacerdotes, entrar no santuário do Senhor para oferecer o incenso. Toda a multidão do povo estava do lado de fora, rezando, durante a hora do incenso. Então apareceu-lhe um anjo do Senhor, de pé, à direita do altar do incenso. Ao vê-lo, Zacarias ficou perturbado, e o temor apoderou-se dele.\n\nMas o anjo disse: “Não tenhas medo, Zacarias, porque Deus ouviu a tua súplica. Tua esposa, Isabel, vai ter um filho, e tu lhe darás o nome de João. Ficarás alegre e feliz, e muitos se alegrarão com o nascimento dele, porque ele será grande diante do Senhor. Não beberá vinho nem bebida fermentada, e ficará repleto do Espírito Santo desde o ventre materno. Reconduzirá muitos dos filhos de Israel ao Senhor, seu Deus. Caminhará à frente do Senhor, com o espírito e o poder de Elias, para converter o coração dos pais aos filhos e os rebeldes à sabedoria dos justos, e para preparar ao Senhor um povo bem disposto”.\n\nZacarias disse ao anjo: “Como posso ter certeza disso? Pois eu sou velho, e minha esposa é de idade avançada”. O anjo respondeu: “Eu sou Gabriel, e estou sempre na presença de Deus. Fui enviado para falar contigo e anunciar-te esta boa notícia. E agora ficarás mudo, sem poder falar até o dia em que estas coisas acontecerem, porque não acreditaste nas minhas palavras, que se cumprirão no devido tempo”.\n\nO povo estava esperando Zacarias e estranhava que ele demorasse tanto no santuário. Quando saiu, Zacarias não podia falar com eles. Então perceberam que ele tivera uma visão no santuário. Ele lhes fazia sinais e continuava mudo. Quando terminou o tempo do seu serviço, Zacarias voltou para casa.\n\nAlgum tempo depois, sua esposa Isabel ficou grávida e, durante cinco meses, ficou escondida. Ela dizia: “Eis o que o Senhor fez por mim, quando se dignou tirar a vergonha que eu sofria diante dos homens”."
+    },
+    "reflexao": [
+      "Zacarias, sacerdote do grupo de Abias, recebe por sorteio a tarefa de oferecer o incenso no santuário do Senhor, enquanto o povo reza do lado de fora (Lc 1,5.8-10). Ali o anjo lhe diz: «Não tenhas medo, Zacarias, porque Deus ouviu a tua súplica» (Lc 1,13). A súplica atendida é a de um casal justo e idoso, a quem Isabel, estéril, não dera filhos (Lc 1,6-7).",
+      "A mesma situação abre a primeira leitura, pois a mulher de Manoá era estéril e o anjo do Senhor lhe anuncia um filho consagrado a Deus desde o ventre materno, que começará a libertar Israel das mãos dos filisteus (Jz 13,2-5). No Evangelho, o anjo diz que João ficará repleto do Espírito Santo desde o ventre materno (Lc 1,15), e o salmista confessa que se apoiou em Deus desde o ventre da sua mãe (Sl 70[71],6). Nos três textos Deus escolhe a pessoa antes que ela possa agir, e a Igreja chama de graça essa iniciativa de Deus.",
+      "Zacarias, no entanto, recebe a promessa e pede uma garantia: «Como posso ter certeza disso? Pois eu sou velho, e minha esposa é de idade avançada» (Lc 1,18). Ele alega a idade do casal, e a primeira leitura mostra que a esterilidade de uma mulher não detém a promessa de Deus. O anjo se apresenta como Gabriel, que está sempre na presença de Deus (Lc 1,19), e o sinal que Zacarias recebe é a mudez, porque não acreditou nas palavras do anjo (Lc 1,20).",
+      "Ora, quem reza durante anos e, ao ser atendido, encontra motivos para duvidar, repete o erro de Zacarias, e o exame de consciência de hoje começa por nós. Isabel, ao contrário, depois de cinco meses escondida, atribui tudo ao Senhor, que se dignou tirar dela a vergonha que sofria diante dos homens (Lc 1,24-25). Zacarias recupera a fala quando nasce o filho, e é ele quem lhe dá o nome (Lc 1,59-64).",
+      "Sansão, segundo o anjo, apenas começará a libertar Israel dos filisteus (Jz 13,5), e João caminhará à frente do próprio Senhor, com o espírito e o poder de Elias, para lhe preparar um povo bem disposto (Lc 1,17). O Catecismo diz que o fogo do Espírito habita em João e o faz correr à frente do Senhor que vem (CIC 718). Essa disposição, que o Advento pede de nós, consiste em crer na palavra de Deus antes de ver o seu cumprimento.",
+      "Agora, resta perguntar: qual pedido eu faço a Deus há anos e, se fosse atendido hoje, eu acreditaria que a resposta veio dele? E em que ponto eu exijo uma garantia antes de obedecer?",
+      "Hoje, posso rezar o pedido que faço há mais tempo e terminar dizendo ao Senhor que creio que ele me ouve. Posso também ficar alguns minutos em silêncio diante do Santíssimo ou do presépio, sem pedir nada, só escutando."
+    ],
+    "oracao": [
+      "Senhor, Tu ouves a súplica de quem espera em Ti. Dá-me a graça de crer no que me prometes.",
+      "Deus de Israel, Tu me conheces desde o ventre da minha mãe. Perdoa as vezes em que pedi uma garantia antes de crer.",
+      "Prepara o meu coração para receber o teu Filho que vem. Ensina-me o silêncio de quem escuta a tua palavra e a cumpre."
+    ],
+    "minutos": 5,
+    "imagem": "assets/2026-12-19.jpg"
+  },
+  {
+    "data": "2026-12-20",
+    "tempo": "4º Domingo do Advento — Ano B",
+    "cor": "Roxo",
+    "titulo": "Faça-se em mim segundo a tua palavra",
+    "frase": "A casa em que Deus vem habitar é Maria.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "2 Samuel 7,1-5.8b-12.14a.16"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 88(89),2-3.4-5.27.29 (R. 2a)"
+      },
+      {
+        "rotulo": "Segunda leitura",
+        "ref": "Romanos 16,25-27"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 1,26-38"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 1,26-38",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Naquele tempo, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, a uma virgem, prometida em casamento a um homem chamado José, da casa de Davi. A virgem se chamava Maria.\n\nO anjo entrou onde ela estava e disse: “Alegra-te, cheia de graça, o Senhor está contigo”. Maria ficou perturbada com essas palavras e começou a pensar qual seria o significado da saudação.\n\nO anjo, então, disse: “Não tenhas medo, Maria, porque encontraste graça diante de Deus. Eis que conceberás e darás à luz um filho, e lhe darás o nome de Jesus. Ele será grande e será chamado Filho do Altíssimo. O Senhor Deus lhe dará o trono de seu pai Davi, e ele reinará para sempre sobre a casa de Jacó, e o seu reino não terá fim”.\n\nMaria perguntou ao anjo: “Como acontecerá isso, se eu não conheço homem?” O anjo respondeu: “O Espírito Santo virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o santo que vai nascer de ti será chamado Filho de Deus. Também Isabel, tua parente, concebeu um filho na velhice, e já está no sexto mês aquela que era considerada estéril, porque para Deus nada é impossível”.\n\nMaria então disse: “Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra”. E o anjo retirou-se."
+    },
+    "reflexao": [
+      "A primeira leitura começa com um desejo bom: Davi, em paz na sua casa, vê que a arca de Deus continua numa tenda e quer construir uma casa para o Senhor (2Sm 7,1-2). O profeta Natã o aprova sem demora e diz que faça o que tem no coração, porque o Senhor está com ele (2Sm 7,3). Naquela mesma noite, porém, a palavra do Senhor vem a Natã e pergunta se será Davi quem lhe construirá uma casa para habitar (2Sm 7,4-5).",
+      "A resposta de Deus usa a palavra «casa» em dois sentidos, o do templo que Davi quer construir e o da dinastia que o próprio Deus promete construir. O Senhor lembra a Davi que o tirou do pasto para ser chefe do povo (2Sm 7,8) e anuncia que lhe fará uma casa, com um trono firme para sempre (2Sm 7,11.16). O homem marcado pelo pecado quer ganhar o favor de Deus com obras que ele mesmo escolheu, e a resposta do Senhor a Davi começa pelo que o próprio Senhor já fez por ele. O salmo põe essa promessa em forma de canto, com a aliança feita ao servo Davi (Sl 88[89],4-5).",
+      "O anjo Gabriel retoma essa promessa quando fala a Maria. O Senhor Deus dará ao filho dela o trono de Davi, seu pai, e ele reinará para sempre sobre a casa de Jacó (Lc 1,32-33). Esse filho será chamado «Filho do Altíssimo», e a primeira leitura já trazia a promessa feita ao descendente de Davi: «Eu serei para ele um pai, e ele será para mim um filho» (2Sm 7,14). Quem é, afinal, esse descendente? Salomão construiu o templo e morreu, e depois dele o reino se dividiu (1Rs 12), enquanto o filho de Maria terá um reino sem fim.",
+      "O Senhor, que não quis a casa que Davi lhe oferecia, escolhe onde habitar. O anjo diz a Maria que o poder do Altíssimo a cobrirá com sua sombra (Lc 1,35), e o verbo grego é o mesmo que a tradução grega do Êxodo usa para a nuvem que cobria a tenda onde Deus estava presente (Ex 40,35). A casa em que Deus vem habitar é Maria, e João dirá que o Verbo habitou entre nós, com um verbo grego que traz a palavra «tenda» (Jo 1,14).",
+      "Paulo termina a Carta aos Romanos louvando o Deus que tem poder de confirmar os fiéis segundo o mistério guardado em silêncio durante séculos eternos e agora manifestado (Rm 16,25-26). Esse mistério é dado a conhecer a todas as nações para levá-las à obediência da fé, expressão com que a carta também se abre (Rm 1,5). O Catecismo lembra que obedecer vem do latim ob-audire, «escutar» (CIC 144), e que a Virgem Maria realiza do modo mais perfeito a obediência da fé (CIC 148). Davi pensou numa obra para Deus antes de escutá-lo, e Maria escuta e responde «faça-se em mim segundo a tua palavra» (Lc 1,38).",
+      "Agora, resta perguntar: que obra eu preparo para Deus, na Igreja ou na família, sem ter perguntado a ele se é isso que ele quer? E que tempo da minha semana eu reservo para escutar a sua palavra antes de agir?",
+      "Hoje, posso ler com calma o Evangelho da Anunciação e perguntar ao Senhor o que ele me pede nesta semana. Posso também rezar em casa diante do presépio, para que a nossa casa seja um lugar onde a sua palavra seja ouvida."
+    ],
+    "oracao": [
+      "Senhor, Tu me tiraste de onde eu estava e me deste um lugar entre os teus. Ensina-me a escutar-Te antes de planejar o que Te oferecer.",
+      "Pai, Tu cumpriste em Jesus a promessa que fizeste a Davi. Faze da minha casa um lugar onde a tua palavra seja ouvida.",
+      "Por intercessão da Virgem Maria, dá-me a obediência da fé. Que eu escute e cumpra o que me disseres."
+    ],
+    "minutos": 5,
+    "imagem": "assets/2026-12-20.jpg"
+  },
+  {
+    "data": "2026-12-21",
+    "tempo": "4ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "Bendita és tu entre as mulheres",
+    "frase": "Maria traz no seio o próprio Senhor.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Cântico dos Cânticos 2,8-14 (ou Sofonias 3,14-18a)"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 32(33),2-3.11-12.20-21 (R. 1a e 3a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 1,39-45"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 1,39-45",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. Entrou na casa de Zacarias e cumprimentou Isabel.\n\nQuando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre, e Isabel ficou cheia do Espírito Santo. Com um grande grito, exclamou: “Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre! Como posso merecer que a mãe do meu Senhor me venha visitar? Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. Bem-aventurada aquela que acreditou, porque será cumprido o que o Senhor lhe prometeu”."
+    },
+    "reflexao": [
+      "Depois de ouvir de Gabriel que Isabel já estava no sexto mês (Lc 1,36), Maria parte para a região montanhosa e vai apressadamente a uma cidade da Judeia (Lc 1,39). A primeira leitura, tirada do Cântico dos Cânticos, diz do amado: «Eis que ele vem saltando pelos montes, pulando sobre as colinas» (Ct 2,8). A tradição cristã costuma ler esse poema como o diálogo de amor entre Cristo e a alma, e o Evangelho mostra o amado a caminho pelas montanhas da Judeia, no seio de Maria.",
+      "A mesma leitura insiste na voz, pois começa com «É a voz do meu amado!» (Ct 2,8) e chega ao pedido «deixa-me ouvir tua voz» (Ct 2,14). No Evangelho, Isabel diz que a criança pulou de alegria no seu ventre logo que a saudação de Maria chegou aos seus ouvidos (Lc 1,44), e o texto grego tem «a voz da tua saudação». O Catecismo lembra que João saúda a vinda de Cristo desde o seio da sua mãe e põe a sua alegria em ser o amigo do esposo (CIC 523). O próprio João dirá que o amigo do esposo se alegra ao ouvir a voz dele (Jo 3,29).",
+      "A pergunta de Isabel, «Como posso merecer que a mãe do meu Senhor me venha visitar?» (Lc 1,43), lembra a de Davi diante da arca do Senhor (2Sm 6,9). A criança que pula no ventre de Isabel lembra Davi dançando diante da arca (2Sm 6,14-16), e Maria fica cerca de três meses com Isabel (Lc 1,56), como a arca ficou três meses na casa de Obed-Edom (2Sm 6,11). A arca era o sinal da presença de Deus no meio do povo, e Maria traz no seio o próprio Senhor.",
+      "Isabel, cheia do Espírito Santo, chama Maria de «mãe do meu Senhor», e o Catecismo nota que Maria é aclamada assim, sob o impulso do Espírito, antes do nascimento do seu Filho (CIC 495). «Senhor» é o título com que a Bíblia grega chama o próprio Deus, e Isabel o dá a uma criança que ainda não nasceu. Em seguida ela declara feliz aquela que acreditou que se cumpriria o que o Senhor lhe prometeu (Lc 1,45), e quem diz isso é a mulher cujo marido não acreditou nas palavras do anjo (Lc 1,20).",
+      "Maria leva a graça que recebeu à casa de uma parenta idosa e grávida, e o homem marcado pelo pecado costuma fechar-se no que lhe foi dado. A Ave-Maria que rezamos junta a saudação de Gabriel e a de Isabel, e quem a reza devagar repete o que o anjo e a parenta de Maria disseram a ela.",
+      "Agora, resta perguntar: a quem eu tenho adiado visitar, por pressa com outras coisas ou por falta de vontade? E ao rezar a Ave-Maria, eu reconheço nela as palavras de Isabel, ou a digo sem pensar?",
+      "Hoje, posso visitar ou telefonar a uma pessoa idosa ou doente da minha família ou da minha comunidade e passar um tempo com ela. Posso também rezar uma Ave-Maria devagar, parando nas palavras «bendito é o fruto do teu ventre»."
+    ],
+    "oracao": [
+      "Senhor Jesus, Tu vens a mim pela voz e pela visita de quem Te traz. Dá-me ouvidos para reconhecer-Te, como João Te reconheceu no seio da sua mãe.",
+      "Pai, Tu fizeste Maria ir depressa servir quem precisava. Ensina-me a ir ao encontro de quem precisa de mim.",
+      "Bendito és Tu, fruto do ventre de Maria, nosso Senhor. Que a tua visita me encontre disposto a crer, como Maria creu."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-21.jpg"
   }
 ];
 
