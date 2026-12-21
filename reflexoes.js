@@ -4006,6 +4006,180 @@ window.REFLEXOES = [
     ],
     "minutos": 4,
     "imagem": "assets/2026-12-21.jpg"
+  },
+  {
+    "data": "2026-12-22",
+    "tempo": "4ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "A minha alma engrandece o Senhor",
+    "frase": "Quem se julga sem necessidade de Deus fica de mãos vazias.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "1 Samuel 1,24-28"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Cântico: 1 Samuel 2,1.4-5.6-7.8abcd (R. 1a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 1,46-56"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 1,46-56",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Naquele tempo, Maria disse: “A minha alma engrandece o Senhor, e o meu espírito se alegra em Deus, meu Salvador, porque olhou para a humildade de sua serva. Doravante todas as gerações me chamarão bem-aventurada, porque o Todo-poderoso fez em mim maravilhas. Santo é o seu nome! Seu amor para sempre se estende, de geração em geração, sobre aqueles que o temem. Demonstrou o poder de seu braço: dispersou os soberbos de coração. Derrubou os poderosos de seus tronos e elevou os humildes. Saciou de bens os famintos e despediu os ricos de mãos vazias. Socorreu Israel, seu servo, lembrando-se de sua misericórdia, conforme prometera aos nossos pais, em favor de Abraão e de sua descendência, para sempre”.\n\nMaria ficou três meses com Isabel; depois voltou para casa."
+    },
+    "reflexao": [
+      "Ana, que era estéril (1Sm 1,2.5), pediu um filho ao Senhor e prometeu consagrá-lo a ele (1Sm 1,11). Quando o filho nasceu, deu-lhe o nome de Samuel porque o pedira (1Sm 1,20). Agora leva o menino desmamado a Silo, com um novilho de três anos para o sacrifício (1Sm 1,24-25), e diz ao sacerdote Eli que aquele é o menino por quem ela rezava e que o Senhor ouviu a sua súplica (1Sm 1,26-27). Depois acrescenta «eu também o ofereço ao Senhor» (1Sm 1,28), e esse «também» liga o que Ana recebeu ao que ela devolve, pois o Senhor atendeu o pedido dela e ela oferece a ele o filho.",
+      "O salmo de hoje é o cântico de Ana, e nele ela diz a quem atribui o filho. O arco dos fortes se quebra e os fracos recebem vigor (1Sm 2,4), e o Senhor levanta o fraco do pó para sentá-lo entre os chefes (1Sm 2,8). O homem marcado pelo pecado confia na força que tem, e o cântico de Ana diz que o Senhor quebra essa força e levanta quem não a tem.",
+      "O cântico de Maria ecoa o de Ana. O espírito de Maria se alegra em Deus, como o coração de Ana exulta no Senhor (Lc 1,47; 1Sm 2,1), e Maria canta que Deus derrubou os poderosos de seus tronos e elevou os humildes (Lc 1,52). Quando ela diz que o Senhor olhou para a humildade de sua serva (Lc 1,48), usa a palavra que a Bíblia grega emprega para a humilhação das mulheres estéreis. Foi com essa palavra que Ana pediu ao Senhor que visse a humilhação da sua serva (1Sm 1,11).",
+      "O cântico de Maria é conhecido pela primeira palavra do texto latino, Magnificat, que quer dizer «engrandece». Maria engrandece o Senhor, e as gerações a chamarão bem-aventurada porque o Todo-poderoso fez nela maravilhas (Lc 1,46.48-49). O Catecismo diz que o Magnificat é o cântico da Mãe de Deus e da Igreja, e também dos «pobres», cuja esperança se cumpre com as promessas feitas a Abraão e à sua descendência (CIC 2619). A Igreja o reza todos os dias nas Vésperas.",
+      "O Magnificat diz também que Deus dispersou os soberbos de coração e despediu os ricos de mãos vazias (Lc 1,51.53). Quem se julga sem necessidade de Deus não lhe pede nada e fica de mãos vazias, enquanto Ana, que pediu, recebeu um filho, e Maria, que se declarou serva (Lc 1,38), recebeu o Filho de Deus. Maria diz ainda que Deus saciou de bens os famintos (Lc 1,53), e quem foi saciado por Deus tem o que repartir com quem tem fome.",
+      "Agora, resta perguntar: o que eu recebi de Deus e ainda não devolvi a ele, em tempo ou em bens? E em que ponto eu confio mais na minha força do que no Senhor?",
+      "Hoje, posso rezar o Magnificat devagar e agradecer a Deus, um por um, os bens que recebi. Posso também levar alimento a uma família que precisa, antes do Natal."
+    ],
+    "oracao": [
+      "Senhor, Tu Te lembraste de Ana e olhaste para a humildade de Maria. Olha também para a minha pobreza e escuta o meu pedido.",
+      "Pai, tudo o que tenho vem de Ti. Ensina-me a devolver-Te o que me deste e a repartir com quem precisa.",
+      "Quebra em mim a confiança na minha força. Faze-me exultar em Ti, meu Salvador, como Maria exultou, e dá-me um coração agradecido."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-22.jpg"
+  },
+  {
+    "data": "2026-12-23",
+    "tempo": "4ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "João é o seu nome",
+    "frase": "Zacarias obedece antes de ver o que o menino será.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Malaquias 3,1-4.23-24"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 24(25),4-5ab.8-9.10 e 14 (R. Lc 21,28)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 1,57-66"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 1,57-66",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Completou-se o tempo da gravidez de Isabel, e ela deu à luz um filho. Os vizinhos e parentes ouviram dizer como o Senhor tinha sido misericordioso para com Isabel, e alegraram-se com ela.\n\nNo oitavo dia, foram circuncidar o menino, e queriam dar-lhe o nome de seu pai, Zacarias. A mãe, porém, disse: “Não! Ele vai chamar-se João”. Os outros disseram: “Não existe nenhum parente teu com esse nome!” Então fizeram sinais ao pai, perguntando como ele queria que o menino se chamasse. Zacarias pediu uma tabuinha e escreveu: “João é o seu nome”. E todos ficaram admirados.\n\nNo mesmo instante, a boca de Zacarias se abriu, sua língua se soltou, e ele começou a louvar a Deus. Todos os vizinhos ficaram com medo, e a notícia espalhou-se por toda a região montanhosa da Judeia. E todos os que ouviam a notícia ficavam pensando: “O que virá a ser este menino?” De fato, a mão do Senhor estava com ele."
+    },
+    "reflexao": [
+      "No oitavo dia, os parentes queriam dar ao menino o nome do pai, Zacarias, e Isabel responde que ele vai chamar-se João (Lc 1,59-60). Ninguém na família tinha esse nome (Lc 1,61), e João quer dizer «Deus concedeu uma graça». Os parentes recorrem então ao pai, a quem cabia dar o nome, e Zacarias, que ainda era mudo, pede uma tabuinha e escreve «João é o seu nome» (Lc 1,62-63).",
+      "O nome que Zacarias escreve é o que o anjo lhe tinha mandado dar ao filho (Lc 1,13), e a mudez, que começou quando ele não acreditou nas palavras do anjo (Lc 1,20), termina no mesmo instante (Lc 1,64). Zacarias tinha pedido uma garantia (Lc 1,18), e agora obedece sem ela, antes de ver o que o menino será.",
+      "O povo pergunta «O que virá a ser este menino?» (Lc 1,66), e a primeira leitura responde com o anúncio do mensageiro, pois o Senhor diz «Eis que envio meu anjo, e ele há de preparar o caminho para mim» (Ml 3,1). O nome do profeta, Malaquias, quer dizer «meu mensageiro», e Jesus aplicou esse versículo a João Batista (Mt 11,10), dizendo que ele é o Elias que devia vir (Mt 11,14). Malaquias promete esse Elias nos últimos versículos (Ml 3,23-24), e o anjo disse a Zacarias que o filho dele caminharia com o espírito e o poder de Elias (Lc 1,17).",
+      "Malaquias pergunta quem poderá resistir quando o Senhor aparecer, pois ele é como o fogo da forja (Ml 3,2), e a purificação começa pelos filhos de Levi, para que façam ao Senhor oferendas justas (Ml 3,3). Quem serve a Igreja hoje, em qualquer ministério, está entre os primeiros a quem o texto se dirige. O salmo pede ao Senhor que mostre os seus caminhos (Sl 24[25],4), e o refrão, tirado de Lucas 21,28, manda levantar a cabeça porque a libertação se aproxima.",
+      "O fim da profecia diz que o coração dos pais voltará para os filhos e o coração dos filhos para os pais (Ml 3,24), e o anjo disse isso de João (Lc 1,17). Nestes dias, em que as famílias se reúnem, a conversão de que Malaquias fala começa em casa, com o parente de quem estamos afastados.",
+      "Agora, resta perguntar: com quem, na minha família, a conversa está interrompida, e o que me impede de procurá-lo? E que parte da minha vida eu ainda não deixei o Senhor purificar?",
+      "Hoje, posso telefonar a um parente de quem estou afastado e pedir um encontro para conversarmos. Posso também rezar por ele antes de ligar."
+    ],
+    "oracao": [
+      "Deus de misericórdia, Tu concedeste uma graça a Isabel e a Zacarias. Concede-me também a graça de obedecer à tua palavra.",
+      "Senhor, Tu purificas os que Te servem. Volta o meu coração para a minha família e reconcilia-me com quem se afastou de mim.",
+      "São João Batista, que preparaste o caminho do Senhor, intercede por mim. Ajuda-me a erguer a cabeça quando o Senhor vier."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-23.jpg"
+  },
+  {
+    "data": "2026-12-24",
+    "tempo": "4ª Semana do Advento",
+    "cor": "Roxo",
+    "titulo": "Bendito seja o Senhor, Deus de Israel",
+    "frase": "A salvação chega pelo perdão dos pecados.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "2 Samuel 7,1-5.8b-12.14a.16"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 88(89),2-3.4-5.27 e 29 (R. 2a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 1,67-79"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 1,67-79",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Naquele tempo, Zacarias, o pai de João, repleto do Espírito Santo, profetizou, dizendo: “Bendito seja o Senhor, Deus de Israel, porque visitou e redimiu o seu povo. Fez aparecer para nós uma força de salvação na casa de seu servo Davi, como tinha prometido desde outrora, pela boca de seus santos profetas: salvar-nos dos nossos inimigos e da mão de todos os que nos odeiam; mostrar misericórdia a nossos pais e lembrar-se de sua santa aliança, do juramento que fez a nosso pai Abraão: conceder-nos que, libertos da mão dos inimigos, o sirvamos sem temor, em santidade e justiça, diante dele, todos os dias da nossa vida.\n\nE tu, Menino, serás chamado profeta do Altíssimo, pois irás adiante do Senhor para preparar-lhe os caminhos, anunciando ao seu povo a salvação, pelo perdão dos seus pecados. Graças à misericordiosa compaixão do nosso Deus, o sol que nasce do alto nos visitará, para iluminar os que jazem nas trevas e nas sombras da morte, e dirigir nossos passos no caminho da paz”."
+    },
+    "reflexao": [
+      "Zacarias, repleto do Espírito Santo, profetiza (Lc 1,67), e o seu cântico, depois de meses de mudez, começa com uma bênção a Deus (Lc 1,68). O Evangelho de ontem contou que a língua dele se soltou para louvar a Deus (Lc 1,64), e o Evangelho de hoje traz esse louvor por inteiro. O motivo da bênção vem logo em seguida, pois o Senhor «visitou e redimiu o seu povo» (Lc 1,68).",
+      "A primeira leitura é a mesma de domingo, a promessa que o profeta Natã levou a Davi, e Zacarias a vê cumprida. Ele diz que o Senhor «fez aparecer para nós uma força de salvação na casa de seu servo Davi, como tinha prometido desde outrora, pela boca de seus santos profetas» (Lc 1,69-70). A casa e o trono que Natã prometeu a Davi (2Sm 7,11.16) pertencem ao filho de Maria, e o salmo canta a mesma aliança (Sl 88[89],4-5).",
+      "Essa promessa se cumpre por uma visita, e Zacarias fala duas vezes dela. O Senhor «visitou e redimiu o seu povo» (Lc 1,68), e o sol que nasce do alto «nos visitará» (Lc 1,78), com o mesmo verbo grego nos dois versículos. O Catecismo diz que a visita de Maria a Isabel tornou-se «visita de Deus ao seu povo» (CIC 717), porque João recebeu o Espírito Santo pelo Cristo que Maria acabava de conceber. Essa visita se completa esta noite, quando o Menino nasce como luz para os que jazem nas trevas e nas sombras da morte (Lc 1,79).",
+      "Zacarias fala também de inimigos, e diz que o Senhor nos salva deles para que o sirvamos «sem temor, em santidade e justiça» (Lc 1,71-75). Davi, em paz e livre de todos os inimigos (2Sm 7,1), quis servir a Deus com um templo, e o Senhor lhe respondeu com uma casa. Quando fala da missão do filho, porém, Zacarias diz que a salvação se dá «pelo perdão dos seus pecados» (Lc 1,77), e é do pecado, antes de tudo, que o povo precisa ser libertado.",
+      "O perdão dos pecados que Zacarias anuncia é dado no sacramento da Confissão, e a Igreja reza o cântico dele todas as manhãs, nas Laudes. Na véspera do Natal, quem quer receber o Menino na Missa da noite encontra esse perdão no confessionário.",
+      "Agora, resta perguntar: há quanto tempo eu não me confesso, e o que me impede de fazê-lo antes do Natal? E, quando o Senhor me atende, eu começo bendizendo a Deus, como Zacarias?",
+      "Hoje, posso me confessar, se houver Confissão na minha paróquia, e agradecer ao Senhor o perdão recebido. Posso também rezar devagar o cântico de Zacarias (Lc 1,68-79), bendizendo a Deus."
+    ],
+    "oracao": [
+      "Bendito sejas, Senhor, Deus de Israel, porque visitaste o teu povo. Visita também a minha casa nesta noite.",
+      "Tu cumpres as promessas que fizeste a Davi e a nossos pais. Dá-me servir-Te sem temor todos os dias da minha vida.",
+      "Perdoa os meus pecados e dirige os meus passos no caminho da paz. Faze-me receber o teu Filho com alegria e dar-Te graças por ele."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-24.jpg"
+  },
+  {
+    "data": "2026-12-25",
+    "tempo": "1º Dia na Oitava de Natal",
+    "memoria": "Natal de Nosso Senhor Jesus Cristo — Solenidade",
+    "cor": "Branco",
+    "titulo": "E a Palavra se fez carne",
+    "frase": "Quem acolhe a Palavra se torna filho de Deus.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Isaías 52,7-10"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 97(98),1.2-3ab.3cd-4.5-6 (R. 3cd)"
+      },
+      {
+        "rotulo": "Segunda leitura",
+        "ref": "Hebreus 1,1-6"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "João 1,1-18"
+      }
+    ],
+    "evangelho": {
+      "ref": "Jo 1,1-18",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São João",
+      "texto": "No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus. No princípio estava ela com Deus. Tudo foi feito por ela, e sem ela nada se fez de tudo que foi feito. Nela estava a vida, e a vida era a luz dos homens. E a luz brilha nas trevas, e as trevas não conseguiram dominá-la.\n\nSurgiu um homem enviado por Deus; seu nome era João. Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. Ele não era a luz, mas veio para dar testemunho da luz.\n\nA Palavra era a luz verdadeira, que ilumina todo ser humano que vem a este mundo. Ela estava no mundo, e o mundo foi feito por meio dela, mas o mundo não quis conhecê-la. Veio para o que era seu, mas os seus não a acolheram. Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus, isto é, aos que acreditam em seu nome, pois estes não nasceram do sangue, nem da vontade da carne, nem da vontade do varão, mas de Deus mesmo.\n\nE a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como filho unigênito, cheio de graça e de verdade. Dele, João dá testemunho, clamando: “Este é aquele de quem eu disse: ‘O que vem depois de mim passou à minha frente, porque existia antes de mim’”. De sua plenitude todos nós recebemos graça por graça. Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo. A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer."
+    },
+    "reflexao": [
+      "No Natal de Nosso Senhor Jesus Cristo, a liturgia do dia lê o prólogo de João, que começa com as palavras «No princípio», as mesmas com que a Bíblia grega abre o Gênesis (Jo 1,1; Gn 1,1). João diz que a Palavra, a quem a Igreja também chama Verbo, estava com Deus e era Deus, e que por meio dela tudo foi feito (Jo 1,1-3). Essa Palavra é o menino que nasce hoje, e a segunda leitura diz que Deus, que falou muitas vezes e de muitos modos pelos profetas, falou nestes dias por meio do Filho (Hb 1,1-2).",
+      "A carta aos Hebreus mostra pela Escritura quem é esse Filho. A nenhum anjo Deus disse «Tu és o meu Filho, eu hoje te gerei» (Hb 1,5; Sl 2,7), nem «Eu serei para ele um pai, e ele será para mim um filho» (Hb 1,5; 2Sm 7,14). Esta segunda frase é a promessa de Natã a Davi, que a liturgia pôs diante de nós no domingo e ontem, e Hebreus a aplica agora a Jesus. Quando Deus faz o Primogênito entrar no mundo, diz que todos os anjos o adorem (Hb 1,6).",
+      "Na primeira leitura, quem anuncia a vinda do Senhor é um mensageiro que Isaías vê andando sobre os montes, e ele anuncia a paz e a salvação e diz a Sião «Reina teu Deus!» (Is 52,7). A tradução grega de Isaías usa para «anunciar a boa notícia» o verbo que deu a palavra «evangelho», e a notícia é que Deus reina. Os vigias, diz Isaías, verão com os próprios olhos o Senhor voltar a Sião (Is 52,8), e João escreve que a Palavra se fez carne e que nós contemplamos a sua glória (Jo 1,14).",
+      "João diz que o mundo foi feito por meio da Palavra e não quis conhecê-la, e que ela veio para o que era seu e os seus não a acolheram (Jo 1,10-11). O homem marcado pelo pecado recebe a vida e recusa quem a dá. A todos que a receberam, porém, a Palavra deu capacidade de se tornarem filhos de Deus (Jo 1,12), e João diz que eles nasceram «de Deus mesmo» (Jo 1,13). Essa filiação é dom que se recebe no Batismo, e o Catecismo ensina que o Verbo se fez carne para nos tornar «participantes da natureza divina» (CIC 460).",
+      "O Verbo se fez «carne» (Jo 1,14), e no uso hebraico essa palavra indica o homem inteiro em sua fragilidade e em sua condição passageira. Ninguém jamais viu a Deus, diz João, e o Unigênito, que está na intimidade do Pai, deu-o a conhecer (Jo 1,18). O verbo grego desse versículo é o que deu a palavra «exegese», e quem explica Deus aos homens é o próprio Filho.",
+      "Acolher a Palavra é o que os seus não fizeram (Jo 1,11), e quem a acolhe recebe da plenitude dela, pois, diz João, todos nós recebemos «graça por graça» (Jo 1,16). Jesus diz que quem acolhe o forasteiro o acolhe a ele (Mt 25,35.40), e quem tem uma ceia de Natal pode convidar quem não tem onde celebrar.",
+      "Agora, resta perguntar: em que parte da minha vida eu tenho recusado acolher o Senhor, como os seus recusaram? E o que eu preparei, em mim e em casa, para acolhê-lo neste Natal?",
+      "Hoje, posso participar da Missa de Natal e receber a Comunhão, confessando-me antes, se precisar. Posso também convidar para o almoço de Natal uma pessoa que estaria sozinha."
+    ],
+    "oracao": [
+      "Senhor Jesus, Palavra eterna do Pai, Tu Te fizeste carne e vieste morar entre nós. Dá-me acolher-Te hoje como Maria Te acolheu.",
+      "Pai, Tu nos falaste por meio do teu Filho. Faze-me escutá-Lo todos os dias e dá-me um coração que Lhe obedeça.",
+      "Ajuda-me a viver como filho teu e livra-me do que me afasta de Ti. Que a paz do Natal chegue à minha casa."
+    ],
+    "minutos": 5,
+    "imagem": "assets/2026-12-25.jpg"
   }
 ];
 
