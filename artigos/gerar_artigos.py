@@ -231,7 +231,7 @@ def pagina_artigo(a):
 def pagina_lista(artigos):
     head = HEAD.format(
         title="Artigos — Ide, anunciai!", desc="Artigos de formação católica do Ide, anunciai!",
-        ogtype="website", ogtitle="Artigos — Ide, anunciai!", ogimage="", url=f"{SITE}/artigos.html", ldjson="")
+        ogtype="website", ogtitle="Artigos — Ide, anunciai!", ogimage=f'<meta property="og:image" content="{SITE}/assets/ideanunciai-og.jpg">\n<meta property="og:image:type" content="image/jpeg">\n', url=f"{SITE}/artigos.html", ldjson="")
     cartoes = []
     for a in artigos:
         img = a.get("thumb") or a.get("imagem")
