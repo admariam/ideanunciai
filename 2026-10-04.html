@@ -1,8 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
+<meta charset="utf-8">
 <title>A pedra que os construtores rejeitaram — Ide, anunciai!</title>
 <meta name="description" content="O homem é aquele que recebe uma vinha que não fez e é chamado a fazê-la dar fruto.">
+<link rel="canonical" href="https://ideanunciai.com.br/2026-10-04.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ide, anunciai!">
 <meta property="og:title" content="Meditação Diária do Evangelho · 04/10/2026 · A pedra que os construtores rejeitaram">
@@ -12,8 +14,9 @@
 <meta property="og:image:height" content="675">
 <meta property="og:url" content="https://ideanunciai.com.br/2026-10-04.html">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A pedra que os construtores rejeitaram", "description": "O homem é aquele que recebe uma vinha que não fez e é chamado a fazê-la dar fruto.", "datePublished": "2026-10-04T00:00:00-03:00", "inLanguage": "pt-BR", "image": ["https://ideanunciai.com.br/assets/2026-10-04.jpg", "https://ideanunciai.com.br/assets/2026-10-04-thumb.jpg"], "author": {"@type": "Organization", "name": "Ide, anunciai!", "url": "https://ideanunciai.com.br/"}, "publisher": {"@type": "Organization", "name": "Ide, anunciai!", "url": "https://ideanunciai.com.br/"}, "mainEntityOfPage": "https://ideanunciai.com.br/2026-10-04.html"}</script>
+<style>x-dc{display:none!important}</style>
 <script>window.DIA_FIXO="2026-10-04";</script>
-<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="./support.js"></script>
 <script>if(/(^|\.)ideanunciai\.com\.br$/.test(location.hostname)){var cf=document.createElement('script');cf.defer=true;cf.src='https://static.cloudflareinsights.com/beacon.min.js';cf.setAttribute('data-cf-beacon','{"token": "793a6eb74e0746ccb4e1227c8ef3e1ee"}');document.head.appendChild(cf);}</script>
@@ -22,7 +25,7 @@
 <x-dc>
 <helmet>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Evangelho do dia — Ide, anunciai!</title>
+<title>A pedra que os construtores rejeitaram — Ide, anunciai!</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="reflexoes.js"></script>
@@ -70,6 +73,22 @@
 
   <div style="flex:1;max-width:1120px;width:100%;margin:0 auto;padding:40px 20px 56px;display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start">
     <main style="flex:3 1 420px;min-width:0;display:flex;flex-direction:column;gap:30px">
+      <sc-if value="{{ temAudio }}" hint-placeholder-val="{{ false }}">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-family:'Source Sans 3',sans-serif">
+            <button onClick="{{ ouvir }}" style="font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;color:#fff;background:#14213d;border:none;padding:9px 16px;border-radius:999px;cursor:pointer" style-hover="background:#23325a">{{ rotuloOuvir }}</button>
+            <sc-if value="{{ vozAtiva }}" hint-placeholder-val="{{ false }}">
+              <button onClick="{{ pararVoz }}" style="font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;color:#14213d;background:#fff;border:1px solid #c9d3e3;padding:8px 14px;border-radius:999px;cursor:pointer" style-hover="border-color:#14213d">■ Parar</button>
+            </sc-if>
+          </div>
+          <div style="position:relative;height:20px">
+            <div style="position:absolute;left:0;right:0;top:9px;height:2px;background:#d3d9e6;border-radius:2px"></div>
+            <div style="position:absolute;left:0;top:9px;height:2px;width:{{ audioPct }};background:#14213d;border-radius:2px"></div>
+            <div style="position:absolute;top:5px;left:{{ audioPct }};width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#14213d"></div>
+            <input type="range" min="0" max="{{ audioMax }}" step="1" value="{{ audioPos }}" onChange="{{ buscar }}" aria-label="Posição da leitura" style="position:absolute;left:0;top:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer">
+          </div>
+        </div>
+      </sc-if>
       <sc-if value="{{ r.temEvangelho }}" hint-placeholder-val="{{ true }}">
       <section style="display:flex;flex-direction:column;gap:12px">
         <div style="font-family:'Source Sans 3',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#8a2f2a">Evangelho</div>
@@ -162,13 +181,71 @@
   </footer>
 </div>
 </x-dc>
+<div id="texto-estatico" style="max-width:760px;margin:0 auto;padding:32px 20px 48px;font-family:'EB Garamond',Georgia,serif;color:#1b2436;font-size:19px;line-height:1.65">
+<article>
+<p>Domingo, 4 de outubro de 2026 · 27º Domingo do Tempo Comum — Ano A · Hoje, omite-se a Memória de São Francisco de Assis, religioso</p>
+<h1>A pedra que os construtores rejeitaram</h1>
+<p><em>O homem é aquele que recebe uma vinha que não fez e é chamado a fazê-la dar fruto.</em></p>
+<h2>Leituras</h2><ul>
+<li>Primeira leitura: Isaías 5,1-7</li>
+<li>Salmo responsorial: Salmo 79(80),9.12.13-14.15-16.19-20 (R. Is 5,7a)</li>
+<li>Segunda leitura: Filipenses 4,6-9</li>
+<li>Evangelho: Mateus 21,33-43</li>
+</ul>
+<h2>Evangelho</h2>
+<p><strong>Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus (Mt 21,33-43)</strong></p>
+<p>Naquele tempo, disse Jesus aos sacerdotes e aos anciãos do povo: “Escutai outra parábola: Certo proprietário plantou uma vinha, cercou-a com um muro, nela cavou um lagar e construiu uma torre de guarda. Depois, arrendou-a a vinhateiros e viajou para o estrangeiro. Quando chegou o tempo da colheita, o proprietário mandou seus empregados aos vinhateiros para receber os seus frutos. Os vinhateiros, porém, agarraram os empregados, espancaram a um, mataram a outro e ao terceiro apedrejaram. O proprietário mandou de novo outros empregados, em maior número, mas eles os trataram da mesma forma. Por fim, mandou-lhes o seu próprio filho, pensando: ‘Ao meu filho eles respeitarão’. Mas, quando os vinhateiros viram o filho, disseram entre si: ‘Este é o herdeiro. Vamos matá-lo e ficaremos com a sua herança!’ Então agarraram o filho, jogaram-no para fora da vinha e o mataram.</p>
+<p>Pois bem, quando voltar o dono da vinha, o que fará com esses vinhateiros?” Os sumos sacerdotes e os anciãos responderam: “Ele mandará matar de modo violento esses perversos e arrendará a vinha a outros vinhateiros, que lhe entregarão os frutos no tempo certo”.</p>
+<p>Jesus lhes disse: “Vós nunca lestes nas Escrituras: ‘A pedra que os construtores rejeitaram tornou-se a pedra angular; isso foi feito pelo Senhor e é admirável aos nossos olhos’? Por isso, eu vos digo: o Reino de Deus vos será tirado e será entregue a um povo que produzirá frutos”.</p>
+<h2>Vamos refletir o Santo Evangelho</h2>
+<p>Antes de qualquer outra coisa, a parábola mostra um proprietário que trabalhou. Plantou a vinha, cercou-a, cavou o lagar, levantou a torre. Nada faltava. Só depois disso a entregou aos vinhateiros e partiu. É assim que a Escritura apresenta o começo da história humana: Deus criou por amor, preparou tudo e confiou a obra às mãos do homem. O profeta Isaías canta isso na primeira leitura, como a canção do amigo para a sua vinha, e o salmo repete o mesmo quadro com a imagem da videira trazida do Egito e plantada com cuidado. O homem é aquele que recebe uma vinha que não fez e é chamado a fazê-la dar fruto.</p>
+<p>O problema aparece quando a vinha passa a ser vista como propriedade. Os vinhateiros não negam que há um dono. Simplesmente não querem prestar contas. Cada empregado enviado para recolher os frutos lembra que a vinha não lhes pertence, e por isso é espancado, morto, apedrejado. Quando chega o filho, o raciocínio fica terrível de tão lógico: este é o herdeiro, matemo-lo e a herança será nossa. Aí está o pecado em estado puro, que não é só fraqueza nem distração, mas o desejo de ficar com o dom sem o Doador. Desde Adão, o homem prefere administrar a própria vida como coisa sua a recebê-la como presente de um Pai. E Isaías diz com dor o que Deus encontrou: esperava justiça e achou violência, esperava retidão e ouviu o grito dos oprimidos. A vinha deu uvas azedas.</p>
+<p>Jesus conta essa história aos sumos sacerdotes e aos anciãos, a poucos dias da Paixão, e eles entendem muito bem de quem se fala. A parábola é um resumo da história da salvação e, ao mesmo tempo, um anúncio daquilo que está prestes a acontecer: o Filho enviado por último será lançado para fora da vinha e morto. Só que o Pai, que na parábola parece apenas esperar uma resposta, na realidade já decidiu o que fará com a rejeição. A pedra que os construtores descartaram tornou-se a pedra angular. A morte do Filho, que era o ponto máximo do pecado dos homens, é o ponto de apoio sobre o qual Deus constrói a salvação. Não há violência humana capaz de desfazer o plano do Pai, porque Ele sabe fazer da própria rejeição o fundamento do Reino.</p>
+<p>Por isso o Reino é entregue a um povo que produz frutos. Fruto, na linguagem de Jesus, é a vida que nasce de quem permanece ligado à videira, e não aquilo que fabricamos para mostrar. São Paulo, na segunda leitura, diz como isso se parece na prática: não se inquietem com nada, apresentem a Deus os seus pedidos com ação de graças, e a paz de Deus guardará os corações. Depois, em vez de uma lista de obrigações, oferece um olhar: tudo o que é verdadeiro, nobre, justo, puro, amável, tudo isso ocupe o pensamento. Quem vive assim não está tentando segurar a vinha à força. Está de mãos abertas, recebendo e devolvendo.</p>
+<p>A Igreja, neste domingo, deixa de lado a memória de São Francisco de Assis, mas a vida dele ilumina bem essa leitura. Filho de um comerciante rico, Francisco entendeu cedo que nada do que tinha era seu e, diante do pai e do bispo de Assis, devolveu até as roupas. Ficou sem nada e, por isso mesmo, ficou livre para receber tudo como dom: o sol, a água, o irmão lobo, o leproso a quem antes evitava. Terminou a vida levando no corpo as chagas do Filho que foi lançado para fora da vinha. Foi um vinhateiro que reconheceu o dono.</p>
+<p>Talvez hoje eu precise me perguntar o que ando tratando como meu. O tempo, o trabalho, os talentos, a família, até a minha fé, que posso transformar em patrimônio a defender. O Senhor da vinha vem buscar frutos, e vem com mansidão, enviando o seu Filho. A Eucaristia deste domingo é o lugar onde esse Filho, que foi rejeitado, volta a se oferecer a nós, e o Pai ainda espera que a gente o receba.</p>
+<p>Hoje, ao participar da Missa, que eu leve algo concreto para entregar ao Senhor, alguma coisa que eu vinha segurando como se fosse só minha, e que eu volte para casa com as mãos mais abertas.</p>
+<h2>Oremos</h2>
+<p>Pai, Senhor da vinha, tudo o que sou e tudo o que tenho vem de Ti. Perdoa-me pelas vezes em que quis ficar com o dom sem reconhecer o Doador, e em que não escutei os que enviaste para me lembrar de Ti.</p>
+<p>Obrigado porque, mesmo diante da nossa recusa, enviaste teu Filho e fizeste da pedra rejeitada o alicerce da nossa salvação. Une-me a Cristo, a verdadeira videira, para que eu permaneça nele e dê frutos que permaneçam.</p>
+<p>Dá-me, como a São Francisco, um coração livre e agradecido, que receba tudo de tuas mãos e saiba devolver. Guarda os meus pensamentos naquilo que é verdadeiro, justo e puro, e que a tua paz proteja o meu coração e a minha casa.</p>
+<p>Amém.</p>
+</article>
+<nav><a href="/">Início</a> · <a href="/todas.html">Todas as reflexões</a> · <a href="/artigos.html">Artigos</a></nav>
+</div>
+<script>(function(){var e=document.getElementById('texto-estatico');if(!e)return;e.hidden=true;var t=setInterval(function(){if(document.getElementById('dc-root')){clearInterval(t);clearTimeout(f);e.remove();}},50);var f=setTimeout(function(){clearInterval(t);if(!document.getElementById('dc-root'))e.hidden=false;},6000);})();</script>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { ok: !!window.IA };
+  state = { ok: !!window.IA, voz: 'parado', pos: 0 };
   componentDidMount() {
     if (!window.IA) this.t = setInterval(() => { if (window.IA) { clearInterval(this.t); this.setState({ ok: true }); } }, 50);
+    if (window.speechSynthesis) { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices(); this.sair = () => { this.fila = null; speechSynthesis.cancel(); }; window.addEventListener('pagehide', this.sair); }
   }
-  componentWillUnmount() { clearInterval(this.t); }
+  componentWillUnmount() { clearInterval(this.t); this.fila = null; if (window.speechSynthesis) speechSynthesis.cancel(); if (this.sair) window.removeEventListener('pagehide', this.sair); }
+  parar() { this.fila = null; if (window.speechSynthesis) speechSynthesis.cancel(); clearTimeout(this.tb); this.setState({ voz: 'parado', pos: 0 }); }
+  vozPtBr() {
+    const vs = speechSynthesis.getVoices(), lg = v => (v.lang || '').replace('_', '-').toLowerCase();
+    let pt = vs.filter(v => lg(v) === 'pt-br'); if (!pt.length) pt = vs.filter(v => lg(v).startsWith('pt'));
+    return pt.find(v => /Google|Natural|Online/i.test(v.name)) || pt[0] || null;
+  }
+  falarProx() {
+    const fila = this.fila; if (!fila) return;
+    if (this.idx >= fila.length) { this.fila = null; this.setState({ voz: 'parado', pos: 0 }); return; }
+    const u = new SpeechSynthesisUtterance(fila[this.idx]); u.lang = 'pt-BR'; u.rate = 0.95; if (this.state.pos !== this.idx) this.setState({ pos: this.idx });
+    const v = this.vozPtBr(); if (v) u.voice = v;
+    u.onend = u.onerror = () => { if (this.fila !== fila) return; this.idx++; this.falarProx(); };
+    speechSynthesis.speak(u);
+  }
+  buscar(i, partes) {
+    this.setState({ pos: i }); clearTimeout(this.tb);
+    this.tb = setTimeout(() => { const S = speechSynthesis; this.fila = null; S.cancel(); S.resume(); this.fila = partes.slice(); this.idx = i; this.setState({ voz: 'lendo' }); setTimeout(() => this.falarProx(), 80); }, 350);
+  }
+  ouvir(partes) {
+    const S = window.speechSynthesis, st = this.state.voz;
+    if (st === 'lendo') { S.pause(); this.setState({ voz: 'pausado' }); return; }
+    if (st === 'pausado') { S.resume(); this.setState({ voz: 'lendo' }); return; }
+    S.cancel(); this.fila = partes.slice(); this.idx = this.state.pos < partes.length ? this.state.pos : 0; this.setState({ voz: 'lendo' }); this.falarProx();
+  }
   renderVals() {
     if (!this.state.ok) return { r: { evangelho: {}, reflexao: [], oracao: [], leituras: [] }, outros: [] };
     const IA = window.IA, todos = IA.lista();
@@ -178,7 +255,24 @@ class Component extends DCLogic {
     const anterior = todos[i + 1] ? IA.enfeitar(todos[i + 1]) : null;
     const outros = todos.filter((_, k) => k !== i).slice(0, 6).map(IA.enfeitar);
     if (r.titulo) document.title = r.titulo + ' — Ide, anunciai!';
+    const limpaVoz = t => String(t || '').replace(/\([^)]*\)/g, '').replace(/§§/g, 'parágrafos').replace(/§/g, 'parágrafo').replace(/[“”"«»•*]/g, '').replace(/(?<!\p{L})[‘’]|[‘’](?!\p{L})/gu, '').replace(/\s+/g, ' ').trim();
+    const ev = r.evangelho || {};
+    const blocos = [r.titulo, ev.titulo].concat(String(ev.texto || '').split(/\n+/), ['Vamos refletir o Santo Evangelho'], r.reflexao || [], ['Oremos'], (r.oracao || []).map(s => s && s.t !== undefined ? s.t : s), ['Amém.']);
+    const partes = [];
+    blocos.filter(Boolean).forEach(p => String(p).split('\n').forEach(l => {
+      l = limpaVoz(l); if (!l) return;
+      while (l.length > 260) { let k = l.lastIndexOf('. ', 260); if (k < 80) k = l.lastIndexOf(', ', 260); if (k < 80) k = l.lastIndexOf(' ', 260); partes.push(l.slice(0, k + 1).trim()); l = l.slice(k + 1).trim(); }
+      if (l) partes.push(l);
+    }));
+    const posA = Math.min(this.state.pos || 0, Math.max(0, partes.length - 1));
     return {
+      temAudio: !!window.speechSynthesis && !!r.data && r.data >= '2026-12-01' && partes.length > 0,
+      vozAtiva: this.state.voz !== 'parado',
+      rotuloOuvir: this.state.voz === 'lendo' ? '❚❚ Pausar' : this.state.voz === 'pausado' ? '▶ Continuar' : '▶ Ouvir a reflexão',
+      ouvir: () => this.ouvir(partes),
+      pararVoz: () => this.parar(),
+      audioMax: Math.max(0, partes.length - 1), audioPos: posA, audioPct: (partes.length > 1 ? posA / (partes.length - 1) * 100 : 0) + '%',
+      buscar: e => this.buscar(+e.target.value, partes),
       corDot: ({Verde:'oklch(0.55 0.1 145)',Branco:'#ffffff',Vermelho:'oklch(0.55 0.17 25)',Roxo:'oklch(0.45 0.13 305)',Rosa:'oklch(0.75 0.1 0)',Preto:'#000000'})[r.cor || 'Verde'] || 'oklch(0.55 0.1 145)',
       corNome: 'Cor litúrgica: ' + (r.cor || 'Verde'),
       r, anterior: anterior || {}, temAnterior: !!anterior, outros, temOutros: outros.length > 0,
