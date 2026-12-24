@@ -122,8 +122,10 @@ def bloco_texto(r):
 
 
 def pagina(modelo, r):
-    linhas = modelo.split("\n")
-    assert linhas[1] == "<html>" and linhas[2] == "<head>", "reflexao.html mudou de formato"
+    # Linhas marcadas com data-so-reflexao (o "não indexar" e o título da página Evangelho do dia)
+    # valem só para reflexao.html e não vão para as páginas dos dias.
+    linhas = [l for l in modelo.split("\n") if "data-so-reflexao" not in l]
+    assert linhas[1] in ("<html>", '<html lang="pt-BR">') and linhas[2] == "<head>", "reflexao.html mudou de formato"
     fim_xdc = linhas.index("</x-dc>")
     corpo = linhas[3:fim_xdc + 1]
     inicio = [linhas[0], '<html lang="pt-BR">', linhas[2]]
