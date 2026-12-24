@@ -4180,6 +4180,139 @@ window.REFLEXOES = [
     ],
     "minutos": 5,
     "imagem": "assets/2026-12-25.jpg"
+  },
+  {
+    "data": "2026-12-26",
+    "tempo": "2º Dia na Oitava de Natal",
+    "memoria": "Santo Estêvão, protomártir — Festa",
+    "cor": "Vermelho",
+    "titulo": "Quem perseverar até o fim será salvo",
+    "frase": "A última palavra de Estêvão foi um pedido de perdão.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Atos 6,8-10; 7,54-59"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 30(31),3cd-4.6 e 8ab.16bc e 17 (R. 6a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 10,17-22"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 10,17-22",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "Naquele tempo, disse Jesus aos seus apóstolos: “Cuidado com os homens, porque eles vos entregarão aos tribunais e vos açoitarão nas suas sinagogas. Vós sereis levados diante de governadores e reis, por minha causa, para dar testemunho diante deles e das nações.\n\nQuando fordes entregues, não vos preocupeis em saber como falar ou o que dizer. Então naquele momento vos será indicado o que deveis dizer. Com efeito, não sereis vós que havereis de falar, mas sim o Espírito do vosso Pai é que falará através de vós.\n\nO irmão entregará à morte o próprio irmão; o pai entregará o filho; os filhos se levantarão contra seus pais, e os matarão. Vós sereis odiados por todos, por causa do meu nome. Mas quem perseverar até o fim, esse será salvo”."
+    },
+    "reflexao": [
+      "No dia seguinte ao Natal, a Igreja celebra Santo Estêvão, que a primeira leitura apresenta «cheio de graça e poder» (At 6,8). Bento XVI ligou, no Angelus de 26 de dezembro de 2006, o dies natalis de Cristo ao de Santo Estêvão e disse que, se Jesus não tivesse nascido na terra, os homens não teriam podido nascer no Céu. Estêvão morreu apedrejado em Jerusalém, e a Igreja celebra o dia da sua morte como o do seu nascimento para o Céu.",
+      "Estêvão fazia prodígios entre o povo, e os que discutiam com ele, alguns da chamada Sinagoga dos Libertos, «não conseguiam resistir à sabedoria e ao Espírito com que ele falava» (At 6,9-10). No Evangelho de hoje, Jesus diz aos apóstolos que, quando forem levados diante de governadores e reis, quem falará através deles será o Espírito do Pai (Mt 10,18.20). Bento XVI notou, no Angelus de 26 de dezembro de 2012, que em Estêvão essa promessa se cumpriu plenamente.",
+      "O que faz, então, quem não consegue resistir a uma verdade? Pode tapar os ouvidos, e foi o que fizeram os adversários de Estêvão antes de arrastá-lo para fora da cidade e apedrejá-lo (At 7,57-58). O homem marcado pelo pecado reage assim quando a verdade o contradiz, e Jesus avisa que essa reação pode vir da própria casa, pois o irmão entregará à morte o irmão e o pai entregará o filho (Mt 10,21).",
+      "No fim, Estêvão está «cheio do Espírito Santo», com o mesmo adjetivo que a leitura usou no começo, e vê o céu aberto e Jesus à direita de Deus (At 7,55-56). Quando o apedrejavam, rezou «Senhor Jesus, acolhe o meu espírito» (At 7,59), e essas palavras repetem o versículo do salmo que serve de refrão hoje, o mesmo que Jesus rezou na cruz (Sl 30[31],6; Lc 23,46). Pouco depois, de joelhos, Estêvão pediu «Senhor, não os condenes por este pecado» (At 7,60), como Jesus pedira perdão por quem o crucificava (Lc 23,34).",
+      "O Catecismo chama o martírio de «supremo testemunho da verdade da fé» e diz que o mártir dá testemunho de Cristo morto e ressuscitado, ao qual está unido pela caridade (CIC 2473). A palavra «mártir» é grega e quer dizer «testemunha», da mesma raiz do «testemunho» que Jesus anuncia aos apóstolos no Evangelho de hoje (Mt 10,18). Jesus termina dizendo que quem perseverar até o fim será salvo (Mt 10,22), e Estêvão perseverou até a última palavra, que foi um pedido de perdão.",
+      "Agora, resta perguntar: quando alguém me diz uma verdade a que não sei responder, eu a escuto ou tapo os ouvidos, como os adversários de Estêvão? E por quem me ofendeu eu já pedi a Deus o perdão que Estêvão pediu?",
+      "Hoje, posso rezar por uma pessoa que me ofendeu, com as palavras de Estêvão, «Senhor, não os condenes por este pecado». Posso também encerrar o dia dizendo «Senhor Jesus, acolhe o meu espírito»."
+    ],
+    "oracao": [
+      "Senhor Jesus, Tu nasceste da Virgem Maria e hoje recebeste no Céu o teu servo Estêvão. Dá-me a graça de confessar o teu nome sem medo.",
+      "Espírito do Pai, fala por mim quando eu não souber o que dizer. Faze-me ouvir a verdade com humildade.",
+      "Santo Estêvão, primeiro mártir da Igreja, reza por mim. Ajuda-me a perdoar quem me ofende e a perseverar até o fim."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-26.jpg"
+  },
+  {
+    "data": "2026-12-27",
+    "tempo": "3º Dia na Oitava de Natal",
+    "memoria": "Sagrada Família de Jesus, Maria e José — Festa",
+    "cor": "Branco",
+    "titulo": "Meus olhos viram a tua salvação",
+    "frase": "Jesus quis crescer numa família que obedece a Deus.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Eclesiástico 3,3-7.14-17a"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 127(128),1-2.3.4-5 (R. cf. 1)"
+      },
+      {
+        "rotulo": "Segunda leitura",
+        "ref": "Colossenses 3,12-21"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 2,22-40"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 2,22-40",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Quando se completaram os dias para a purificação da mãe e do filho, conforme a Lei de Moisés, Maria e José levaram Jesus a Jerusalém, a fim de apresentá-lo ao Senhor, conforme está escrito na Lei do Senhor: “Todo primogênito do sexo masculino será consagrado ao Senhor”. Foram também oferecer em sacrifício um par de rolas ou dois pombinhos, como ordena a Lei do Senhor.\n\nHavia em Jerusalém um homem chamado Simeão. Era justo e piedoso, esperava a consolação de Israel, e o Espírito Santo estava com ele. O Espírito Santo lhe havia anunciado que ele não morreria antes de ver o Messias do Senhor. Movido pelo Espírito, Simeão veio ao Templo. Quando os pais trouxeram o menino Jesus para cumprir o que a Lei ordenava, Simeão tomou o menino nos braços e bendisse a Deus: “Agora, Senhor, conforme a tua promessa, podes deixar teu servo partir em paz; porque meus olhos viram a tua salvação, que preparaste diante de todos os povos: luz para iluminar as nações e glória do teu povo Israel”.\n\nO pai e a mãe de Jesus estavam admirados com as coisas que diziam do menino. Simeão os abençoou e disse a Maria, mãe de Jesus: “Este menino vai ser causa de queda e elevação para muitos em Israel, e sinal de contradição; e a ti, uma espada traspassará a tua alma. Assim serão revelados os pensamentos de muitos corações”.\n\nHavia também uma profetisa, Ana, filha de Fanuel, da tribo de Aser. Era de idade muito avançada. Depois de casar-se, vivera sete anos com o marido, e agora, viúva, tinha oitenta e quatro anos. Nunca se afastava do Templo, servindo a Deus dia e noite com jejuns e orações. Ana chegou nesse mesmo instante e começou a louvar a Deus e a falar do menino a todos os que esperavam a libertação de Jerusalém.\n\nQuando cumpriram tudo o que a Lei do Senhor ordenava, voltaram para a Galileia, para a sua cidade de Nazaré. O menino crescia e se fortalecia, cheio de sabedoria, e a graça de Deus estava com ele."
+    },
+    "reflexao": [
+      "Lucas conta que Maria e José levaram Jesus a Jerusalém para apresentá-lo ao Senhor (Lc 2,22) e, nesse trecho, escreve três vezes «Lei do Senhor» ao dizer o que eles fizeram (Lc 2,23.24.39). A família em que o Filho de Deus quis crescer aparece primeiro como uma família que obedece e que oferece um par de rolas, a oferta dos pobres (Lc 2,24).",
+      "A primeira leitura mostra o que a Lei do Senhor pede dentro de casa. O Eclesiástico afirma que quem honra o pai obtém o perdão dos pecados e é ouvido na oração (Eclo 3,3-7), e manda amparar o pai na velhice e não o humilhar em nenhum dia da vida, mesmo que ele perca a lucidez (Eclo 3,14-15). A caridade feita ao pai, diz o texto, «servirá para reparar os teus pecados» (Eclo 3,16). O Evangelho mostra uma idosa, Ana, viúva de oitenta e quatro anos, que fala do Menino a todos os que esperavam a libertação de Jerusalém (Lc 2,36-38).",
+      "Paulo, na segunda leitura, põe o perdão antes dos deveres de cada um e escreve «Como o Senhor vos perdoou, assim perdoai vós também» (Cl 3,13). Ele manda que, sobretudo, nos amemos uns aos outros, porque o amor é o vínculo da perfeição (Cl 3,14), e só depois se dirige a cada membro da família (Cl 3,18-21). Os deveres que ele aponta corrigem o que mais costuma fazer sofrer numa casa, a grosseria do marido com a esposa e a intimidação dos filhos pelo pai (Cl 3,19.21).",
+      "A família de Nazaré não ficou livre da dor. Simeão diz a Maria que uma espada traspassará a sua alma (Lc 2,35), e o Menino que ela leva será sinal de contradição (Lc 2,34). Maria e José o levaram ao Templo porque todo primogênito devia ser consagrado ao Senhor (Lc 2,23), e assim reconheceram que ele pertencia a Deus e que eles guardavam a sua vida. Quem guarda um filho que sabe pertencer a Deus entende por que Paulo pede aos pais que não intimidem os filhos (Cl 3,21).",
+      "O Catecismo lembra que Cristo quis nascer e crescer no seio da Sagrada Família de José e de Maria. Num mundo muitas vezes estranho e até hostil à fé, diz ele, as famílias crentes são «focos de fé viva e irradiante», e o Concílio Vaticano II as chama, com uma antiga expressão, de «Igreja doméstica» (CIC 1655-1656). Paulo diz como isso acontece, pois a palavra de Cristo deve habitar em nós com toda a sua riqueza, e devemos cantar a Deus, do fundo do coração, em ação de graças (Cl 3,16).",
+      "Agora, resta perguntar: a quem, na minha casa, devo um perdão que ainda não pedi nem dei? E como eu trato os mais velhos da família, com a paciência que o Eclesiástico pede?",
+      "Hoje, posso pedir perdão a alguém da minha casa a quem tratei com grosseria. Posso também telefonar a um parente idoso e ouvi-lo sem pressa."
+    ],
+    "oracao": [
+      "Senhor Jesus, Tu quiseste crescer em Nazaré, na casa de Maria e de José. Abençoa a minha casa e faze reinar nela a tua paz.",
+      "Santa Maria e São José, guardai a minha família e rogai por nós. Ensinai-me a honrar os mais velhos e a não intimidar os mais novos.",
+      "Senhor, Tu nos perdoaste primeiro. Dá-me perdoar a quem me ofendeu e pedir perdão a quem eu ofendi."
+    ],
+    "minutos": 5,
+    "imagem": "assets/2026-12-27.jpg"
+  },
+  {
+    "data": "2026-12-28",
+    "tempo": "4º Dia na Oitava de Natal",
+    "memoria": "Os Santos Inocentes, mártires — Festa",
+    "cor": "Vermelho",
+    "titulo": "Raquel chora os seus filhos",
+    "frase": "Quem teme perder o que tem é capaz de ferir os outros.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "1 João 1,5–2,2"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 123(124),2-3.4-5.7b-8 (R. 7a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Mateus 2,13-18"
+      }
+    ],
+    "evangelho": {
+      "ref": "Mt 2,13-18",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Mateus",
+      "texto": "Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: “Levanta-te, pega o menino e sua mãe e foge para o Egito! Fica lá até que eu te avise! Porque Herodes vai procurar o menino para matá-lo”. José levantou-se de noite, pegou o menino e sua mãe, e partiu para o Egito. Ali ficou até à morte de Herodes, para se cumprir o que o Senhor havia dito pelo profeta: “Do Egito chamei o meu filho”.\n\nQuando percebeu que tinha sido enganado pelos magos, Herodes ficou furioso. Mandou matar todos os meninos de Belém e de todo o território vizinho, de dois anos para baixo, exatamente conforme o tempo indicado pelos magos. Então se cumpriu o que foi dito pelo profeta Jeremias: “Ouviu-se um grito em Ramá, choro e grande lamento: é Raquel que chora seus filhos, e não quer ser consolada, porque eles não existem mais”."
+    },
+    "reflexao": [
+      "Quando percebeu que tinha sido enganado pelos magos, Herodes ficou furioso e mandou matar todos os meninos de Belém e de todo o território vizinho, de dois anos para baixo (Mt 2,16). Leão XIV observou, no Angelus de 28 de dezembro de 2025, que Herodes, temido por sua brutalidade, estava por isso mesmo profundamente só e obcecado pelo medo de ser destronado. Por causa desse medo, ele não reconhecia que Deus realizava ali o maior milagre da história. O homem marcado pelo pecado, quando teme perder o que tem, é capaz de ferir os outros para guardar o que é seu.",
+      "A primeira leitura, tirada da primeira carta de João, diz que Deus é luz e que nele não há trevas (1Jo 1,5), e em seguida mostra o que Herodes não fez. Quem diz que não tem pecado engana a si mesmo, e a verdade não está nele (1Jo 1,8), mas, se reconhecemos os nossos pecados, Deus se mostra fiel e justo para nos perdoar e nos purificar de toda culpa (1Jo 1,9).",
+      "O Evangelho conta que o Menino foi salvo porque José, avisado em sonho, levantou-se de noite e partiu para o Egito com ele e com a mãe (Mt 2,13-14). Os outros meninos de Belém morreram, e o Evangelho não explica por quê. A Igreja os venera como mártires desde os primeiros séculos, e Quodvultdeus, bispo de Cartago, diz num sermão que essas crianças, «sem saber, morreram por Cristo», e que Cristo fez «suas testemunhas aqueles que ainda não falavam». A oração do dia afirma que os Inocentes proclamam a glória de Deus pela própria morte.",
+      "Mateus recorda o profeta Jeremias, segundo o qual Raquel chora seus filhos e «não quer ser consolada» (Mt 2,18). A primeira leitura diz que, se alguém pecar, temos junto do Pai um Defensor, Jesus Cristo, o Justo (1Jo 2,1), e no grego «consolada» e «Defensor» vêm da mesma raiz, a do Paráclito. O Menino que escapou de Herodes é quem dará a vida por todos, pois ele é a vítima de expiação pelos nossos pecados e pelos pecados do mundo inteiro (1Jo 2,2).",
+      "Os meninos de Belém lembram as crianças que ainda hoje são mortas, antes ou depois de nascer, e o Catecismo ensina que a vida humana deve ser respeitada e protegida de modo absoluto desde o momento da concepção (CIC 2270). Quem protege essa vida age como José, que se levantou de noite para guardar o Menino e sua mãe (Mt 2,14).",
+      "Agora, resta perguntar: o que eu temo perder a ponto de ferir quem está perto de mim? E o que posso fazer, como José, por uma criança ou por uma mãe que precisa de proteção?",
+      "Hoje, posso rezar por uma mãe que chora um filho e por uma criança que sofre violência, pedindo a Deus que as console. Posso também ajudar, com o que tiver, uma obra que ampare gestantes e crianças."
+    ],
+    "oracao": [
+      "Senhor Jesus, Tu escapaste de Herodes para dar a vida por nós. Recebe no teu Reino os Santos Inocentes e consola as mães enlutadas.",
+      "Pai, Tu és luz e em Ti não há trevas. Perdoa os meus pecados e livra-me do medo de perder o que tenho.",
+      "São José, que partiste de noite para o Egito, guarda os pequenos e as suas mães. Ensina-me a proteger a vida que Deus me confia."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-28.jpg"
   }
 ];
 
