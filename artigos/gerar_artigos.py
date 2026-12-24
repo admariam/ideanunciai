@@ -33,7 +33,8 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:title" content="{ogtitle}">
 <meta property="og:description" content="{desc}">
 {ogimage}<meta property="og:url" content="{url}">
-<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{url}">
+{ldjson}<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -160,6 +161,27 @@ def quadro_partilha(a):
 """
 
 
+def dados_estruturados(a):
+    """Bloco JSON-LD (schema.org Article) que diz ao Google o título, o autor, a data e a imagem do artigo."""
+    url = f'{SITE}/artigos/{a["slug"]}.html'
+    imagens = [f"{SITE}/{a[k]}" for k in ("imagem", "thumb") if a.get(k)]
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": a["titulo"],
+        "description": a["frase"],
+        "datePublished": f'{a["data"]}T00:00:00-03:00',
+        "inLanguage": "pt-BR",
+        "author": {"@type": "Person", "name": a["autor"]},
+        "publisher": {"@type": "Organization", "name": "Ide, anunciai!", "url": f"{SITE}/"},
+        "mainEntityOfPage": url,
+    }
+    if imagens:
+        ld["image"] = imagens
+    texto = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{texto}</script>\n'
+
+
 def pagina_artigo(a):
     partes = re.split(r"\n(?=## Referências)", a["corpo"], maxsplit=1)
     texto = markdown.markdown(partes[0])
@@ -176,7 +198,7 @@ def pagina_artigo(a):
         ogtype="article", ogtitle=html.escape(a["titulo"]),
         ogimage=(f'<meta property="og:image" content="{SITE}/{thumb}">\n<meta property="og:image:type" content="image/jpeg">\n'
                  f'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="675">\n' if thumb else ""),
-        url=f'{SITE}/artigos/{a["slug"]}.html')
+        url=f'{SITE}/artigos/{a["slug"]}.html', ldjson=dados_estruturados(a))
     corpo = f"""
   <section style="position:relative;background:#14213d;color:#f3efe8;overflow:hidden">
     <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,24,48,0.96) 0%,rgba(20,33,61,0.72) 50%,rgba(20,33,61,0.2) 100%)"></div>
@@ -209,7 +231,7 @@ def pagina_artigo(a):
 def pagina_lista(artigos):
     head = HEAD.format(
         title="Artigos — Ide, anunciai!", desc="Artigos de formação católica do Ide, anunciai!",
-        ogtype="website", ogtitle="Artigos — Ide, anunciai!", ogimage="", url=f"{SITE}/artigos.html")
+        ogtype="website", ogtitle="Artigos — Ide, anunciai!", ogimage="", url=f"{SITE}/artigos.html", ldjson="")
     cartoes = []
     for a in artigos:
         img = a.get("thumb") or a.get("imagem")
