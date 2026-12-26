@@ -74,6 +74,14 @@ a{color:#8a2f2a;text-decoration:none}a:hover{color:#6b221e}::selection{backgroun
       <p style="margin:0;font-family:'Source Sans 3',sans-serif;font-size:13px;color:#5a6478">Os santos já publicados, do mais recente ao mais antigo</p>
     </div>
     <div id="santos" style="display:flex;flex-direction:column;gap:12px">
+      <a class="cartao" hidden data-dia="2027-12-26" href="/santos/santo-estevao.html">
+        <div class="img" role="img" style="width:110px;aspect-ratio:4/5;border-radius:12px;flex-shrink:0;background:#23325a url(/assets/santos/santo-estevao.jpg) center 20%/cover no-repeat"></div>
+        <span style="display:flex;flex-direction:column;gap:5px;min-width:0;flex:1">
+          <span style="font-family:'Source Sans 3',sans-serif;font-size:11px;color:#5a6478">26 de dezembro · Diácono e primeiro mártir · Festa</span>
+          <span style="font-size:23px;font-weight:500;line-height:1.15">Santo Estêvão</span>
+          <span style="font-size:16px;line-height:1.4;font-style:italic;color:#5a6478">O primeiro que morreu por Cristo, rezando por quem o matava.</span>
+        </span>
+      </a>
       <a class="cartao" hidden data-dia="2027-01-07" href="/santos/sao-raimundo-de-penyafort.html">
         <div class="img" role="img" style="width:110px;aspect-ratio:4/5;border-radius:12px;flex-shrink:0;background:#23325a url(/assets/santos/sao-raimundo-de-penyafort.jpg) center 20%/cover no-repeat"></div>
         <span style="display:flex;flex-direction:column;gap:5px;min-width:0;flex:1">
@@ -138,19 +146,13 @@ a{color:#8a2f2a;text-decoration:none}a:hover{color:#6b221e}::selection{backgroun
           <span style="font-size:16px;line-height:1.4;font-style:italic;color:#5a6478">A Virgem de Nazaré que deu à luz o próprio Filho de Deus.</span>
         </span>
       </a>
-      <a class="cartao" hidden data-dia="2026-12-26" href="/santos/santo-estevao.html">
-        <div class="img" role="img" style="width:110px;aspect-ratio:4/5;border-radius:12px;flex-shrink:0;background:#23325a url(/assets/santos/santo-estevao.jpg) center 20%/cover no-repeat"></div>
-        <span style="display:flex;flex-direction:column;gap:5px;min-width:0;flex:1">
-          <span style="font-family:'Source Sans 3',sans-serif;font-size:11px;color:#5a6478">26 de dezembro · Diácono e primeiro mártir · Festa</span>
-          <span style="font-size:23px;font-weight:500;line-height:1.15">Santo Estêvão</span>
-          <span style="font-size:16px;line-height:1.4;font-style:italic;color:#5a6478">O primeiro que morreu por Cristo, rezando por quem o matava.</span>
-        </span>
-      </a>
     </div>
+    <p id="aviso" hidden style="margin:0;font-size:19px;font-style:italic;color:#5a6478">O Santo do dia começa em 1º de janeiro de 2027.</p>
     <script>
     (function(){
       var d=new Date(), h=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
       document.querySelectorAll('#santos .cartao').forEach(function(c){ c.hidden = c.dataset.dia > h; });
+      document.getElementById('aviso').hidden = !!document.querySelector('#santos .cartao:not([hidden])');
     })();
     </script>
   </main>

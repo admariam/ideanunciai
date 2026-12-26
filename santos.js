@@ -1,7 +1,7 @@
 // Gerado por ferramentas/gerar_santos.py. Não edite à mão.
 window.SANTOS = [
  {
-  "data": "2026-12-26",
+  "data": "2027-12-26",
   "slug": "santo-estevao",
   "nome": "Santo Estêvão",
   "tipo": "Diácono e primeiro mártir · Festa",

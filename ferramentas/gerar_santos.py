@@ -95,10 +95,12 @@ def lista():
     <div id="santos" style="display:flex;flex-direction:column;gap:12px">
 {cartoes}
     </div>
+    <p id="aviso" hidden style="margin:0;font-size:19px;font-style:italic;color:#5a6478">O Santo do dia começa em 1º de janeiro de 2027.</p>
     <script>
     (function(){{
       var d=new Date(), h=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
       document.querySelectorAll('#santos .cartao').forEach(function(c){{ c.hidden = c.dataset.dia > h; }});
+      document.getElementById('aviso').hidden = !!document.querySelector('#santos .cartao:not([hidden])');
     }})();
     </script>
   </main>""" + rodape

@@ -24,7 +24,7 @@ HOJE = datetime.datetime.now(ZoneInfo("America/Sao_Paulo")).date()
 
 urls = []  # (endereço, última modificação ou None)
 
-for pagina in ("", "todas.html", "santos.html", "artigos.html"):
+for pagina in ("", "todas.html", "artigos.html"):
     urls.append((f"{SITE}/{pagina}", HOJE.isoformat()))
 
 for nome in sorted(os.listdir(RAIZ)):
@@ -32,7 +32,10 @@ for nome in sorted(os.listdir(RAIZ)):
     if m and datetime.date.fromisoformat(m.group(1)) <= HOJE:
         urls.append((f"{SITE}/{nome}", m.group(1)))
 
-for s in json.load(open(os.path.join(RAIZ, "santos", "fontes", "santos.json"), encoding="utf-8")):
+santos = json.load(open(os.path.join(RAIZ, "santos", "fontes", "santos.json"), encoding="utf-8"))
+if any(datetime.date.fromisoformat(s["data"]) <= HOJE for s in santos):
+    urls.append((f"{SITE}/santos.html", HOJE.isoformat()))
+for s in santos:
     if datetime.date.fromisoformat(s["data"]) <= HOJE:
         urls.append((f"{SITE}/santos/{s['slug']}.html", s["data"]))
 
