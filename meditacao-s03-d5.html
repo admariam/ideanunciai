@@ -231,8 +231,14 @@ class Component extends DCLogic {
     });
     const texto = [ar.titulo, ar.linhaFina, ''].concat(ar.corpo.map(t => { const k = tipo(t); return k === 'sub' || k === 'sub3' ? '\n' + limpa(t) : limpa(t); })).join('\n\n');
     const limpaVoz = t => t.replace(/\([^)]*\)/g, '').replace(/§§/g, 'parágrafos').replace(/§/g, 'parágrafo').replace(/[“”"«»•*]/g, '').replace(/(?<!\p{L})[‘’]|[‘’](?!\p{L})/gu, '').replace(/\s+/g, ' ').trim();
+    const AVE = 'Ave Maria, cheia de graça, o Senhor é convosco, bendita sois vós entre as mulheres e bendito é o fruto do vosso ventre, Jesus.\nSanta Maria, Mãe de Deus, rogai por nós pecadores, agora e na hora da nossa morte. Amém.';
+    const PAI = 'Pai nosso, que estais nos céus, santificado seja o vosso nome; venha a nós o vosso reino, seja feita a vossa vontade, assim na terra como no céu.\nO pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal. Amém.';
+    const CREIO = 'Creio em Deus Pai todo-poderoso, criador do céu e da terra;\ne em Jesus Cristo, seu único Filho, nosso Senhor; que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria,\npadeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia;\nsubiu aos céus, está sentado à direita de Deus Pai todo-poderoso, donde há de vir a julgar os vivos e os mortos.\nCreio no Espírito Santo, na santa Igreja católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Amém.';
+    const GLORIA = 'Glória ao Pai e ao Filho e ao Espírito Santo.\nComo era no princípio, agora e sempre. Amém.';
+    const POR_EXTENSO = { 'Creio em Deus.': CREIO, 'Pai-nosso. Ave, Maria.': PAI + '\n' + AVE, 'Pai-nosso.': PAI, 'Ave, Maria.': AVE, 'Glória ao Pai.': GLORIA };
+    const paraVoz = t => !t.startsWith('~ ') ? limpa(t) : limpa(t).split('\n').map(l => POR_EXTENSO[l.trim()] || l.replace(/^(III|II|I)\. (?=Coroa)/, (_, r) => ({ I: 'Um', II: 'Dois', III: 'Três' })[r] + '. ').replace(/^[VR]\. /, '')).join('\n');
     const partes = [];
-    [ar.tema].concat(ar.corpo.map(limpa)).filter(Boolean).forEach(p => p.split('\n').forEach(l => {
+    [ar.tema].concat(ar.corpo.map(paraVoz)).filter(Boolean).forEach(p => p.split('\n').forEach(l => {
       l = limpaVoz(l); if (!l) return;
       while (l.length > 260) { let i = l.lastIndexOf('. ', 260); if (i < 80) i = l.lastIndexOf(', ', 260); if (i < 80) i = l.lastIndexOf(' ', 260); partes.push(l.slice(0, i + 1).trim()); l = l.slice(i + 1).trim(); }
       if (l) partes.push(l);
