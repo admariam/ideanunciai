@@ -129,7 +129,7 @@ def bloco_texto(r):
     partes.append("<p>Amém.</p>")
     partes.append("</article>")
     partes.append('<nav><a href="/">Início</a> · <a href="/todas.html">Todas as reflexões</a> · '
-                  '<a href="/artigos.html">Artigos</a></nav>')
+                  '<a href="/santos.html">Santo do dia</a> · <a href="/artigos.html">Artigos</a></nav>')
     partes.append("</div>")
     # Esconde o bloco assim que o navegador o lê e o remove quando a página montada aparece.
     # Se em 6 segundos a página não montar (script bloqueado, por exemplo), o texto volta.

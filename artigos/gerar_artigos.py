@@ -24,6 +24,9 @@ HEAD = """<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>if(/(^|\.)ideanunciai\.com\.br$/.test(location.hostname)){{var cf=document.createElement('script');cf.defer=true;cf.src='https://static.cloudflareinsights.com/beacon.min.js';cf.setAttribute('data-cf-beacon','{{"token": "793a6eb74e0746ccb4e1227c8ef3e1ee"}}');document.head.appendChild(cf);}}</script>
 <title>{title}</title>
@@ -41,7 +44,7 @@ HEAD = """<!DOCTYPE html>
 *{{box-sizing:border-box}}
 body{{margin:0;background:#ffffff;color:#1b2436;font-family:'EB Garamond',Georgia,serif}}
 a{{color:#8a2f2a;text-decoration:none}}a:hover{{color:#6b221e}}::selection{{background:#dbe3f0}}
-.nav a{{color:#d3d9e6;padding:7px 14px;border-radius:999px;white-space:nowrap}}
+.nav a{{color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap}}
 .nav a:hover{{color:#fff;background:#23325a}}
 .nav a.ativo{{color:#fff;background:#23325a}}
 .rodape a{{color:#a7b0c4}}.rodape a:hover{{color:#fff}}
@@ -75,6 +78,7 @@ a{{color:#8a2f2a;text-decoration:none}}a:hover{{color:#6b221e}}::selection{{back
       <nav class="nav" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;letter-spacing:0.06em">
         <a href="/index.html">Início</a>
         <a href="/reflexao.html">Evangelho do dia</a>
+        <a href="/santos.html">Santo do dia</a>
         <a href="/artigos.html" class="ativo">Artigos</a>
       </nav>
     </div>
@@ -92,6 +96,7 @@ FOOT = """
         <a href="/index.html">Início</a>
         <a href="/reflexao.html">Evangelho do dia</a>
         <a href="/todas.html">Todas as reflexões</a>
+        <a href="/santos.html">Santo do dia</a>
         <a href="/artigos.html">Artigos</a>
       </div>
     </div>

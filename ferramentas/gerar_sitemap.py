@@ -5,12 +5,14 @@ Uso: python3 ferramentas/gerar_sitemap.py [raiz_do_site]
 Entram no sitemap:
 - as páginas fixas que devem ser indexadas (início, todas as reflexões, artigos);
 - as páginas das reflexões (AAAA-MM-DD.html) com data até hoje, no horário de Brasília;
+- as páginas dos santos (santos/fontes/santos.json) com data até hoje;
 - os artigos de artigos/fontes/*.md com data até hoje.
 
 As reflexões de dias futuros ficam de fora até chegar o dia. A tarefa automática
 .github/workflows/sitemap.yml roda este script toda madrugada.
 """
 import datetime
+import json
 import os
 import re
 import sys
@@ -22,13 +24,17 @@ HOJE = datetime.datetime.now(ZoneInfo("America/Sao_Paulo")).date()
 
 urls = []  # (endereço, última modificação ou None)
 
-for pagina in ("", "todas.html", "artigos.html"):
+for pagina in ("", "todas.html", "santos.html", "artigos.html"):
     urls.append((f"{SITE}/{pagina}", HOJE.isoformat()))
 
 for nome in sorted(os.listdir(RAIZ)):
     m = re.fullmatch(r"(\d{4}-\d{2}-\d{2})\.html", nome)
     if m and datetime.date.fromisoformat(m.group(1)) <= HOJE:
         urls.append((f"{SITE}/{nome}", m.group(1)))
+
+for s in json.load(open(os.path.join(RAIZ, "santos", "fontes", "santos.json"), encoding="utf-8")):
+    if datetime.date.fromisoformat(s["data"]) <= HOJE:
+        urls.append((f"{SITE}/santos/{s['slug']}.html", s["data"]))
 
 fontes = os.path.join(RAIZ, "artigos", "fontes")
 for nome in sorted(os.listdir(fontes)):

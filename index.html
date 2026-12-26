@@ -31,6 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="reflexoes.js"></script>
+<script src="santos.js"></script>
 <style>*{box-sizing:border-box}body{margin:0;background:#ffffff}a{color:#8a2f2a;text-decoration:none}a:hover{color:#6b221e}::selection{background:#dbe3f0}</style>
 </helmet>
 <div style="min-height:100vh;background:#ffffff;color:#1b2436;font-family:'EB Garamond',Georgia,serif;display:flex;flex-direction:column">
@@ -48,9 +49,10 @@
         <span style="font-family:'Source Sans 3',sans-serif;font-size:9px;letter-spacing:0.24em;text-transform:uppercase;color:#a7b0c4">Meditação diária do Evangelho</span>
       </a>
       <nav style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;letter-spacing:0.06em">
-        <a href="{{ pagInicio }}" style="color:#fff;padding:7px 14px;border-radius:999px;white-space:nowrap;background:#23325a">Início</a>
-        <a href="{{ pagReflexao }}" style="color:#d3d9e6;padding:7px 14px;border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Evangelho do dia</a>
-        <a href="/artigos.html" style="color:#d3d9e6;padding:7px 14px;border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Artigos</a>
+        <a href="{{ pagInicio }}" style="color:#fff;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap;background:#23325a">Início</a>
+        <a href="{{ pagReflexao }}" style="color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Evangelho do dia</a>
+        <a href="/santos.html" style="color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Santo do dia</a>
+        <a href="/artigos.html" style="color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Artigos</a>
       </nav>
     </div>
   </header>
@@ -70,6 +72,22 @@
   </a>
 
   <main style="flex:1;max-width:1120px;width:100%;margin:0 auto;padding:40px 20px 56px;display:flex;flex-direction:column;gap:18px">
+    <sc-if value="{{ temSantos }}" hint-placeholder-val="{{ false }}">
+      <h2 style="margin:0;font-weight:500;font-size:26px">Santo do dia</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:22px">
+        <sc-for list="{{ santos }}" as="s" hint-placeholder-count="1">
+          <a href="{{ s.href }}" style="display:flex;gap:18px;align-items:center;padding:14px;background:#f3f6fb;border-radius:18px;color:#1b2436" style-hover="color:#8a2f2a">
+            <div role="img" style="width:104px;height:128px;flex-shrink:0;border-radius:12px;background-color:#23325a;background-image:{{ s.bg }};background-size:cover;background-position:center 20%"></div>
+            <span style="display:flex;flex-direction:column;gap:6px;min-width:0;flex:1">
+              <span style="font-family:'Source Sans 3',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.08em;color:#8a2f2a">{{ s.tipo }}</span>
+              <span style="font-size:23px;font-weight:500;line-height:1.15;text-wrap:balance">{{ s.nome }}</span>
+              <span style="font-size:16px;line-height:1.4;font-style:italic;color:#5a6478">{{ s.frase }}</span>
+              <span style="font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:#14213d;padding-top:2px">Conhecer a vida →</span>
+            </span>
+          </a>
+        </sc-for>
+      </div>
+    </sc-if>
     <sc-if value="{{ temOutros }}" hint-placeholder-val="{{ true }}">
       <h2 style="margin:0;font-weight:500;font-size:26px">Dias anteriores</h2>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px">
@@ -101,6 +119,7 @@
         <a href="{{ pagInicio }}" style="color:#a7b0c4" style-hover="color:#fff">Início</a>
         <a href="{{ pagReflexao }}" style="color:#a7b0c4" style-hover="color:#fff">Evangelho do dia</a>
         <a href="{{ pagTodas }}" style="color:#a7b0c4" style-hover="color:#fff">Todas as reflexões</a>
+        <a href="/santos.html" style="color:#a7b0c4" style-hover="color:#fff">Santo do dia</a>
         <a href="/artigos.html" style="color:#a7b0c4" style-hover="color:#fff">Artigos</a>
       </div>
     </div>
@@ -112,15 +131,19 @@
 class Component extends DCLogic {
   state = { ok: !!window.IA };
   componentDidMount() {
-    if (!window.IA) this.t = setInterval(() => { if (window.IA) { clearInterval(this.t); this.setState({ ok: true }); } }, 50);
+    if (!window.IA || !window.SANTOS) this.t = setInterval(() => { if (window.IA && window.SANTOS) clearInterval(this.t); if (window.IA && (!this.state.ok || window.SANTOS)) this.setState({ ok: true }); }, 50);
   }
   componentWillUnmount() { clearInterval(this.t); }
   renderVals() {
-    if (!this.state.ok) return { r: { evangelho: {} }, outros: [] };
+    if (!this.state.ok) return { r: { evangelho: {} }, outros: [], santos: [] };
     const IA = window.IA, todos = IA.lista();
     const r = todos[0] ? IA.enfeitar(todos[0]) : { evangelho: {} };
     const outros = todos.slice(1, 4).map(IA.enfeitar);
+    // O quadro "Santo do dia" aparece a partir de 1º de janeiro de 2027, nos dias que têm santo.
+    const h = IA.hoje();
+    const santos = h < '2027-01-01' ? [] : (window.SANTOS || []).filter(s => s.data === h).map(s => Object.assign({}, s, { href: '/santos/' + s.slug + '.html', bg: "url('/assets/santos/" + s.slug + ".jpg')" }));
     return {
+      santos, temSantos: santos.length > 0,
       r, outros, temOutros: outros.length > 0, semOutros: outros.length === 0,
       pagTodas: IA.pagTodas, hojeLonga: IA.hojeLonga(), pagInicio: IA.pagInicio, pagReflexao: IA.pagReflexao
     };

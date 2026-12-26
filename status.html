@@ -17,6 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="reflexoes.js"></script>
+<script src="santos.js"></script>
 <style>*{box-sizing:border-box}body{margin:0;background:#f6f7fa}a{color:#8a2f2a;text-decoration:none}a:hover{color:#6b221e}::selection{background:#dbe3f0}</style>
 </helmet>
 <div style="min-height:100vh;background:#f6f7fa;color:#1b2436;font-family:'Source Sans 3',sans-serif">
@@ -132,10 +133,12 @@ class Component extends DCLogic {
   nomePagina(p) {
     p = (p || '/').replace(/\/+$/, '') || '/';
     if (p === '/' || p === '/index.html' || p === '/index') return 'Início';
-    const fixo = { '/todas.html': 'Todas as reflexões', '/reflexao.html': 'Reflexão (link antigo)', '/meditacoes.html': 'Meditações — semanas', '/meditacoes-apresentacao.html': 'Meditações — apresentação', '/status.html': 'Status', '/artigos.html': 'Artigos' };
+    const fixo = { '/todas.html': 'Todas as reflexões', '/reflexao.html': 'Reflexão (link antigo)', '/meditacoes.html': 'Meditações — semanas', '/meditacoes-apresentacao.html': 'Meditações — apresentação', '/status.html': 'Status', '/artigos.html': 'Artigos', '/santos.html': 'Santo do dia · lista' };
     if (fixo[p] || fixo[p + '.html']) return fixo[p] || fixo[p + '.html'];
     let m = p.match(/^\/artigos\/([^\/]+?)(\.html)?$/);
     if (m) { const t = m[1].replace(/-/g, ' '); return 'Artigo · ' + t.charAt(0).toUpperCase() + t.slice(1); }
+    m = p.match(/^\/santos\/([^\/]+?)(\.html)?$/);
+    if (m) { const s = (window.SANTOS || []).find(x => x.slug === m[1]); return 'Santo · ' + (s ? s.nome : m[1].replace(/-/g, ' ')); }
     m = p.match(/(\d{4})-(\d{2})-(\d{2})/);
     if (m) { const r = (window.REFLEXOES || []).find(x => x.data === m[0]); return m[3] + '/' + m[2] + ' · ' + (r ? r.titulo : 'Reflexão'); }
     m = p.match(/meditacao-s(\d+)-d(\d)/);

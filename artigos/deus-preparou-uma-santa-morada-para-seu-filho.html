@@ -27,7 +27,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:#ffffff;color:#1b2436;font-family:'EB Garamond',Georgia,serif}
 a{color:#8a2f2a;text-decoration:none}a:hover{color:#6b221e}::selection{background:#dbe3f0}
-.nav a{color:#d3d9e6;padding:7px 14px;border-radius:999px;white-space:nowrap}
+.nav a{color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap}
 .nav a:hover{color:#fff;background:#23325a}
 .nav a.ativo{color:#fff;background:#23325a}
 .rodape a{color:#a7b0c4}.rodape a:hover{color:#fff}
@@ -61,6 +61,7 @@ a{color:#8a2f2a;text-decoration:none}a:hover{color:#6b221e}::selection{backgroun
       <nav class="nav" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;letter-spacing:0.06em">
         <a href="/index.html">Início</a>
         <a href="/reflexao.html">Evangelho do dia</a>
+        <a href="/santos.html">Santo do dia</a>
         <a href="/artigos.html" class="ativo">Artigos</a>
       </nav>
     </div>
@@ -151,6 +152,7 @@ a{color:#8a2f2a;text-decoration:none}a:hover{color:#6b221e}::selection{backgroun
         <a href="/index.html">Início</a>
         <a href="/reflexao.html">Evangelho do dia</a>
         <a href="/todas.html">Todas as reflexões</a>
+        <a href="/santos.html">Santo do dia</a>
         <a href="/artigos.html">Artigos</a>
       </div>
     </div>
