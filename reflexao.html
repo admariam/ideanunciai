@@ -211,7 +211,11 @@ class Component extends DCLogic {
     const r = todos[i] ? IA.enfeitar(todos[i]) : { evangelho: {}, reflexao: [], oracao: [], leituras: [] };
     const anterior = todos[i + 1] ? IA.enfeitar(todos[i + 1]) : null;
     const outros = todos.filter((_, k) => k !== i).slice(0, 6).map(IA.enfeitar);
-    if (r.titulo) document.title = r.titulo + ' — Ide, anunciai!';
+    if (r.titulo) {
+      var dt = String(r.data || '').split('-'), rf = (r.evangelho || {}).ref;
+      var mm = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+      document.title = (dt.length === 3 ? 'Evangelho do dia ' + (+dt[2] === 1 ? '1º' : +dt[2]) + ' de ' + mm[dt[1] - 1] + ' de ' + dt[0] + (rf ? ' (' + rf + ')' : '') + ': ' : '') + r.titulo;
+    }
     const limpaVoz = t => String(t || '').replace(/\([^)]*\)/g, '').replace(/§§/g, 'parágrafos').replace(/§/g, 'parágrafo').replace(/[“”"«»•*]/g, '').replace(/(?<!\p{L})[‘’]|[‘’](?!\p{L})/gu, '').replace(/\s+/g, ' ').trim();
     const ev = r.evangelho || {};
     const blocos = [r.titulo, ev.titulo].concat(String(ev.texto || '').split(/\n+/), ['Vamos refletir o Santo Evangelho'], r.reflexao || [], ['Oremos'], (r.oracao || []).map(s => s && s.t !== undefined ? s.t : s), ['Amém.']);

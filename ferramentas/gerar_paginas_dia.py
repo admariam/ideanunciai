@@ -38,6 +38,24 @@ def data_longa(d):
     return f"{DIAS[d.weekday()]}, {d.day} de {MESES[d.month - 1]} de {d.year}"
 
 
+def titulo_busca(r):
+    """Título lido pelo Google e mostrado na aba. O script de reflexao.html (document.title) usa o mesmo modelo."""
+    d = datetime.date.fromisoformat(r["data"])
+    dia = "1º" if d.day == 1 else d.day
+    ref = (r.get("evangelho") or {}).get("ref", "")
+    return f'Evangelho do dia {dia} de {MESES[d.month - 1]} de {d.year}' + (f" ({ref})" if ref else "") + f': {r["titulo"]}'
+
+
+def descricao_busca(r):
+    """Descrição lida pelo Google: passagem, festa ou santo do dia (ou o tempo litúrgico) e a frase-síntese."""
+    ref = (r.get("evangelho") or {}).get("ref", "")
+    memoria = r.get("memoria") or ""
+    if "omite-se" in memoria:
+        memoria = ""
+    dia = memoria or r.get("tempo", "")
+    return (f"Evangelho {ref}, com reflexão e oração. " if ref else "") + (f"{dia}. " if dia else "") + r["frase"]
+
+
 def cabecalho(r):
     a = html.escape
     d = r["data"]
@@ -59,8 +77,8 @@ def cabecalho(r):
     }
     ld_txt = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     return [
-        f'<title>{a(r["titulo"])} — Ide, anunciai!</title>',
-        f'<meta name="description" content="{a(r["frase"])}">',
+        f'<title>{a(titulo_busca(r))}</title>',
+        f'<meta name="description" content="{a(descricao_busca(r))}">',
         f'<link rel="canonical" href="{url}">',
         '<meta property="og:type" content="article">',
         '<meta property="og:site_name" content="Ide, anunciai!">',
@@ -131,7 +149,7 @@ def pagina(modelo, r):
     inicio = [linhas[0], '<html lang="pt-BR">', linhas[2]]
     if corpo and corpo[0].startswith("<meta charset"):  # o charset tem de vir antes de tudo no cabeçalho
         inicio.append(corpo.pop(0))
-    titulo_dia = f'<title>{html.escape(r["titulo"])} — Ide, anunciai!</title>'
+    titulo_dia = f'<title>{html.escape(titulo_busca(r))}</title>'
     corpo = [titulo_dia if l == TITULO_MODELO else l for l in corpo]
     return "\n".join(inicio + cabecalho(r) + corpo + bloco_texto(r) + linhas[fim_xdc + 1:])
 
