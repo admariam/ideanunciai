@@ -4313,6 +4313,219 @@ window.REFLEXOES = [
     ],
     "minutos": 4,
     "imagem": "assets/2026-12-28.jpg"
+  },
+  {
+    "data": "2026-12-29",
+    "tempo": "5º Dia na Oitava de Natal",
+    "cor": "Branco",
+    "titulo": "Luz para iluminar as nações",
+    "frase": "Quem diz conhecer a Deus e ignora o irmão continua nas trevas.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "1 João 2,3-11"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 95(96),1-2a.2b-3.5b-6 (R. 11a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 2,22-35"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 2,22-35",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Quando se completaram os dias para a purificação da mãe e do filho, conforme a Lei de Moisés, Maria e José levaram Jesus a Jerusalém, a fim de apresentá-lo ao Senhor, conforme está escrito na Lei do Senhor: “Todo primogênito do sexo masculino será consagrado ao Senhor”. Foram também oferecer em sacrifício um par de rolas ou dois pombinhos, como ordena a Lei do Senhor.\n\nHavia em Jerusalém um homem chamado Simeão. Era justo e piedoso, esperava a consolação de Israel, e o Espírito Santo estava com ele. O Espírito Santo lhe havia anunciado que ele não morreria antes de ver o Messias do Senhor. Movido pelo Espírito, Simeão veio ao Templo. Quando os pais trouxeram o menino Jesus para cumprir o que a Lei ordenava, Simeão tomou o menino nos braços e bendisse a Deus: “Agora, Senhor, conforme a tua promessa, podes deixar teu servo partir em paz; porque meus olhos viram a tua salvação, que preparaste diante de todos os povos: luz para iluminar as nações e glória do teu povo Israel”.\n\nO pai e a mãe de Jesus estavam admirados com as coisas que diziam do menino. Simeão os abençoou e disse a Maria, mãe de Jesus: “Este menino vai ser causa de queda e elevação para muitos em Israel, e sinal de contradição; e a ti, uma espada traspassará a tua alma. Assim serão revelados os pensamentos de muitos corações”."
+    },
+    "reflexao": [
+      "A primeira leitura começa com um critério, pois para saber se conhecemos a Jesus devemos ver se guardamos os seus mandamentos (1Jo 2,3). Quem diz «Eu o conheço» e não guarda os mandamentos é mentiroso, e a verdade não está nele (1Jo 2,4). O mandamento de que João fala é o do amor ao irmão (1Jo 2,10), antigo porque a comunidade o recebeu desde o princípio (1Jo 2,7), e novo porque «as trevas passam e já brilha a luz verdadeira» (1Jo 2,8).",
+      "Simeão tem nos braços a luz verdadeira que já brilha. Ele diz que os seus olhos viram a salvação de Deus, «luz para iluminar as nações» (Lc 2,30-32), e Lucas conta que o Espírito Santo lhe havia anunciado que ele não morreria antes de ver o Messias do Senhor (Lc 2,26). Francisco observou, na audiência geral de 26 de fevereiro de 2025, que Simeão canta a alegria de quem viu e reconheceu o Salvador e pode falar dele a outros.",
+      "Os olhos aparecem de novo no fim da primeira leitura, mas em sentido contrário. Quem diz estar na luz e odeia o seu irmão continua nas trevas e não sabe para onde vai, porque as trevas lhe cegaram os olhos (1Jo 2,9.11). O homem marcado pelo pecado pode falar de Deus com facilidade e deixar de ver o irmão que está ao seu lado. Simeão viu a salvação num menino levado ao Templo por seus pais, e Lucas diz que ele veio ao Templo movido pelo Espírito (Lc 2,27).",
+      "Esse mesmo Simeão diz a Maria que o Menino será «sinal de contradição» e que por ele serão revelados os pensamentos de muitos corações (Lc 2,34-35). O Catecismo ensina que a espada de dor predita a Maria anuncia a oblação perfeita e única da cruz, que dará a salvação preparada diante de todos os povos (CIC 529). Diante do Menino cada um mostra o que tem no coração, e João diz como isso se vê, pois quem ama o seu irmão permanece na luz e não tropeça (1Jo 2,10).",
+      "Agora, resta perguntar: que mandamento eu digo conhecer e, no entanto, não guardo? E de que irmão eu deixei de ver as necessidades por guardar mágoa dele?",
+      "Hoje, posso procurar uma pessoa que costumo evitar e cumprimentá-la pelo nome, perguntando como ela está. Posso também rezar, à noite, o cântico de Simeão (Lc 2,29-32)."
+    ],
+    "oracao": [
+      "Senhor Jesus, luz verdadeira, Tu já brilhas no meio de nós. Abre os meus olhos para que eu Te reconheça em quem está perto de mim.",
+      "Pai, ensina-me a guardar os teus mandamentos e a viver como Jesus viveu. Dá-me amar o meu irmão.",
+      "Santa Maria, Mãe do Menino que Simeão tomou nos braços, reza por mim. Ensina-me a receber Jesus com a fé de Simeão."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-29.jpg"
+  },
+  {
+    "data": "2026-12-30",
+    "tempo": "6º Dia na Oitava de Natal",
+    "cor": "Branco",
+    "titulo": "Ana servia a Deus dia e noite",
+    "frase": "Quem faz a vontade de Deus permanece para sempre.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "1 João 2,12-17"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 95(96),7-8a.8b-9.10 (R. 11a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 2,36-40"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 2,36-40",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Havia também uma profetisa, Ana, filha de Fanuel, da tribo de Aser. Era de idade muito avançada. Depois de casar-se, vivera sete anos com o marido, e agora, viúva, tinha oitenta e quatro anos. Nunca se afastava do Templo, servindo a Deus dia e noite com jejuns e orações.\n\nAna chegou nesse mesmo instante e começou a louvar a Deus e a falar do menino a todos os que esperavam a libertação de Jerusalém.\n\nQuando cumpriram tudo o que a Lei do Senhor ordenava, voltaram para a Galileia, para a sua cidade de Nazaré. O menino crescia e se fortalecia, cheio de sabedoria, e a graça de Deus estava com ele."
+    },
+    "reflexao": [
+      "João escreve a cada idade da comunidade e dá a cada uma um motivo próprio. Os filhinhos têm os pecados perdoados por meio do nome de Jesus (1Jo 2,12), e os jovens, em quem a Palavra de Deus permanece, venceram o Maligno (1Jo 2,14).",
+      "O verbo «permanecer» liga a carta ao Evangelho. A Palavra de Deus permanece nos jovens (1Jo 2,14), e quem faz a vontade de Deus permanece para sempre (1Jo 2,17). O salmo manda trazer oferendas e entrar nos átrios do Senhor (Sl 95[96],8), e é o que Ana faz, pois «nunca se afastava do Templo, servindo a Deus dia e noite com jejuns e orações» (Lc 2,37).",
+      "O homem marcado pelo pecado ama o mundo, e a leitura diz que, se alguém ama o mundo, o amor do Pai não está nele (1Jo 2,15). O Catecismo lembra que João distingue três espécies de concupiscência, desejo desordenado que procede da desobediência do primeiro pecado e inclina o homem a pecar sem ser, em si mesmo, uma falta (CIC 2514-2515). A carta diz que o mundo passa com a sua concupiscência (1Jo 2,17), e Ana fez a escolha contrária, porque deu a Deus os seus dias e as suas noites.",
+      "A leitura de Lucas termina em Nazaré, para onde a família volta depois de cumprir tudo o que a Lei do Senhor ordenava, e ali o Menino cresce e se fortalece, «cheio de sabedoria, e a graça de Deus estava com ele» (Lc 2,39-40). Francisco observou, na audiência geral de 26 de fevereiro de 2025, que Ana, ao ver o Menino, celebra o Deus de Israel e conta aos outros o que viu. É por meio do nome de Jesus que os pecados dos filhinhos são perdoados (1Jo 2,12), e esse perdão chega a nós pelo Batismo e pela Confissão.",
+      "Agora, resta perguntar: o que eu amo no mundo a ponto de deixar o amor do Pai fora do meu coração? E quanto do meu dia eu dou a Deus, como Ana?",
+      "Hoje, posso reservar meia hora para rezar em silêncio, sem olhar o celular. Posso também oferecer a Deus um jejum pequeno, deixando de comer um alimento de que gosto."
+    ],
+    "oracao": [
+      "Senhor Jesus, Tu perdoas os pecados por meio do teu nome. Perdoa os meus e dá-me a força de quem venceu o Maligno.",
+      "Pai, não permitas que eu ame o mundo que passa. Faze-me permanecer na tua vontade para sempre.",
+      "Senhor, Tu fizeste de Ana uma anunciadora do Menino, aos oitenta e quatro anos. Ensina-me a esperar-Te e a falar de Ti a quem espera."
+    ],
+    "minutos": 3,
+    "imagem": "assets/2026-12-30.jpg"
+  },
+  {
+    "data": "2026-12-31",
+    "tempo": "7º Dia na Oitava de Natal",
+    "cor": "Branco",
+    "titulo": "No princípio era a Palavra",
+    "frase": "No último dia do ano, a Igreja agradece a Deus, que entrou no nosso tempo.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "1 João 2,18-21"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 95(96),1-2.11-12.13 (R. 11a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "João 1,1-18"
+      }
+    ],
+    "evangelho": {
+      "ref": "Jo 1,1-18",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São João",
+      "texto": "No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus. No princípio estava ela com Deus. Tudo foi feito por ela, e sem ela nada se fez de tudo que foi feito. Nela estava a vida, e a vida era a luz dos homens. E a luz brilha nas trevas, e as trevas não conseguiram dominá-la.\n\nSurgiu um homem enviado por Deus; seu nome era João. Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. Ele não era a luz, mas veio para dar testemunho da luz.\n\nA Palavra era a luz verdadeira, que ilumina todo ser humano que vem a este mundo. Ela estava no mundo, e o mundo foi feito por meio dela, mas o mundo não quis conhecê-la. Veio para o que era seu, mas os seus não a acolheram. Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus, isto é, aos que acreditam em seu nome, pois estes não nasceram do sangue, nem da vontade da carne, nem da vontade do varão, mas de Deus mesmo.\n\nE a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como filho unigênito, cheio de graça e de verdade.\n\nDele, João dá testemunho, clamando: “Este é aquele de quem eu disse: ‘O que vem depois de mim passou à minha frente, porque existia antes de mim’”. De sua plenitude todos nós recebemos graça por graça. Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo. A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer."
+    },
+    "reflexao": [
+      "A primeira leitura diz que «esta é a última hora» (1Jo 2,18), e o Catecismo ensina que, desde a Ascensão, o desígnio de Deus entrou na sua consumação e já estamos na «última hora» (CIC 670). No último dia do ano, a Igreja canta o Te Deum em ação de graças pelos favores recebidos durante o ano inteiro.",
+      "João diz também que há muitos anticristos (1Jo 2,18) e que alguns saíram do meio da comunidade, mas não eram dos seus, pois, se fossem, teriam permanecido com ela (1Jo 2,19). O prólogo do Evangelho põe a mesma divisão à vista, porque os seus não a acolheram, e a todos que a receberam a Palavra deu capacidade de se tornarem filhos de Deus (Jo 1,11-12). O homem marcado pelo pecado pode continuar entre os fiéis e ter deixado de acolher a Palavra, e o fim do ano é ocasião para perguntar se ainda somos dos que permanecem.",
+      "João lembra aos fiéis que eles já receberam a unção do Santo e que todos têm conhecimento (1Jo 2,20). «Cristo» vem do hebraico «Messias», que quer dizer «ungido», e a unção do Santo de que João fala dá aos fiéis o conhecimento da verdade. O Evangelho diz de onde esse conhecimento vem, pois a graça e a verdade chegaram até nós por meio de Jesus Cristo (Jo 1,17), e a carta acrescenta que nenhuma mentira procede da verdade (1Jo 2,21).",
+      "O salmo manda anunciar a salvação do Senhor dia após dia (Sl 95[96],2), e hoje a Igreja agradece com o Te Deum por todos os dias do ano que termina. Bento XVI disse, na audiência geral de 9 de janeiro de 2013, que Deus desceu do seu Céu para entrar na nossa carne e assim nos abriu o caminho para o seu Céu. O ano que termina hoje, com todos os seus dias, foi vivido depois dessa vinda.",
+      "Agora, resta perguntar: por quais benefícios deste ano eu ainda não agradeci a Deus? E de que parte da vida da Igreja eu me afastei, sem admitir isso a mim mesmo?",
+      "Hoje, posso participar, numa igreja, do canto ou da recitação do Te Deum, em ação de graças pelo ano que termina, com a indulgência plenária que a Igreja concede, nas condições de costume, a quem toma parte nesse hino. Posso também marcar a Confissão para os primeiros dias do ano."
+    ],
+    "oracao": [
+      "Senhor Jesus, Tu entraste no tempo dos homens para nos dar a tua vida. Recebe a minha ação de graças por este ano que termina.",
+      "Pai, perdoa os dias em que me afastei de Ti. Dá-me permanecer na tua Igreja todos os dias da minha vida.",
+      "Espírito Santo, que ungiste os fiéis, ensina-me a conhecer a verdade. Guarda-me na luz que as trevas não conseguiram dominar."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2026-12-31.jpg"
+  },
+  {
+    "data": "2027-01-01",
+    "tempo": "2ª Semana do Natal",
+    "memoria": "Santa Maria, Mãe de Deus — Solenidade",
+    "cor": "Branco",
+    "titulo": "Maria guardava tudo em seu coração",
+    "frase": "A Mãe de Deus nos ensina a guardar no coração o que Deus faz por nós.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "Números 6,22-27"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 66(67),2-3.5.6.8 (R. 2a)"
+      },
+      {
+        "rotulo": "Segunda leitura",
+        "ref": "Gálatas 4,4-7"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "Lucas 2,16-21"
+      }
+    ],
+    "evangelho": {
+      "ref": "Lc 2,16-21",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São Lucas",
+      "texto": "Naquele tempo, os pastores foram às pressas a Belém e encontraram Maria e José e o recém-nascido deitado na manjedoura. Tendo-o visto, contaram o que lhes tinha sido dito sobre aquele menino. E todos os que ouviram os pastores ficaram maravilhados com aquilo que contavam.\n\nMaria, por sua vez, guardava todos estes fatos e meditava sobre eles em seu coração. Os pastores voltaram, glorificando e louvando a Deus por tudo o que tinham ouvido e visto, conforme lhes tinha sido dito.\n\nQuando se completaram os oito dias para a circuncisão do menino, deram-lhe o nome de Jesus, como foi chamado pelo anjo antes de ser concebido."
+    },
+    "reflexao": [
+      "Neste primeiro dia do ano a Igreja celebra a Solenidade de Santa Maria, Mãe de Deus. A primeira leitura traz a bênção que o Senhor mandou Aarão e seus filhos darem ao povo, «O Senhor te abençoe e te guarde», e que termina com o pedido «e te dê a paz» (Nm 6,23-26). A mesma liturgia celebra o Dia Mundial da Paz, que Paulo VI convidou todos os homens de boa vontade a celebrar a partir de 1º de janeiro de 1968.",
+      "A bênção diz que os sacerdotes invocarão o nome do Senhor sobre os filhos de Israel e que ele os abençoará (Nm 6,27). O Evangelho conta que o nome do Menino foi dado no oitavo dia, como o anjo havia dito antes de ele ser concebido (Lc 2,21), e o nome Jesus quer dizer «Deus salva».",
+      "Na segunda leitura, Paulo escreve que Deus enviou o seu Filho, nascido de uma mulher, sem dizer o nome dela (Gl 4,4). O Catecismo lembra que o Concílio de Éfeso proclamou, em 431, que Maria se tornou, com toda a verdade, Mãe de Deus, por ter concebido humanamente o Filho de Deus em seu seio (CIC 466). Maria é Mãe de Deus porque aquele que ela concebeu como homem, por obra do Espírito Santo, é o Filho eterno do Pai.",
+      "O homem marcado pelo pecado vivia sujeito à Lei, e Deus enviou o Filho para resgatar os que estavam sujeitos à Lei e para que todos recebêssemos a filiação adotiva (Gl 4,4-5). O Espírito do Filho, enviado aos nossos corações, clama «Abá», que quer dizer «Pai» (Gl 4,6). Quem recebe esse Espírito deixa de ser escravo e torna-se filho, e sendo filho é também herdeiro por graça de Deus (Gl 4,7).",
+      "Maria, no Evangelho, «guardava todos estes fatos e meditava sobre eles em seu coração» (Lc 2,19), e a bênção que abre o ano pede que o Senhor nos guarde (Nm 6,24). A Mãe de Deus nos ensina a guardar o que Deus faz por nós e a meditar sobre isso.",
+      "Agora, resta perguntar: sobre quem eu peço a bênção do Senhor neste primeiro dia do ano, e quem eu deixo de fora? E o que eu guardo no coração, como Maria, do que Deus fez por mim?",
+      "Hoje, posso rezar sobre cada pessoa da minha casa a bênção de Aarão, «O Senhor te abençoe e te guarde». Posso também rezar o Veni Creator, que a Igreja canta neste dia para pedir a assistência de Deus durante todo o ano que começa."
+    ],
+    "oracao": [
+      "Senhor, Tu me abençoas e me guardas. Faze brilhar sobre mim a tua face e dá-me a tua paz em todos os dias deste ano.",
+      "Santa Maria, Mãe de Deus, reza por mim e pela minha casa. Ensina-me a guardar no coração o que o Senhor faz por nós.",
+      "Espírito Santo, Tu clamas em nós «Abá, Pai». Ensina-me a viver este ano como filho e herdeiro de Deus."
+    ],
+    "minutos": 3,
+    "imagem": "assets/2027-01-01.jpg"
+  },
+  {
+    "data": "2027-01-02",
+    "tempo": "Tempo do Natal antes da Epifania",
+    "memoria": "Santos Basílio Magno e Gregório Nazianzeno, bispos e doutores da Igreja — Memória",
+    "cor": "Branco",
+    "titulo": "Eis a voz que grita no deserto",
+    "frase": "Perguntado sobre quem era, o Batista respondeu falando de Cristo.",
+    "leituras": [
+      {
+        "rotulo": "Primeira leitura",
+        "ref": "1 João 2,22-28"
+      },
+      {
+        "rotulo": "Salmo responsorial",
+        "ref": "Salmo 97(98),1.2-3ab.3cd-4 (R. 3a)"
+      },
+      {
+        "rotulo": "Evangelho",
+        "ref": "João 1,19-28"
+      }
+    ],
+    "evangelho": {
+      "ref": "Jo 1,19-28",
+      "titulo": "Evangelho de Nosso Senhor Jesus Cristo segundo São João",
+      "texto": "Este foi o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: “Quem és tu?” João confessou e não negou. Confessou: “Eu não sou o Messias”. Eles perguntaram: “Quem és, então? És tu Elias?” João respondeu: “Não sou”. Eles perguntaram: “És o Profeta?” Ele respondeu: “Não”. Perguntaram então: “Quem és, afinal? Temos que levar uma resposta para aqueles que nos enviaram. O que dizes de ti mesmo?” João declarou: “Eu sou a voz que grita no deserto: ‘Aplainai o caminho do Senhor’”, conforme disse o profeta Isaías.\n\nOra, os que tinham sido enviados pertenciam aos fariseus e perguntaram: “Por que então andas batizando, se não és o Messias, nem Elias, nem o Profeta?” João respondeu: “Eu batizo com água; mas no meio de vós está aquele que vós não conheceis, e que vem depois de mim. Eu não mereço desamarrar a correia de suas sandálias”. Isso aconteceu em Betânia, além do Jordão, onde João estava batizando."
+    },
+    "reflexao": [
+      "A primeira leitura e o Evangelho giram em torno do par de verbos «negar» e «confessar». João escreve que mentiroso é quem nega que Jesus é o Cristo e que quem confessa o Filho possui também o Pai (1Jo 2,22-23). No Evangelho, os enviados de Jerusalém perguntam ao Batista «Quem és tu?», e o texto diz que ele «confessou e não negou» (Jo 1,19-20). O Evangelho traduz por «Messias» a mesma palavra grega que a carta traduz por «Cristo».",
+      "O Batista começa recusando o título de Messias (Jo 1,20), e quando insistem diz que é «a voz que grita no deserto» (Jo 1,23) e aponta para outro ao dizer «no meio de vós está aquele que vós não conheceis» (Jo 1,26). O homem marcado pelo pecado costuma responder a essa pergunta falando de si mesmo, e João responde falando de Cristo.",
+      "Basílio e Gregório, que a Igreja celebra hoje, também confessaram o Filho e o Espírito Santo. Bento XVI contou, na audiência geral de 4 de julho de 2007, que Basílio, bispo de Cesareia da Capadócia desde 370, defendeu que o Espírito Santo é Deus e deve ser glorificado juntamente com o Pai e o Filho. Francisco o chamou, na audiência geral de 16 de outubro de 2024, de principal artífice da fórmula do Concílio de Constantinopla, que em 381 definiu essa divindade.",
+      "O Catecismo registra que o segundo concílio ecumênico, reunido em Constantinopla em 381, confessou a fé apostólica no Espírito Santo (CIC 245), e o Credo que rezamos ainda diz que ele «com o Pai e o Filho é adorado e glorificado». Gregório de Nazianzo estreitou amizade com Basílio em Cesareia da Capadócia, onde estudava, e a Igreja ortodoxa o chama «o Teólogo». Bento XVI explicou, na audiência geral de 8 de agosto de 2007, que para Gregório a teologia deriva de uma vida de oração e de santidade.",
+      "João pede aos fiéis que o que ouviram desde o princípio permaneça neles, e então permanecerão no Filho e no Pai (1Jo 2,24). A palavra que Basílio e Gregório confessaram chegou até nós no Credo.",
+      "Agora, resta perguntar: quando alguém me pergunta em quem eu creio, eu confesso Jesus Cristo ou mudo de assunto? E a que amigo eu devo agradecer por me ajudar a crer?",
+      "Hoje, posso rezar o Credo devagar, de pé, confessando o Filho com as palavras da Igreja. Posso também escrever a um amigo antigo e dizer-lhe o que a amizade dele significa para mim."
+    ],
+    "oracao": [
+      "Senhor Jesus, Tu és o Cristo, o Filho do Deus vivo. Dá-me confessar o teu nome diante de todos, sem medo.",
+      "Pai, quem confessa o Filho Te possui também. Faze permanecer em mim o que ouvi desde o princípio.",
+      "Santos Basílio e Gregório, que confessastes o Filho e o Espírito Santo, rogai por nós. Alcançai-me a graça de ser fiel ao Credo e aos meus amigos."
+    ],
+    "minutos": 4,
+    "imagem": "assets/2027-01-02.jpg"
   }
 ];
 
