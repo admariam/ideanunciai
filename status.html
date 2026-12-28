@@ -133,7 +133,7 @@ class Component extends DCLogic {
   nomePagina(p) {
     p = (p || '/').replace(/\/+$/, '') || '/';
     if (p === '/' || p === '/index.html' || p === '/index') return 'Início';
-    const fixo = { '/todas.html': 'Todas as reflexões', '/reflexao.html': 'Reflexão (link antigo)', '/meditacoes.html': 'Meditações — semanas', '/meditacoes-apresentacao.html': 'Meditações — apresentação', '/status.html': 'Status', '/artigos.html': 'Artigos', '/santos.html': 'Santo do dia · lista' };
+    const fixo = { '/todas.html': 'Todas as reflexões', '/reflexao.html': 'Reflexão (link antigo)', '/meditacoes.html': 'Meditações — semanas', '/meditacoes-apresentacao.html': 'Meditações — apresentação', '/status.html': 'Status', '/artigos.html': 'Artigos', '/terco.html': 'Reze o Terço', '/santos.html': 'Santo do dia · lista' };
     if (fixo[p] || fixo[p + '.html']) return fixo[p] || fixo[p + '.html'];
     let m = p.match(/^\/artigos\/([^\/]+?)(\.html)?$/);
     if (m) { const t = m[1].replace(/-/g, ' '); return 'Artigo · ' + t.charAt(0).toUpperCase() + t.slice(1); }

@@ -3,7 +3,7 @@
 Uso: python3 ferramentas/gerar_sitemap.py [raiz_do_site]
 
 Entram no sitemap:
-- as páginas fixas que devem ser indexadas (início, todas as reflexões, artigos);
+- as páginas fixas que devem ser indexadas (início, todas as reflexões, terço, artigos);
 - as páginas das reflexões (AAAA-MM-DD.html) com data até hoje, no horário de Brasília;
 - as páginas dos santos (santos/fontes/santos.json) com data até hoje;
 - os artigos de artigos/fontes/*.md com data até hoje.
@@ -24,7 +24,7 @@ HOJE = datetime.datetime.now(ZoneInfo("America/Sao_Paulo")).date()
 
 urls = []  # (endereço, última modificação ou None)
 
-for pagina in ("", "todas.html", "artigos.html"):
+for pagina in ("", "todas.html", "terco.html", "artigos.html"):
     urls.append((f"{SITE}/{pagina}", HOJE.isoformat()))
 
 for nome in sorted(os.listdir(RAIZ)):

@@ -32,6 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="reflexoes.js"></script>
 <script src="santos.js"></script>
+<script src="terco.js"></script>
 <style>*{box-sizing:border-box}body{margin:0;background:#ffffff}a{color:#8a2f2a;text-decoration:none}a:hover{color:#6b221e}::selection{background:#dbe3f0}</style>
 </helmet>
 <div style="min-height:100vh;background:#ffffff;color:#1b2436;font-family:'EB Garamond',Georgia,serif;display:flex;flex-direction:column">
@@ -51,7 +52,7 @@
       <nav style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;letter-spacing:0.06em">
         <a href="{{ pagInicio }}" style="color:#fff;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap;background:#23325a">Início</a>
         <a href="{{ pagReflexao }}" style="color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Evangelho do dia</a>
-        <a href="/santos.html" style="color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Santo do dia</a>
+        <a href="/terco.html" style="color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Reze o Terço</a>
         <a href="/artigos.html" style="color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Artigos</a>
       </nav>
     </div>
@@ -72,6 +73,20 @@
   </a>
 
   <main style="flex:1;max-width:1120px;width:100%;margin:0 auto;padding:40px 20px 56px;display:flex;flex-direction:column;gap:18px">
+    <sc-if value="{{ temTerco }}" hint-placeholder-val="{{ false }}">
+      <a href="/terco.html" style="display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center;justify-content:space-between;padding:26px 28px;margin-bottom:22px;background:#f3f6fb;border-radius:18px;color:#1b2436" style-hover="color:#1b2436;background:#e9eef7">
+        <span style="display:flex;flex-direction:column;gap:6px;flex:1 1 240px">
+          <span style="font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;letter-spacing:0.08em;color:#8a2f2a">Terço do dia · {{ terco.dia }}</span>
+          <span style="font-size:30px;font-weight:500;line-height:1.1">{{ terco.nome }}</span>
+          <span style="align-self:flex-start;margin-top:10px;background:#14213d;color:#fff;font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;padding:11px 20px;border-radius:999px">Rezar agora →</span>
+        </span>
+        <span style="display:flex;flex-direction:column;gap:5px;flex:1 1 320px;font-size:18px;line-height:1.35">
+          <sc-for list="{{ terco.misterios }}" as="m" hint-placeholder-count="5">
+            <span style="display:flex;gap:10px"><span style="color:#8a2f2a;flex-shrink:0;width:1.3em">{{ m.n }}</span><span>{{ m.t }}</span></span>
+          </sc-for>
+        </span>
+      </a>
+    </sc-if>
     <sc-if value="{{ temSantos }}" hint-placeholder-val="{{ false }}">
       <h2 style="margin:0;font-weight:500;font-size:26px">Santo do dia</h2>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:22px">
@@ -119,7 +134,7 @@
         <a href="{{ pagInicio }}" style="color:#a7b0c4" style-hover="color:#fff">Início</a>
         <a href="{{ pagReflexao }}" style="color:#a7b0c4" style-hover="color:#fff">Evangelho do dia</a>
         <a href="{{ pagTodas }}" style="color:#a7b0c4" style-hover="color:#fff">Todas as reflexões</a>
-        <a href="/santos.html" style="color:#a7b0c4" style-hover="color:#fff">Santo do dia</a>
+        <a href="/terco.html" style="color:#a7b0c4" style-hover="color:#fff">Reze o Terço</a>
         <a href="/artigos.html" style="color:#a7b0c4" style-hover="color:#fff">Artigos</a>
       </div>
     </div>
@@ -131,18 +146,23 @@
 class Component extends DCLogic {
   state = { ok: !!window.IA };
   componentDidMount() {
-    if (!window.IA || !window.SANTOS) this.t = setInterval(() => { if (window.IA && window.SANTOS) clearInterval(this.t); if (window.IA && (!this.state.ok || window.SANTOS)) this.setState({ ok: true }); }, 50);
+    const tudo = () => window.IA && window.SANTOS && window.TERCO;
+    if (!tudo()) this.t = setInterval(() => { if (tudo()) clearInterval(this.t); if (window.IA && (!this.state.ok || tudo())) this.setState({ ok: true }); }, 50);
   }
   componentWillUnmount() { clearInterval(this.t); }
   renderVals() {
-    if (!this.state.ok) return { r: { evangelho: {} }, outros: [], santos: [] };
+    if (!this.state.ok) return { r: { evangelho: {} }, outros: [], santos: [], terco: { misterios: [] } };
     const IA = window.IA, todos = IA.lista();
     const r = todos[0] ? IA.enfeitar(todos[0]) : { evangelho: {} };
     const outros = todos.slice(1, 4).map(IA.enfeitar);
-    // O quadro "Santo do dia" aparece a partir de 1º de janeiro de 2027, nos dias que têm santo.
+    // Quadro "Santo do dia" retirado por enquanto (28/12/2026). Para voltar, troque para true.
+    const COM_SANTO = false;
     const h = IA.hoje();
-    const santos = h < '2027-01-01' ? [] : (window.SANTOS || []).filter(s => s.data === h).map(s => Object.assign({}, s, { href: '/santos/' + s.slug + '.html', bg: "url('/assets/santos/" + s.slug + ".jpg')" }));
+    const santos = !COM_SANTO || h < '2027-01-01' ? [] : (window.SANTOS || []).filter(s => s.data === h).map(s => Object.assign({}, s, { href: '/santos/' + s.slug + '.html', bg: "url('/assets/santos/" + s.slug + ".jpg')" }));
+    const T = window.TERCO, td = T && T.dias[new Date(h + 'T12:00:00').getDay()];
+    const terco = td ? { dia: td.longo, nome: T.tercos[td.terco].nome, misterios: T.tercos[td.terco].misterios.map((t, i) => ({ n: (i + 1) + 'º', t })) } : { misterios: [] };
     return {
+      terco, temTerco: !!td,
       // mesma cor litúrgica da página da reflexão (reflexao.html)
       corDot: ({Verde:'oklch(0.55 0.1 145)',Branco:'#ffffff',Vermelho:'oklch(0.55 0.17 25)',Roxo:'oklch(0.45 0.13 305)',Rosa:'oklch(0.75 0.1 0)',Preto:'#000000'})[r.cor || 'Verde'] || 'oklch(0.55 0.1 145)',
       corNome: 'Cor litúrgica: ' + (r.cor || 'Verde'),
