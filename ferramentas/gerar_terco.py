@@ -17,11 +17,11 @@ import sys
 
 RAIZ = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://ideanunciai.com.br"
-VATICANO = "https://www.vatican.va/special/rosary/documents/"
 e = html.escape
 S3 = "font-family:'Source Sans 3',sans-serif"
 
-# (mistério, versículo, referência do versículo, passagem inteira)
+# (mistério, versículo, referência do versículo, passagem inteira); a passagem inteira e a página do
+# Vaticano ficam só aqui, como registro da fonte: não aparecem no site
 TERCOS = {
     "gozosos": ("Mistérios Gozosos", "Mistério Gozoso", "misteri_gaudiosi_po.html", [
         ("Anunciação a Maria", "No sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré.", "Lc 1,26", "Lc 1,26-27"),
@@ -61,11 +61,9 @@ QUANDO = {"gozosos": "Segunda-feira e sábado", "luminosos": "Quinta-feira", "do
 ORDINAL = ["Primeiro", "Segundo", "Terceiro", "Quarto", "Quinto"]
 
 SINAL = "Pelo sinal da Santa Cruz, (†) livrai-nos, Deus, nosso Senhor, (†) dos nossos inimigos! (†)\nEm nome do Pai, e do Filho e do Espírito Santo. Amém."
-OFERECIMENTO = ["Divino Jesus, eu vos ofereço este terço que vou rezar, contemplando os mistérios de nossa Redenção. "
-                "Concedei-me, pela intercessão de Maria, vossa Mãe Santíssima, a quem me dirijo, as graças necessárias para bem rezá-lo "
-                "e para ganhar as indulgências desta santa devoção.",
-                "Ofereço particularmente pelas almas do purgatório, pelas intenções do Santo Padre, o Papa Leão XIV, "
-                "pela santificação do santo clero, pelas vocações e por toda a nação brasileira. Amém."]
+OFERECIMENTO = ["Divino Jesus, eu vos ofereço este terço, que vou rezar, contemplando os mistérios de nossa redenção. "
+                "Concedei-me, pela intercessão de Maria, vossa Mãe Santíssima, a quem me dirijo, as virtudes que me são necessárias "
+                "para bem rezá-lo e a graça de ganhar as indulgências anexas a esta santa devoção."]
 SALVE = ["Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve!",
          "A vós bradamos, os degredados filhos de Eva; a vós suspiramos, gemendo e chorando neste vale de lágrimas.",
          "Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei; e depois deste desterro mostrai-nos Jesus, bendito fruto do vosso ventre,",
@@ -99,16 +97,15 @@ def rezar(*itens):
 
 
 def misterios(chave):
-    nome, singular, fonte, lista = TERCOS[chave]
+    nome, singular, _, lista = TERCOS[chave]
     partes = [f'<section class="terco" id="t-{chave}" data-terco="{chave}">',
               f'<div class="cab"><span class="quando">{QUANDO[chave]}</span><h2>{nome}</h2></div>']
     for i, (titulo, texto, ref, passagem) in enumerate(lista):
-        leia = "" if passagem == ref else f' · leia {e(passagem)}'
         partes.append(f'<div class="bloco" data-rotulo="{i + 1}º mistério"><div class="kicker" data-voz="{ORDINAL[i]} {singular}.">{i + 1}º {singular}</div>'
                       f'<h3 data-voz="{e(titulo)}.">{e(titulo)}</h3>'
-                      f'<blockquote><span data-voz="{e(texto)}">“{e(texto)}”</span><cite>{e(ref)}{leia}</cite></blockquote>'
+                      f'<blockquote><span data-voz="{e(texto)}">“{e(texto)}”</span><cite>{e(ref)}</cite></blockquote>'
                       + rezar(("pai", 1, "Pai-nosso."), ("ave", 10, "10 Ave-Marias."), ("gloria", 1, "Glória ao Pai."), ("jesus", 1, "Ó meu Jesus.")) + "</div>")
-    partes.append(f'<p class="fonte">Mistérios e passagens: <a href="{VATICANO}{fonte}" target="_blank" rel="noopener">site do Vaticano</a></p></section>')
+    partes.append('</section>')
     return "\n".join(partes)
 
 
@@ -136,7 +133,6 @@ CSS = """
 .reza cite{display:block;margin-top:4px;font-family:'Source Sans 3',sans-serif;font-style:normal;font-size:13px;color:#5a6478}
 .abrev{margin:0;display:flex;flex-direction:column;gap:3px;font-size:19px;line-height:1.45;font-style:italic;font-weight:600;color:#14213d}
 .abrev .agora{color:#8a2f2a}
-.fonte{margin:0;font-family:'Source Sans 3',sans-serif;font-size:13px;color:#5a6478}
 @media (max-width:640px){.dias{grid-template-columns:repeat(4,1fr)}}
 """
 
