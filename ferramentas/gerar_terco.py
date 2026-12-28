@@ -58,6 +58,18 @@ DIAS = [("Domingo", "domingo", "gloriosos"), ("Segunda", "segunda", "gozosos"), 
         ("Sábado", "sabado", "gozosos")]
 QUANDO = {"gozosos": "Segunda-feira e sábado", "luminosos": "Quinta-feira", "dolorosos": "Terça-feira e sexta-feira",
           "gloriosos": "Quarta-feira e domingo"}
+# Texto do quadro "Terço do dia" da página inicial
+CONTEMPLA = {
+    "gozosos": "Hoje contemplamos a alegria de Maria, que acolheu o anúncio do anjo e trouxe ao mundo o Filho de Deus. Com ela visitamos a casa de Isabel, chegamos a Belém e seguimos Jesus até o Templo, onde Maria e José o reencontram depois de três dias.",
+    "luminosos": "Hoje contemplamos a vida pública de Jesus, que o Pai apresenta como seu Filho no batismo do Jordão. Ele anuncia o Reino, mostra a sua glória em Caná e no monte da Transfiguração e, na última ceia, nos deixa a Eucaristia para permanecer conosco.",
+    "dolorosos": "Hoje contemplamos a Paixão do Senhor, que no Horto aceitou a vontade do Pai e por nós suportou os açoites e a coroa de espinhos. Acompanhamos Jesus no caminho do Calvário e ficamos com Maria ao pé da cruz, onde Ele entrega a vida para nos salvar.",
+    "gloriosos": "Hoje contemplamos a vitória de Jesus, que ressuscitou e subiu ao Céu, de onde enviou o Espírito Santo à sua Igreja. Em Maria, elevada ao Céu em corpo e alma e coroada Rainha, vemos a glória que Deus prepara para os que lhe são fiéis.",
+}
+# Pintura do quadro: assets/terco/<terço>.jpg (800x960); a legenda descreve a imagem para quem não a vê.
+# Domínio público: Batismo (Juan Sánchez Cotán), Agonia no Horto (David Teniers, o Velho)
+# e Aparição de Cristo a Maria Madalena (Alexander Ivanov); reproduções do Wikimedia Commons, via github.com/aldrinzigmundv/mariam
+LEGENDA = {"gozosos": "O anjo Gabriel anuncia a Maria", "luminosos": "O Batismo de Jesus, de Juan Sánchez Cotán",
+           "dolorosos": "Jesus em oração no Horto, de David Teniers", "gloriosos": "Jesus ressuscitado, de Alexander Ivanov"}
 ORDINAL = ["Primeiro", "Segundo", "Terceiro", "Quarto", "Quinto"]
 
 SINAL = "Pelo sinal da Santa Cruz, (†) livrai-nos, Deus, nosso Senhor, (†) dos nossos inimigos! (†)\nEm nome do Pai, e do Filho e do Espírito Santo. Amém."
@@ -262,7 +274,7 @@ def pagina():
 
 LONGOS = ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"]
 resumo = {"dias": [{"id": i, "longo": LONGOS[k], "terco": t} for k, (_, i, t) in enumerate(DIAS)],
-          "tercos": {k: {"nome": v[0], "misterios": [m[0] for m in v[3]]} for k, v in TERCOS.items()}}
+          "tercos": {k: {"nome": v[0], "texto": CONTEMPLA[k], "legenda": LEGENDA[k]} for k, v in TERCOS.items()}}
 open(os.path.join(RAIZ, "terco.html"), "w", encoding="utf-8").write(pagina())
 open(os.path.join(RAIZ, "terco.js"), "w", encoding="utf-8").write(
     "// Gerado por ferramentas/gerar_terco.py. Não edite à mão.\nwindow.TERCO = " + json.dumps(resumo, ensure_ascii=False, indent=1) + ";\n")

@@ -40,43 +40,23 @@ window.TERCO = {
  "tercos": {
   "gozosos": {
    "nome": "Mistérios Gozosos",
-   "misterios": [
-    "Anunciação a Maria",
-    "Visitação de Nossa Senhora a sua prima Isabel",
-    "Nascimento de Jesus",
-    "Apresentação do Menino Jesus no Templo",
-    "Perda e encontro do Menino Jesus no Templo"
-   ]
+   "texto": "Hoje contemplamos a alegria de Maria, que acolheu o anúncio do anjo e trouxe ao mundo o Filho de Deus. Com ela visitamos a casa de Isabel, chegamos a Belém e seguimos Jesus até o Templo, onde Maria e José o reencontram depois de três dias.",
+   "legenda": "O anjo Gabriel anuncia a Maria"
   },
   "luminosos": {
    "nome": "Mistérios Luminosos",
-   "misterios": [
-    "Batismo de Jesus no rio Jordão",
-    "Autorrevelação de Jesus nas Bodas de Caná",
-    "Anúncio do Reino de Deus",
-    "Transfiguração de Jesus",
-    "Instituição da Eucaristia"
-   ]
+   "texto": "Hoje contemplamos a vida pública de Jesus, que o Pai apresenta como seu Filho no batismo do Jordão. Ele anuncia o Reino, mostra a sua glória em Caná e no monte da Transfiguração e, na última ceia, nos deixa a Eucaristia para permanecer conosco.",
+   "legenda": "O Batismo de Jesus, de Juan Sánchez Cotán"
   },
   "dolorosos": {
    "nome": "Mistérios Dolorosos",
-   "misterios": [
-    "Agonia de Jesus no Horto",
-    "Flagelação de Jesus",
-    "Coroação de Espinhos",
-    "Jesus carregando a cruz no caminho do Calvário",
-    "Crucifixão e morte de Jesus"
-   ]
+   "texto": "Hoje contemplamos a Paixão do Senhor, que no Horto aceitou a vontade do Pai e por nós suportou os açoites e a coroa de espinhos. Acompanhamos Jesus no caminho do Calvário e ficamos com Maria ao pé da cruz, onde Ele entrega a vida para nos salvar.",
+   "legenda": "Jesus em oração no Horto, de David Teniers"
   },
   "gloriosos": {
    "nome": "Mistérios Gloriosos",
-   "misterios": [
-    "Ressurreição de Jesus",
-    "Ascensão de Jesus ao Céu",
-    "Vinda do Espírito Santo sobre os Apóstolos",
-    "Assunção de Maria",
-    "Coroação de Maria no Céu"
-   ]
+   "texto": "Hoje contemplamos a vitória de Jesus, que ressuscitou e subiu ao Céu, de onde enviou o Espírito Santo à sua Igreja. Em Maria, elevada ao Céu em corpo e alma e coroada Rainha, vemos a glória que Deus prepara para os que lhe são fiéis.",
+   "legenda": "Jesus ressuscitado, de Alexander Ivanov"
   }
  }
 };

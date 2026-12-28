@@ -32,7 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="reflexoes.js"></script>
 <script src="santos.js"></script>
-<script src="terco.js"></script>
+<script src="terco.js?v=2"></script>
 <style>*{box-sizing:border-box}body{margin:0;background:#ffffff}a{color:#8a2f2a;text-decoration:none}a:hover{color:#6b221e}::selection{background:#dbe3f0}</style>
 </helmet>
 <div style="min-height:100vh;background:#ffffff;color:#1b2436;font-family:'EB Garamond',Georgia,serif;display:flex;flex-direction:column">
@@ -74,16 +74,16 @@
 
   <main style="flex:1;max-width:1120px;width:100%;margin:0 auto;padding:40px 20px 56px;display:flex;flex-direction:column;gap:18px">
     <sc-if value="{{ temTerco }}" hint-placeholder-val="{{ false }}">
-      <a href="/terco.html" style="display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center;justify-content:space-between;padding:26px 28px;margin-bottom:22px;background:#f3f6fb;border-radius:18px;color:#1b2436" style-hover="color:#1b2436;background:#e9eef7">
-        <span style="display:flex;flex-direction:column;gap:6px;flex:1 1 240px">
-          <span style="font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;letter-spacing:0.08em;color:#8a2f2a">Terço do dia · {{ terco.dia }}</span>
-          <span style="font-size:30px;font-weight:500;line-height:1.1">{{ terco.nome }}</span>
-          <span style="align-self:flex-start;margin-top:10px;background:#14213d;color:#fff;font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;padding:11px 20px;border-radius:999px">Rezar agora →</span>
+      <a href="/terco.html" style="display:flex;flex-wrap:wrap;align-items:center;gap:28px clamp(28px,5vw,64px);padding:clamp(24px,4vw,44px);margin-bottom:26px;background:radial-gradient(120% 140% at 0% 50%,#23325a 0%,#14213d 55%,#0e1830 100%);border-radius:22px;color:#f3efe8;overflow:hidden" style-hover="color:#f3efe8;box-shadow:0 14px 34px rgba(20,33,61,0.28)">
+        <span style="flex:0 1 300px;margin:0 auto;display:block;width:100%;padding:7px;border:1.5px solid #d9b36a;border-radius:999px 999px 14px 14px">
+          <span role="img" aria-label="{{ terco.legenda }}" style="display:block;aspect-ratio:5/6;border-radius:999px 999px 8px 8px;background-color:#23325a;background-image:{{ terco.bg }};background-size:cover;background-position:center"></span>
         </span>
-        <span style="display:flex;flex-direction:column;gap:5px;flex:1 1 320px;font-size:18px;line-height:1.35">
-          <sc-for list="{{ terco.misterios }}" as="m" hint-placeholder-count="5">
-            <span style="display:flex;gap:10px"><span style="color:#8a2f2a;flex-shrink:0;width:1.3em">{{ m.n }}</span><span>{{ m.t }}</span></span>
-          </sc-for>
+        <span style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:12px">
+          <span style="font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.06em;color:#d9b36a">Terço do dia · {{ terco.dia }}</span>
+          <span style="font-size:clamp(34px,5vw,50px);font-weight:500;line-height:1.02;letter-spacing:-0.01em">{{ terco.nome }}</span>
+          <svg width="320" height="34" viewBox="0 0 320 34" aria-hidden="true" style="max-width:100%;height:auto;margin-left:-10px"><path d="M10.0 12.0 L13.0 12.6 L16.0 13.1 L19.0 13.6 L22.0 14.2 L25.0 14.7 L28.0 15.2 L31.0 15.6 L34.0 16.1 L37.0 16.6 L40.0 17.0 L43.0 17.5 L46.0 17.9 L49.0 18.3 L52.0 18.7 L55.0 19.1 L58.0 19.5 L61.0 19.9 L64.0 20.3 L67.0 20.6 L70.0 21.0 L73.0 21.3 L76.0 21.6 L79.0 21.9 L82.0 22.2 L85.0 22.5 L88.0 22.8 L91.0 23.0 L94.0 23.3 L97.0 23.5 L100.0 23.8 L103.0 24.0 L106.0 24.2 L109.0 24.4 L112.0 24.6 L115.0 24.7 L118.0 24.9 L121.0 25.1 L124.0 25.2 L127.0 25.3 L130.0 25.4 L133.0 25.5 L136.0 25.6 L139.0 25.7 L142.0 25.8 L145.0 25.9 L148.0 25.9 L151.0 25.9 L154.0 26.0 L157.0 26.0 L160.0 26.0 L163.0 26.0 L166.0 26.0 L169.0 25.9 L172.0 25.9 L175.0 25.9 L178.0 25.8 L181.0 25.7 L184.0 25.6 L187.0 25.5 L190.0 25.4 L193.0 25.3 L196.0 25.2 L199.0 25.1 L202.0 24.9 L205.0 24.7 L208.0 24.6 L211.0 24.4 L214.0 24.2 L217.0 24.0 L220.0 23.8 L223.0 23.5 L226.0 23.3 L229.0 23.0 L232.0 22.8 L235.0 22.5 L238.0 22.2 L241.0 21.9 L244.0 21.6 L247.0 21.3 L250.0 21.0 L253.0 20.6 L256.0 20.3 L259.0 19.9 L262.0 19.5 L265.0 19.1 L268.0 18.7 L271.0 18.3 L274.0 17.9 L277.0 17.5 L280.0 17.0 L283.0 16.6 L286.0 16.1 L289.0 15.6 L292.0 15.2 L295.0 14.7 L298.0 14.2 L301.0 13.6 L304.0 13.1 L307.0 12.6 L310.0 12.0" fill="none" stroke="#d9b36a" stroke-width="1" opacity="0.55"></path><circle cx="33.1" cy="16.0" r="6" fill="#14213d" stroke="#d9b36a" stroke-width="2"></circle><circle cx="56.2" cy="19.3" r="4.2" fill="#d9b36a"></circle><circle cx="79.2" cy="21.9" r="4.2" fill="#d9b36a"></circle><circle cx="102.3" cy="23.9" r="4.2" fill="#d9b36a"></circle><circle cx="125.4" cy="25.3" r="4.2" fill="#d9b36a"></circle><circle cx="148.5" cy="25.9" r="4.2" fill="#d9b36a"></circle><circle cx="171.5" cy="25.9" r="4.2" fill="#d9b36a"></circle><circle cx="194.6" cy="25.3" r="4.2" fill="#d9b36a"></circle><circle cx="217.7" cy="23.9" r="4.2" fill="#d9b36a"></circle><circle cx="240.8" cy="21.9" r="4.2" fill="#d9b36a"></circle><circle cx="263.8" cy="19.3" r="4.2" fill="#d9b36a"></circle><circle cx="286.9" cy="16.0" r="6" fill="#14213d" stroke="#d9b36a" stroke-width="2"></circle></svg>
+          <span style="font-size:20px;line-height:1.5;color:#dfe4ee;max-width:560px;text-wrap:pretty">{{ terco.texto }}</span>
+          <span style="margin-top:10px;background:#d9b36a;color:#14213d;font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;padding:13px 24px;border-radius:999px">Rezar agora →</span>
         </span>
       </a>
     </sc-if>
@@ -151,7 +151,7 @@ class Component extends DCLogic {
   }
   componentWillUnmount() { clearInterval(this.t); }
   renderVals() {
-    if (!this.state.ok) return { r: { evangelho: {} }, outros: [], santos: [], terco: { misterios: [] } };
+    if (!this.state.ok) return { r: { evangelho: {} }, outros: [], santos: [], terco: {} };
     const IA = window.IA, todos = IA.lista();
     const r = todos[0] ? IA.enfeitar(todos[0]) : { evangelho: {} };
     const outros = todos.slice(1, 4).map(IA.enfeitar);
@@ -160,7 +160,7 @@ class Component extends DCLogic {
     const h = IA.hoje();
     const santos = !COM_SANTO || h < '2027-01-01' ? [] : (window.SANTOS || []).filter(s => s.data === h).map(s => Object.assign({}, s, { href: '/santos/' + s.slug + '.html', bg: "url('/assets/santos/" + s.slug + ".jpg')" }));
     const T = window.TERCO, td = T && T.dias[new Date(h + 'T12:00:00').getDay()];
-    const terco = td ? { dia: td.longo, nome: T.tercos[td.terco].nome, misterios: T.tercos[td.terco].misterios.map((t, i) => ({ n: (i + 1) + 'º', t })) } : { misterios: [] };
+    const terco = td ? { dia: td.longo, nome: T.tercos[td.terco].nome, texto: T.tercos[td.terco].texto, legenda: T.tercos[td.terco].legenda, bg: "url('/assets/terco/" + td.terco + ".jpg')" } : {};
     return {
       terco, temTerco: !!td,
       // mesma cor litúrgica da página da reflexão (reflexao.html)
