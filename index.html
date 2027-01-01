@@ -52,6 +52,7 @@
       <nav style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;letter-spacing:0.06em">
         <a href="{{ pagInicio }}" style="color:#fff;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap;background:#23325a">Início</a>
         <a href="{{ pagReflexao }}" style="color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Evangelho do dia</a>
+        <a href="/santos.html" style="color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Santo do dia</a>
         <a href="/terco.html" style="color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Reze o Terço</a>
         <a href="/artigos.html" style="color:#d3d9e6;padding:7px clamp(8px,2.2vw,14px);border-radius:999px;white-space:nowrap" style-hover="color:#fff;background:#23325a">Artigos</a>
       </nav>
@@ -134,6 +135,7 @@
         <a href="{{ pagInicio }}" style="color:#a7b0c4" style-hover="color:#fff">Início</a>
         <a href="{{ pagReflexao }}" style="color:#a7b0c4" style-hover="color:#fff">Evangelho do dia</a>
         <a href="{{ pagTodas }}" style="color:#a7b0c4" style-hover="color:#fff">Todas as reflexões</a>
+        <a href="/santos.html" style="color:#a7b0c4" style-hover="color:#fff">Santo do dia</a>
         <a href="/terco.html" style="color:#a7b0c4" style-hover="color:#fff">Reze o Terço</a>
         <a href="/artigos.html" style="color:#a7b0c4" style-hover="color:#fff">Artigos</a>
       </div>
@@ -155,10 +157,9 @@ class Component extends DCLogic {
     const IA = window.IA, todos = IA.lista();
     const r = todos[0] ? IA.enfeitar(todos[0]) : { evangelho: {} };
     const outros = todos.slice(1, 4).map(IA.enfeitar);
-    // Quadro "Santo do dia" retirado por enquanto (28/12/2026). Para voltar, troque para true.
-    const COM_SANTO = false;
+    // O quadro "Santo do dia" aparece nos dias que têm santo em santos.js.
     const h = IA.hoje();
-    const santos = !COM_SANTO || h < '2027-01-01' ? [] : (window.SANTOS || []).filter(s => s.data === h).map(s => Object.assign({}, s, { href: '/santos/' + s.slug + '.html', bg: "url('/assets/santos/" + s.slug + ".jpg')" }));
+    const santos = (window.SANTOS || []).filter(s => s.data === h).map(s => Object.assign({}, s, { href: '/santos/' + s.slug + '.html', bg: "url('/assets/santos/" + s.slug + ".jpg')" }));
     const T = window.TERCO, td = T && T.dias[new Date(h + 'T12:00:00').getDay()];
     const terco = td ? { dia: td.longo, nome: T.tercos[td.terco].nome, texto: T.tercos[td.terco].texto, legenda: T.tercos[td.terco].legenda, bg: "url('/assets/terco/" + td.terco + ".jpg')" } : {};
     return {
