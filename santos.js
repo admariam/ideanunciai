@@ -19,21 +19,24 @@ window.SANTOS = [
   "slug": "sao-basilio-magno",
   "nome": "São Basílio Magno",
   "tipo": "Bispo e doutor da Igreja · Memória",
-  "frase": "O bispo de Cesareia que construiu uma cidade para os pobres."
+  "frase": "O bispo de Cesareia que construiu uma cidade para os pobres.",
+  "foco": "50% 8%"
  },
  {
   "data": "2027-01-02",
   "slug": "sao-gregorio-nazianzeno",
   "nome": "São Gregório Nazianzeno",
   "tipo": "Bispo e doutor da Igreja · Memória",
-  "frase": "O poeta que a Igreja chamou de Teólogo."
+  "frase": "O poeta que a Igreja chamou de Teólogo.",
+  "foco": "62% 30%"
  },
  {
   "data": "2027-01-03",
   "slug": "santos-reis-magos",
   "nome": "Santos Reis Magos",
   "tipo": "Epifania do Senhor · Solenidade",
-  "frase": "Vieram de longe para adorar um Menino."
+  "frase": "Vieram de longe para adorar um Menino.",
+  "foco": "60% 45%"
  },
  {
   "data": "2027-01-04",
@@ -47,20 +50,23 @@ window.SANTOS = [
   "slug": "sao-joao-neumann",
   "nome": "São João Neumann",
   "tipo": "Bispo",
-  "frase": "O missionário que deixou a sua terra para servir os imigrantes."
+  "frase": "O missionário que deixou a sua terra para servir os imigrantes.",
+  "foco": "center 42%"
  },
  {
   "data": "2027-01-06",
   "slug": "santo-andre-bessette",
   "nome": "Santo André Bessette",
   "tipo": "Religioso",
-  "frase": "O porteiro de Montreal que mandava os doentes rezarem a São José."
+  "frase": "O porteiro de Montreal que mandava os doentes rezarem a São José.",
+  "foco": "center 30%"
  },
  {
   "data": "2027-01-07",
   "slug": "sao-raimundo-de-penyafort",
   "nome": "São Raimundo de Penyafort",
   "tipo": "Presbítero · Memória facultativa",
-  "frase": "O mestre em leis que ensinou os padres a ouvir confissões."
+  "frase": "O mestre em leis que ensinou os padres a ouvir confissões.",
+  "foco": "50% 40%"
  }
 ];

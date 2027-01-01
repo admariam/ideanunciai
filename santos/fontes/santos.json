@@ -63,7 +63,8 @@
    "Ó glorioso São Basílio, cuja voz ressoou pela terra como um ensino dogmático, vós que explicastes a natureza dos seres e embelezastes os costumes dos homens, pedi a Deus pela salvação de nossas almas.",
    "Ó Basílio, difusor dos celestes mistérios e base inabalável da Igreja, confirmai-nos em nossos ensinamentos com aquela autoridade de vossa doutrina, para que, vencendo todas as dificuldades, alcancemos a graça de que precisamos e, salvos e amparados, possamos louvar a Deus, cantando vossas glórias na vida e na eternidade. Amém.",
    "São Basílio, rogai por nós."
-  ]
+  ],
+  "foco": "50% 8%"
  },
  {
   "slug": "sao-gregorio-nazianzeno",
@@ -84,7 +85,8 @@
   "oracao": [
    "A flauta pastoral dos teus ensinamentos teológicos venceu as trombetas ruidosas dos retóricos.<br>Tu perscrutaste as profundezas do Espírito, mas foi-te dada, por acréscimo, a beleza da expressão literária.",
    "Roga a Cristo nosso Deus, São Gregório, nosso Pai, que salve as nossas almas."
-  ]
+  ],
+  "foco": "62% 30%"
  },
  {
   "slug": "santos-reis-magos",
@@ -106,7 +108,8 @@
    "Ó amabilíssimos Santos Reis, Baltazar, Melquior e Gaspar! Fostes vós avisados pelos Anjos do Senhor sobre a vinda ao mundo de Jesus, o Salvador, e guiados até o presépio de Belém de Judá pela divina Estrela do Céu.",
    "Ó amáveis Santos Reis, fostes vós os primeiros a ter a ventura de adorar, amar e beijar a Jesus Menino, e oferecer-Lhe a vossa devoção e fé, incenso, ouro e mirra. Queremos, em nossa fraqueza, imitar-vos, seguindo a Estrela da Verdade. Não podemos oferecer-Lhe ouro, incenso e mirra, como fizestes, mas queremos oferecer-Lhe o nosso coração contrito e cheio de fé católica.",
    "Esperamos alcançar de vós a intercessão para receber de Deus a graça de que tanto necessitamos. Ó bondosos Santos Reis, ajudai-nos, amparai-nos, protegei-nos e iluminai-nos! Nosso Senhor Jesus Cristo, o Menino do Presépio, seja sempre adorado e seguido por todos. Amém."
-  ]
+  ],
+  "foco": "60% 45%"
  },
  {
   "slug": "santa-elizabeth-ann-seton",
@@ -149,7 +152,8 @@
    "Ó São João Neumann, o vosso ardente desejo de levar todas as almas a Cristo vos fez deixar a casa e a pátria. Ensinai-nos a viver dignamente no espírito do nosso Batismo, que nos torna filhos do único Pai do Céu e irmãos de Jesus Cristo, o primogênito da família de Deus.",
    "Alcançai-nos aquela dedicação completa ao serviço dos necessitados, dos fracos, dos aflitos e dos abandonados, que tanto marcou a vossa vida. Ajudai-nos a caminhar com perseverança nos caminhos difíceis e, às vezes, dolorosos do dever, fortalecidos pelo Corpo e Sangue do nosso Redentor e sob a proteção vigilante de Maria, nossa Mãe.",
    "Que a morte nos encontre ainda no caminho seguro para a casa do Pai, com a luz da fé viva em nossos corações. Amém."
-  ]
+  ],
+  "foco": "center 42%"
  },
  {
   "slug": "santo-andre-bessette",
@@ -171,7 +175,8 @@
    "Santo Irmão André, nós celebramos a vossa presença entre nós. A vossa amizade com Jesus, Maria e José faz de vós um intercessor poderoso junto do Pai.",
    "A compaixão liga as vossas palavras ao coração de Deus. As vossas preces são ouvidas e trazem conforto e cura. Convosco, a nossa boca aproxima-se do ouvido de Deus, para Lhe apresentar o nosso pedido.",
    "Que nos seja permitido participar, como vós, na obra de Deus, em espírito de oração, de compaixão e humildade. Santo Irmão André, rogai por nós. Amém."
-  ]
+  ],
+  "foco": "center 30%"
  },
  {
   "slug": "sao-raimundo-de-penyafort",
@@ -192,6 +197,7 @@
   "oracao": [
    "Amorosíssimo Pai São Raimundo, vós sabeis a necessidade que a minha alma padece e o consolo de que preciso.",
    "Aplicai a vossa intercessão diante de Deus, para que, pelos vossos méritos, eu alcance a graça que peço, se for para maior glória de Deus e para mais O servir e amar. Amém."
-  ]
+  ],
+  "foco": "50% 40%"
  }
 ]

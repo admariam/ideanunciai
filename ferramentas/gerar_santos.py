@@ -5,7 +5,8 @@ Uso: python3 ferramentas/gerar_santos.py [raiz_do_site]
 Fonte: santos/fontes/santos.json (um registro por santo; "data" é o dia em que ele entra no site).
 Imagem de cada santo: assets/santos/<slug>.jpg
 A lista santos.html traz todos, mas só mostra os que têm data até hoje. O quadro da página
-inicial lê santos.js e mostra o santo cuja data é a de hoje.
+inicial lê santos.js e mostra o santo cuja data é a de hoje; "foco" (opcional) é o ponto da
+pintura que aparece no quadro, como "center 30%".
 """
 import html, json, os, re, sys
 
@@ -113,6 +114,6 @@ def gravar(nome, texto):
 for s in santos:
     gravar(f"santos/{s['slug']}.html", pagina(s))
 gravar("santos.html", lista())
-resumo = [{k: s[k] for k in ("data", "slug", "nome", "tipo", "frase")} for s in santos]
+resumo = [{k: s[k] for k in ("data", "slug", "nome", "tipo", "frase", "foco") if k in s} for s in santos]
 gravar("santos.js", "// Gerado por ferramentas/gerar_santos.py. Não edite à mão.\nwindow.SANTOS = " + json.dumps(resumo, ensure_ascii=False, indent=1) + ";\n")
 print(f"{len(santos)} santo(s) gerado(s)")
